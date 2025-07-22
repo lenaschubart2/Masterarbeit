@@ -23,7 +23,7 @@ Masterarbeit Final/
 
 ### ✅ Eingerichtet
 - **GitHub-Repository:** https://github.com/lenaschubart2/Masterarbeit.git
-- **Automatische Backups:** Alle 30 Minuten
+- **Automatische Backups:** Alle 5 Minuten
 - **Manuelles Backup:** `./auto_backup.sh`
 
 ### 📋 Backup-Funktionen
@@ -55,7 +55,7 @@ pdflatex main.tex  # Zweimal für Referenzen
 - **LaTeX-Engine:** pdfLaTeX
 - **Bibliographie:** BibLaTeX mit APA-Style
 - **Versionierung:** Git mit automatischen Backups
-- **Backup-Intervall:** 30 Minuten
+- **Backup-Intervall:** 5 Minuten
 
 ## 📞 Support
 Bei Problemen mit dem Backup-System:
