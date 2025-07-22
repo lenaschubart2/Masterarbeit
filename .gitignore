@@ -1,0 +1,33 @@
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.dvi
+*.bcf
+*.run.xml
+*.synctex(busy)
+build.sh
+
+# PDF output
+main.pdf
+
+# Editor/IDE specific
+
+.cursorrules
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+
+# macOS system files
+.DS_Store

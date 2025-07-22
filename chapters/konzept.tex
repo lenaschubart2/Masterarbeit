@@ -1,0 +1,168 @@
+\chapter{Konzept und Methodik}
+
+Dieses Kapitel beschreibt die methodische Umsetzung der crossmodalen Emotionsforschung. Nach den theoretischen Grundlagen aus Kapitel 2 steht hier die konkrete Anwendung im Vordergrund. Das entwickelte System ermöglicht die simultane Messung emotionaler Gehirnaktivität mittels fNIRS und die Generierung entsprechender haptischer emotionaler Stimuli über einen speziell entwickelten Emotionshandschuh.
+
+\section{Überblick}
+
+In diesem Kapitel wird die methodische Vorgehensweise für die Untersuchung crossmodaler Emotionsverarbeitung präsentiert. Der Fokus liegt auf der systematischen Erfassung und dem Vergleich neuronaler Reaktionen auf visuelle versus haptische emotionale Stimuli.
+
+\section{Funktionelle Nahinfrarotspektroskopie-System}
+
+In diesem Kapitel wird das in den Untersuchungen dieser Arbeit eingesetzte fNIRS-System und seine Bestandteile vorgestellt. Es wird dabei hauptsächlich auf Attribute und Funktionalität der Komponenten eingegangen, die für die Messung emotionaler Gehirnaktivität relevant sind.
+
+\subsection{Technische Spezifikationen}
+
+Das verwendete fNIRS-System basiert auf der Continuous-Wave-Technologie und wurde speziell für Emotionsstudien konfiguriert. Das System verfügt über 24 Messkanäle mit einer Sampling-Rate von 10 Hz, was eine ausreichende zeitliche Auflösung für die Erfassung hämodynamischer Reaktionen auf emotionale Stimuli gewährleistet.
+
+Die Wellenlängenspezifikationen umfassen:
+\begin{itemize}
+\item 760 nm für die Messung von deoxygeniertem Hämoglobin (HbR)
+\item 850 nm für die Messung von oxygeneriertem Hämoglobin (HbO2)
+\end{itemize}
+
+Diese Wellenlängenkombination ermöglicht die präzise Unterscheidung zwischen oxygeniertem und deoxygeniertem Hämoglobin, was für die Interpretation emotionaler Aktivierungsmuster essentiell ist \parencite{Ferrari2012}.
+
+\subsection{Physiologische Grundlagen der Emotionsmessung}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fnirs_hemodynamic_response.png}
+\caption{Hämodynamische Reaktion bei emotionaler Stimulation. Die Abbildung zeigt den charakteristischen Verlauf von oxygeniertem (HbO2, rot) und deoxygeniertem Hämoglobin (HbR, blau) während einer emotionalen Aktivierung. Der Anstieg erreicht nach 4-6 Sekunden sein Maximum und kehrt nach 10-15 Sekunden zu Ausgangswerten zurück.}
+\label{fig:hemodynamic-response}
+\end{figure}
+
+Die Messung emotionaler Gehirnaktivität mittels fNIRS basiert auf der neurovaskulären Kopplung zwischen neuronaler Aktivierung und lokaler Durchblutungsänderung \parencite{Scholkmann2014}. Bei emotionaler Stimulation führt die erhöhte neuronale Aktivität in relevanten Gehirnregionen zu einem lokalen Anstieg des Sauerstoffbedarfs. Dies resultiert in einer kompensatorischen Erhöhung der Durchblutung, die als Anstieg des oxygenierten Hämoglobins messbar wird.
+
+Der zeitliche Verlauf der hämodynamischen Reaktion folgt einem charakteristischen Muster: Nach Stimulusbeginn tritt zunächst ein initialer Dip auf, gefolgt von einem deutlichen Anstieg des HbO2-Signals, der nach etwa 4-6 Sekunden sein Maximum erreicht. Die Rückkehr zu Ausgangswerten erfolgt typischerweise nach 10-15 Sekunden \parencite{Pinti2020}.
+
+\subsection{Optoden-Platzierung für Emotionsmessungen}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/optoden-emotion.jpg}
+\caption{Optoden-Platzierung für die Messung emotionaler Gehirnaktivität. Die Anordnung fokussiert auf präfrontale Regionen (PFC), den anterioren cingulären Kortex (ACC) und temporale Bereiche, die zentral für die Emotionsverarbeitung sind. Die Platzierung folgt dem internationalen 10-20-System.}
+\label{fig:optode-placement}
+\end{figure}
+
+Die Platzierung der Optoden orientiert sich an den neuroanatomischen Grundlagen der Emotionsverarbeitung. Basierend auf den theoretischen Erkenntnissen aus Kapitel 2 wurden folgende Gehirnregionen als Messpunkte ausgewählt:
+
+\textbf{Präfrontaler Kortex (PFC):} Optoden an den Positionen Fp1, Fp2, F3, F4 erfassen die Aktivität in Regionen, die für emotionale Regulation und kognitive Bewertung emotionaler Stimuli verantwortlich sind.
+
+\textbf{Anteriorer cingulärer Kortex (ACC):} Die zentrale Platzierung ermöglicht die Messung emotionaler Aufmerksamkeits- und Konfliktverarbeitungsprozesse.
+
+\textbf{Temporale Regionen:} Optoden an T3 und T4 erfassen die Aktivität in Bereichen, die mit der Integration multimodaler emotionaler Informationen assoziiert sind.
+
+Die Optoden werden mit einem standardisierten Abstand von 3 cm platziert, um eine optimale Eindringtiefe von 2-3 cm zu erreichen, was den oberflächlichen kortikalen Schichten entspricht, in denen emotionale Verarbeitung stattfindet.
+
+\section{Haptisches Stimulationssystem - "Emotionshandschuh"}
+
+Das haptische Stimulationssystem stellt das Herzstück der crossmodalen Emotionsübertragung dar. Es wurde speziell entwickelt, um vibratorische Stimuli zu generieren, die spezifische emotionale Reaktionen hervorrufen können.
+
+\subsection{Technische Implementierung}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/haptic_glove_system.png}
+\caption{Aufbau des haptischen Emotionsstimulationssystems. Der Handschuh verfügt über mehrere Vibrationsmotoren an verschiedenen Fingerpositionen und der Handfläche, um komplexe haptische Muster zu erzeugen. Die Steuerung erfolgt über ein mikrocontroller-basiertes System mit programmierbaren Frequenz- und Amplitudenparametern.}
+\label{fig:haptic-system}
+\end{figure}
+
+Das Stimulationssystem basiert auf präzise kontrollierbaren Vibrationsmotoren, die an strategischen Positionen der Hand platziert sind. Die technischen Spezifikationen umfassen:
+
+\textbf{Frequenzbereich:} 5-400 Hz zur Aktivierung verschiedener Mechanorezeptoren
+\begin{itemize}
+\item Niedrige Frequenzen (5-40 Hz): Aktivierung von Merkel-Scheiben und Ruffini-Körperchen für beruhigende Empfindungen
+\item Mittlere Frequenzen (40-200 Hz): Stimulation von Meissner-Körperchen für dynamische Muster
+\item Hohe Frequenzen (200-400 Hz): Anregung von Pacini-Körperchen für intensive Aktivierung
+\end{itemize}
+
+\textbf{Amplitudensteuerung:} Variable Intensität zur individuellen Anpassung der Stimulationsstärke
+
+\textbf{Räumliche Verteilung:} Fünf unabhängig steuerbare Vibrationspunkte ermöglichen komplexe räumlich-zeitliche Muster
+
+\subsection{Emotionsspezifische Stimulationsmuster}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/emotion_specific_patterns.png}
+\caption{Emotionsspezifische haptische Stimulationsmuster. Jede der sieben Grundemotionen nach Ekman wird durch charakteristische Kombinationen von Frequenz, Amplitude, Dauer und räumlicher Verteilung repräsentiert. Die Muster wurden basierend auf den physiologischen Eigenschaften der jeweiligen Emotionen entwickelt.}
+\label{fig:emotion-patterns}
+\end{figure}
+
+Basierend auf den Erkenntnissen zu Ekmans sieben Grundemotionen wurden spezifische haptische Stimulationsmuster entwickelt:
+
+\textbf{Freude:} Pulsierende Stimulation mit 60-80 Hz, moderate Intensität, rhythmische Verteilung über alle Finger
+
+\textbf{Angst:} Hochfrequente, unregelmäßige Vibrationen (150-200 Hz), hohe Intensität, fokussiert auf Handfläche
+
+\textbf{Wut:} Intensive, niederfrequente Pulse (20-40 Hz), maximale Amplitude, konzentriert auf Zeige- und Mittelfinger
+
+\textbf{Trauer:} Sanfte, kontinuierliche Vibration (10-20 Hz), niedrige Intensität, gleichmäßig verteilt
+
+\textbf{Ekel:} Kurze, abrupte Pulse (100-150 Hz), mittlere Intensität, schnelle räumliche Verschiebung
+
+\textbf{Überraschung:} Plötzliche, intensive Einzelpulse, variable Frequenz, unvorhersagbare Positionen
+
+\textbf{Verachtung:} Schwache, intermittierende Stimulation (30-50 Hz), geringe Intensität, fokussiert auf Ringfinger
+
+\section{Experimenteller Aufbau und Integration}
+
+\subsection{Systemintegration}
+
+Die Integration der verschiedenen Systemkomponenten erfolgt über eine zentrale Steuerungseinheit, die sowohl die fNIRS-Messung als auch die haptische Stimulation koordiniert. Die Synchronisation ist essentiell für die valide Zuordnung von Stimuli und gemessenen neuronalen Reaktionen.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/experimental_setup.png}
+\caption{Experimenteller Aufbau der crossmodalen Emotionsstudie. Ein Proband mit fNIRS-System und Emotionshandschuh durchläuft verschiedene Experimentalblöcke: zunächst visuelle Emotionsstimulation, dann haptische Stimulation mit denselben Emotionskategorien. Die simultane Aufzeichnung ermöglicht den direkten Vergleich der neuronalen Aktivierungsmuster.}
+\label{fig:experimental-setup}
+\end{figure}
+
+\subsection{Experimentalprotokoll}
+
+Das Experimentalprotokoll folgt einem within-subject Design mit zwei Hauptphasen:
+
+\textbf{Phase 1 - Visuelle Emotionsstimulation:}
+\begin{itemize}
+\item Präsentation emotionaler IAPS-Bilder (je 6 Sekunden)
+\item Erfassung der fNIRS-Reaktionen in emotionsrelevanten Gehirnregionen
+\item Subjektive Bewertung der emotionalen Reaktion (Valenz, Arousal)
+\item Inter-Stimulus-Intervall: 12-15 Sekunden
+\end{itemize}
+
+\textbf{Phase 2 - Haptische Emotionsstimulation:}
+\begin{itemize}
+\item Präsentation entsprechender haptischer Emotionsmuster (6 Sekunden)
+\item Simultane fNIRS-Messung derselben Gehirnregionen
+\item Identische subjektive Bewertungsskalen
+\item Vergleichbare zeitliche Struktur
+\end{itemize}
+
+\subsection{Datenakquisition und -verarbeitung}
+
+Die Datenverarbeitung erfolgt in mehreren aufeinander aufbauenden Schritten:
+
+\textbf{Rohsignalverarbeitung:} Entfernung physiologischer Artefakte (Herzschlag, Atmung) mittels Bandpassfilterung (0.01-0.2 Hz)
+
+\textbf{Bewegungsartefakt-Korrektur:} Anwendung von Principal Component Analysis (PCA) zur Eliminierung bewegungsbedingter Signalstörungen
+
+\textbf{Baseline-Korrektur:} Normalisierung auf Pre-Stimulus-Baseline zur Vergleichbarkeit zwischen Trials
+
+\textbf{Merkmalsextraktion:} Berechnung des maximalen HbO2-Anstiegs, Time-to-Peak und Area-under-Curve für jede emotionale Stimulation
+
+\subsection{Statistische Analysestrategie}
+
+Die statistische Auswertung fokussiert auf den direkten Vergleich der neuronalen Aktivierungsmuster zwischen visueller und haptischer Emotionsstimulation:
+
+\textbf{Repeated-Measures ANOVA:} Hauptfaktoren Modalität (visuell vs. haptisch), Emotion (7 Grundemotionen), Gehirnregion (PFC, ACC, temporal)
+
+\textbf{Korrelationsanalysen:} Zusammenhang zwischen visuellen und haptischen emotionalen Reaktionen auf individueller Ebene
+
+\textbf{Cognitive Load Assessment:} Analyse der präfrontalen Aktivierung als Indikator für zusätzliche kognitive Belastung durch haptische Stimulation
+
+\section{Abschließende Betrachtung}
+
+Das entwickelte System ermöglicht erstmals die direkte, quantitative Untersuchung crossmodaler Emotionsübertragung unter kontrollierten Laborbedingungen. Die Kombination aus hochauflösender fNIRS-Technologie und präzise kontrollierbarer haptischer Stimulation schafft die Voraussetzungen für valide Aussagen über die Übertragbarkeit emotionaler Inhalte zwischen sensorischen Modalitäten.
+
+Die methodische Herangehensweise ermöglicht sowohl grundlagenwissenschaftliche Erkenntnisse zu den neuronalen Mechanismen crossmodaler Emotionsintegration als auch die Entwicklung praktischer Anwendungen für haptische Emotionskommunikation. Die gewonnenen Daten werden wichtige Implikationen für das Verständnis der Übertragbarkeit emotionaler Inhalte zwischen verschiedenen sensorischen Modalitäten haben.
+

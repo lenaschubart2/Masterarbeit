@@ -1,0 +1,209 @@
+% Thesis Style File
+
+% Basic encoding and input packages first
+\RequirePackage[T1]{fontenc}   % Font encoding
+\RequirePackage[utf8]{inputenc}  % Input encoding
+
+% Basic formatting packages
+\RequirePackage{geometry}      % For page layout
+\RequirePackage{scrlayer-scrpage}  % KOMA-Script's header/footer package
+\RequirePackage{graphicx}      % For images
+\RequirePackage{xcolor}        % For colors
+\RequirePackage{setspace}      % For line spacing
+\RequirePackage{caption}       % For caption formatting
+\RequirePackage{enumitem}      % For list formatting
+\RequirePackage{url}           % For URLs
+\RequirePackage{float}         % For precise float placement 
+
+% Add this to your thesis.sty file if not already present
+\RequirePackage{booktabs}  % For professional tables
+\RequirePackage{array}     % For better table column formatting
+\RequirePackage{multirow}  % For multirow cells in tables
+\RequirePackage{tcolorbox}  % For colored text boxes
+\RequirePackage{listings}  % For code listings and JSON schemas
+
+% Font packages
+\RequirePackage{times}         % Times New Roman font
+\RequirePackage{mathptmx}      % Times New Roman math font
+\RequirePackage{microtype}     % Better typography
+
+% Math packages for advanced mathematical typesetting
+\RequirePackage{amsmath}       % AMS Math package for mathematical environments
+\RequirePackage{amssymb}       % AMS Symbol package for special math symbols
+\RequirePackage{amsfonts}      % AMS Font package including \mathbb
+\RequirePackage{mathtools}     % Enhanced version of amsmath
+\RequirePackage{cases}         % For advanced case environments
+\RequirePackage{bm}            % For bold math symbols
+
+% TikZ packages for diagrams and trees
+\RequirePackage{tikz}          % TikZ package for diagrams
+\usetikzlibrary{trees}         % TikZ library for tree structures
+\usetikzlibrary{positioning, arrows.meta}
+
+% Bibliography and quotes (after inputenc)
+\RequirePackage{style/bibliography}  % This will load all bibliography settings
+
+% Load hyperref absolutely last
+\RequirePackage{hyperref}      % For hyperlinks 
+
+% Set main font to Times New Roman
+\renewcommand{\rmdefault}{ptm}
+\renewcommand{\sfdefault}{ptm}
+\renewcommand{\ttdefault}{pcr}
+
+% Scientific document settings
+\renewcommand{\baselinestretch}{1.5}  % 1.5 line spacing
+\setlength{\parskip}{0.5em}           % Paragraph spacing
+\setlength{\parindent}{1.5em}         % Paragraph indent
+
+% Page geometry
+\geometry{
+    a4paper,
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm,
+    includehead,
+    includefoot,
+    headsep=0.5cm,     % Reduced from 1cm to 0.5cm
+    headheight=12pt    % Added explicit header height
+}
+
+% Line spacing
+\onehalfspacing
+
+% KOMA-Script heading configuration (replacing titlesec)
+\RedeclareSectionCommand[
+  font=\normalfont\bfseries\fontsize{14pt}{17pt}\selectfont,
+  beforeskip=0pt,
+  afterskip=10pt
+]{chapter}
+
+\RedeclareSectionCommand[
+  font=\normalfont\bfseries\fontsize{12pt}{14pt}\selectfont,
+  beforeskip=2ex,
+  afterskip=1ex
+]{section}
+
+\RedeclareSectionCommand[
+  font=\normalfont\bfseries\fontsize{11pt}{13pt}\selectfont,
+  beforeskip=1ex,
+  afterskip=1ex
+]{subsection}
+
+\RedeclareSectionCommand[
+  font=\normalfont\bfseries\fontsize{11pt}{13pt}\selectfont,
+  beforeskip=1.5ex,
+  afterskip=1ex
+]{subsubsection}
+
+% Header/footer configuration
+\clearpairofpagestyles    % Clear default headers/footers
+\ohead{\pagemark}         % Page number on the right (outer)
+\ihead{\leftmark}         % Use leftmark for chapter title
+
+% Set header/footer styles
+\setkomafont{pageheadfoot}{\normalfont\itshape}  % Changed to italic
+\setkomafont{pagenumber}{\normalfont}  % Keep page numbers normal
+\setkomafont{disposition}{\rmfamily}
+
+% Configure chapter mark style
+\renewcommand*{\chaptermarkformat}{}  % Remove chapter number completely
+\renewcommand*{\chaptermark}[1]{\markboth{#1}{}}  % Just show the chapter title
+\renewcommand*{\sectionmark}[1]{\markright{\thesection.\enskip#1}}
+
+% Enable headers
+\pagestyle{scrheadings}
+\automark[chapter]{chapter}
+
+% Add header line
+\KOMAoption{headsepline}{true}
+\setkomafont{headsepline}{\color{black}}
+
+% Define the page style and chapter style
+\renewcommand*{\chapterpagestyle}{scrheadings}
+
+% Fix page numbering commands
+\newcommand{\frontmatter}{%
+    \pagenumbering{Roman}    % Use Roman numerals
+    \pagestyle{empty}        % Start with empty style for title page
+}
+
+\newcommand{\mainmatter}{%
+    \cleardoublepage
+    \pagenumbering{arabic}   % Switch to Arabic numerals
+    \pagestyle{scrheadings}  % Use headers
+}
+
+% Add command for after title page
+\newcommand{\afterfrontpage}{%
+    \pagestyle{scrheadings}  % Switch to headers after title page
+}
+
+% Caption style
+\captionsetup{
+    font=small,
+    labelfont=bf,
+    format=hang,
+    margin=10pt,
+    skip=10pt 
+}
+
+% Hyperlink colors
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=black,
+    urlcolor=blue,
+    citecolor=black
+}
+
+% List formatting
+\setlist{nosep}
+\setlist[itemize]{leftmargin=*}
+\setlist[enumerate]{leftmargin=*}
+
+% Figure and table spacing
+\setlength{\textfloatsep}{20pt plus 2pt minus 4pt}
+\setlength{\floatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+
+% Global float placement - force figures and tables to appear exactly where placed
+\floatplacement{figure}{H}
+\floatplacement{table}{H}
+
+% Redefine figure and table environments to always use [H]
+\let\oldfigure\figure
+\let\endoldfigure\endfigure
+\renewenvironment{figure}[1][H]{\oldfigure[H]}{\endoldfigure}
+
+\let\oldtable\table
+\let\endoldtable\endtable
+\renewenvironment{table}[1][H]{\oldtable[H]}{\endoldtable}
+
+% Paragraph formatting
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1ex plus 0.5ex minus 0.2ex}
+
+% Define thesis-specific colors
+\definecolor{thesisblue}{RGB}{0,60,113}
+\definecolor{thesisgray}{RGB}{100,100,100}
+
+% Listings configuration for JSON
+\lstdefinelanguage{json}{
+    basicstyle=\ttfamily\footnotesize,
+    numbers=left,
+    numberstyle=\scriptsize,
+    stepnumber=1,
+    numbersep=8pt,
+    showstringspaces=false,
+    breaklines=true,
+    frame=single,
+    backgroundcolor=\color{gray!10},
+    morekeywords={string,number,array,object,true,false,null},
+    keywordstyle=\color{blue},
+    stringstyle=\color{red},
+    commentstyle=\color{green}
+}
+
+% Custom environments and commands can be added below

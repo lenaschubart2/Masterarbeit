@@ -1,0 +1,65 @@
+% Bibliography Style File for APA-like output
+\RequirePackage[american]{babel}
+\RequirePackage{csquotes}
+
+\RequirePackage[
+    backend=biber,
+    style=apa,          % Use biblatex-apa style
+    sorting=nyt,        % Standard APA sorting (Name, Year, Title)
+    date=year,          % Display only the year for dates in citations/bibliography
+    urldate=long,       % Display URL access dates in long format if shown
+    doi=true,           % Enable DOI field processing
+    url=true,           % Enable URL field processing
+    isbn=false,         % Generally, APA does not require ISBN unless it's the only identifier
+    maxcitenames=2,     % For in-text citations: show 1 or 2 authors, then et al.
+    mincitenames=1,
+    maxbibnames=99,     % Show all authors in the bibliography (up to 99)
+    giveninits=true,    % Use initials for given names
+    uniquename=init,    % Disambiguate authors with same surname using initials
+    natbib=true         % Enable natbib compatibility commands (e.g., \citet, \citep)
+]{biblatex}
+
+% APA requires specific formatting for hanging indents in the bibliography
+\setlength{\bibhang}{\parindent} % Set hanging indent to be the same as paragraph indent
+\setlength{\bibitemsep}{\baselineskip} % Set spacing between bibliography items to one full line skip
+
+\DeclareLanguageMapping{american}{american-apa} % APA-specific language settings for American English
+
+% To ensure parenthetical citations like (Author, Year) by default with \autocite or \cite
+% And Author (Year) with \textcite or \citet
+\ExecuteBibliographyOptions{autocite=inline}
+
+% Make \cite behave like \parencite for (Author, Year) style citations
+\let\cite\parencite
+
+% APA style typically shows URLs. If you want to remove the "Retrieved from" prefix:
+% \DeclareFieldFormat{url}{\url{#1}} 
+% Or, to show it as APA 7 suggests for non-database URLs:
+
+% Ensure DOI is hyperlinked if hyperref is used (hyperref should be loaded in main.tex or thesis.sty)
+\DeclareFieldFormat{doi}{%
+  \mkbibacro{DOI}\addcolon\space
+  \ifhyperref
+    {\href{https://doi.org/#1}{\nolinkurl{#1}}}
+    {\nolinkurl{#1}}}
+
+% Clear URL field for most entry types if DOI is present (common APA practice)
+% This is a more complex rule; for simplicity, you might manually manage this in your .bib file
+% or decide to show URLs more broadly.
+% As a simpler approach for now, we are not adding a rule to hide URLs if DOI exists.
+
+% Clear ISBN for most types, as it's often not needed for APA unless it's the only identifier.
+\AtEveryBibitem{%
+  \ifentrytype{book}{}{%
+    \clearfield{isbn}%
+  }%
+  \ifentrytype{inbook}{}{%
+    \clearfield{isbn}%
+  }%
+  \ifentrytype{collection}{}{%
+    \clearfield{isbn}%
+  }%
+  \ifentrytype{proceedings}{}{%
+    \clearfield{isbn}%
+  }%
+}
