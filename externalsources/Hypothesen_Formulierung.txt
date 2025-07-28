@@ -1,0 +1,199 @@
+KONKRETE HYPOTHESEN-FORMULIERUNG FÜR IHRE MASTERARBEIT
+======================================================
+
+1. HAUPT-HYPOTHESEN (EKMANS GRUNDEMOTIONEN-THEORIE)
+===================================================
+
+HYPOTHESE 1: EMOTIONSSPEZIFISCHE AKTIVIERUNGSMUSTER
+---------------------------------------------------
+"Die sieben Grundemotionen nach Ekman (Freude, Trauer, Angst, Wut, Ekel, Überraschung, Verachtung) zeigen charakteristische und voneinander unterscheidbare Aktivierungsmuster in emotionsrelevanten Gehirnregionen, gemessen mittels fNIRS."
+
+Operationalisierung:
+- ANOVA: Haupteffekt Emotion in PFC, ACC, Insula
+- Post-hoc Tests: Paarweise Vergleiche zwischen Emotionen
+- Effektgröße: η² > 0.1 für signifikante Unterschiede
+
+HYPOTHESE 2: MODALITÄTSUNABHÄNGIGKEIT
+-------------------------------------
+"Die emotionsspezifischen Aktivierungsmuster sind konsistent zwischen visueller und haptischer Stimulation, was auf modalitätsunabhängige Emotionsrepräsentationen hindeutet."
+
+Operationalisierung:
+- ANOVA: Kein signifikanter Interaktionseffekt Emotion × Modalität
+- Korrelationsanalyse: r > 0.5 zwischen visueller und haptischer Aktivierung
+- Ähnlichkeitsanalyse: Cosine-Similarity > 0.7
+
+HYPOTHESE 3: EMOTIONSKLASSIFIKATION
+-----------------------------------
+"Die fNIRS-Signale ermöglichen eine überzufällige Klassifikation der sieben Grundemotionen, sowohl für visuelle als auch für haptische Stimulation."
+
+Operationalisierung:
+- Machine Learning: SVM oder Random Forest
+- Klassifikationsgenauigkeit > 14.3% (Zufall für 7 Klassen)
+- Cross-Validation: Leave-one-subject-out
+- Vergleich: Visuell vs. haptisch vs. kombiniert
+
+2. ERGÄNZENDE HYPOTHESEN (RUSSELLS DIMENSIONALER ANSATZ)
+========================================================
+
+HYPOTHESE 4: VALENZ-AROUSAL-KORRELATION
+----------------------------------------
+"Die Valenz- und Arousal-Bewertungen korrelieren signifikant zwischen visueller und haptischer Stimulation, was die dimensionalen Aspekte der Emotionsverarbeitung bestätigt."
+
+Operationalisierung:
+- Pearson-Korrelation: r > 0.5 für Valenz und Arousal
+- Intraclass Correlation Coefficient (ICC) > 0.6
+- Bland-Altman-Plots für systematische Unterschiede
+
+HYPOTHESE 5: DIMENSIONALE NEURONALE KORRELATE
+---------------------------------------------
+"Valenz und Arousal zeigen unterschiedliche neuronale Korrelate: Valenz korreliert mit ventromedialem PFC, Arousal mit ACC und Insula."
+
+Operationalisierung:
+- Multiple Regression: Valenz/Arousal als Prädiktoren für fNIRS-Signale
+- Region-of-Interest Analysen: Spezifische Gehirnregionen
+- Partial-Korrelationen: Kontrolle für die jeweils andere Dimension
+
+3. THEORETISCHE HYPOTHESEN (COMMON CODING THEORY)
+=================================================
+
+HYPOTHESE 6: CROSSMODALE INTEGRATION
+------------------------------------
+"Multimodale Integrationsareale (Insula, superiorer temporaler Sulcus) zeigen ähnliche Aktivierungsmuster bei visueller und haptischer emotionaler Stimulation."
+
+Operationalisierung:
+- ROI-Analysen: Insula und STS
+- Paired t-Tests: Keine signifikanten Unterschiede zwischen Modalitäten
+- Ähnlichkeitsanalyse: Cosine-Similarity > 0.8 in Integrationsarealen
+
+HYPOTHESE 7: GEMEINSAME ABSTRAKTE REPRÄSENTATIONEN
+--------------------------------------------------
+"Die Aktivierungsmuster in emotionsrelevanten Gehirnregionen spiegeln gemeinsame abstrakte Repräsentationen wider, die unabhängig von der sensorischen Modalität sind."
+
+Operationalisierung:
+- Principal Component Analysis (PCA) der fNIRS-Daten
+- Ähnlichkeit der Hauptkomponenten zwischen Modalitäten
+- Varianzaufklärung: >60% durch erste 3 Komponenten
+
+4. KONKRETE FORSCHUNGSFRAGEN
+============================
+
+HAUPTFRAGEN:
+------------
+F1: "Zeigen die sieben Grundemotionen nach Ekman charakteristische und voneinander unterscheidbare fNIRS-Aktivierungsmuster in emotionsrelevanten Gehirnregionen?"
+
+F2: "Sind diese emotionsspezifischen Aktivierungsmuster konsistent zwischen visueller und haptischer Stimulation?"
+
+F3: "Lässt sich die Emotionskategorie aus den fNIRS-Signalen mit überzufälliger Genauigkeit klassifizieren?"
+
+ERGÄNZENDE FRAGEN:
+------------------
+F4: "Korrelieren die Valenz- und Arousal-Bewertungen zwischen visueller und haptischer Stimulation?"
+
+F5: "Welche Gehirnregionen zeigen die stärksten Korrelationen mit Valenz- und Arousal-Dimensionen?"
+
+THEORETISCHE FRAGEN:
+--------------------
+F6: "Welche Gehirnregionen zeigen crossmodale Integration emotionaler Informationen?"
+
+F7: "Unterstützen die Ergebnisse die Common Coding Theory der Emotionsverarbeitung?"
+
+5. STATISTISCHE ANALYSE-PLAN
+============================
+
+ANALYSE 1: EMOTIONSSPEZIFISCHE MUSTER
+-------------------------------------
+- Repeated-Measures ANOVA: Emotion (7) × Gehirnregion (3)
+- Post-hoc: Bonferroni-korrigierte t-Tests
+- Effektgrößen: Partial η²
+- Power-Analyse: n > 20 für 80% Power
+
+ANALYSE 2: MODALITÄTSVERGLEICH
+------------------------------
+- Mixed ANOVA: Emotion (7) × Modalität (2) × Gehirnregion (3)
+- Interaktionseffekt: Emotion × Modalität
+- Ähnlichkeitsanalyse: Cosine-Similarity
+- Korrelationsanalyse: Pearson r
+
+ANALYSE 3: KLASSIFIKATION
+-------------------------
+- Machine Learning: SVM mit RBF-Kernel
+- Cross-Validation: Leave-one-subject-out
+- Metriken: Accuracy, Precision, Recall, F1-Score
+- Vergleich: Visuell vs. haptisch vs. kombiniert
+
+ANALYSE 4: DIMENSIONALE ANALYSE
+-------------------------------
+- Korrelationsanalyse: Valenz/Arousal zwischen Modalitäten
+- Multiple Regression: fNIRS-Signale ~ Valenz + Arousal
+- Region-of-Interest: Spezifische Gehirnregionen
+- Partial-Korrelationen
+
+ANALYSE 5: CROSSMODALE INTEGRATION
+----------------------------------
+- ROI-Analysen: Insula, STS
+- Paired t-Tests: Visuell vs. haptisch
+- PCA: Hauptkomponenten-Analyse
+- Ähnlichkeitsanalyse: Modalitätsübergreifend
+
+6. ERWARTETE ERGEBNISSE UND INTERPRETATION
+==========================================
+
+OPTIMISTISCHES SZENARIO:
+------------------------
+- H1: Signifikanter Haupteffekt Emotion (p < 0.001, η² > 0.2)
+- H2: Kein Interaktionseffekt Emotion × Modalität (p > 0.05)
+- H3: Klassifikationsgenauigkeit > 70%
+- H4: Valenz/Arousal-Korrelation r > 0.7
+- H5: Spezifische neuronale Korrelate bestätigt
+- H6: Ähnliche Aktivierung in Integrationsarealen
+- H7: PCA zeigt gemeinsame Komponenten
+
+REALISTISCHES SZENARIO:
+-----------------------
+- H1: Teilweise Bestätigung (4-5 Emotionen unterscheidbar)
+- H2: Modale Unterschiede bei einigen Emotionen
+- H3: Klassifikationsgenauigkeit 40-60%
+- H4: Moderate Korrelationen (r = 0.4-0.6)
+- H5: Schwächere dimensionale Effekte
+- H6: Teilweise crossmodale Integration
+- H7: Gemischte Befunde
+
+7. DISKUSSIONSSTRATEGIE
+=======================
+
+STRUKTUR:
+---------
+1. Hauptbefunde im Kontext Ekmans Theorie
+2. Dimensionaler Ansatz als Ergänzung
+3. Common Coding Theory und crossmodale Integration
+4. Theoretische Implikationen
+5. Praktische Anwendungen
+6. Limitationen und zukünftige Forschung
+
+KRITISCHE PUNKTE:
+-----------------
+- Stärken und Schwächen jeder Theorie
+- Widersprüche zwischen Befunden
+- Methodische Limitationen
+- Implikationen für Emotionsforschung
+- Anwendungen in BCI und emotionalen Interfaces
+
+8. EMPFEHLUNG FÜR IHRE ARBEIT
+==============================
+
+FOKUS-EMPFEHLUNG:
+-----------------
+✅ HAUPTFOKUS: Hypothesen 1-3 (Ekmans Theorie)
+✅ ERGÄNZEND: Hypothesen 4-5 (Russells Ansatz)
+✅ THEORETISCH: Hypothesen 6-7 (Common Coding)
+
+BEGRÜNDUNG:
+-----------
+1. Klare, testbare Vorhersagen
+2. Optimaler Nutzen Ihres Experiments
+3. Wissenschaftlich fundiert
+4. Realistisch umsetzbar
+5. Umfassende Diskussion möglich
+
+Diese Hypothesen-Struktur wird Ihre Arbeit wissenschaftlich stärken und eine 
+klare, überzeugende Argumentation ermöglichen. 

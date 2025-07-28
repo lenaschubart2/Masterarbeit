@@ -1,0 +1,193 @@
+STRATEGISCHE EMPFEHLUNG: THEORETISCHER FOKUS FÜR IHRE FNIRS-EMOTIONSSTUDIE
+================================================================================
+
+1. ANALYSE IHRES EXPERIMENTS
+============================
+
+Ihr Experiment testet:
+- Crossmodale Emotionsübertragung (visuell → haptisch)
+- 7 Grundemotionen nach Ekman
+- fNIRS-Messung in emotionsrelevanten Gehirnregionen
+- Vergleich neuronaler Aktivierungsmuster
+
+2. THEORETISCHE HYPOTHESEN UND FOKUS
+====================================
+
+EMPFEHLUNG: MULTI-THEORETISCHER ANSATZ MIT HAUPTFOKUS
+
+Hauptfokus: EKMANS GRUNDEMOTIONEN-THEORIE
+-----------------------------------------
+Begründung:
+- Ihr Experiment verwendet explizit alle 7 Grundemotionen
+- Sie entwickeln emotionsspezifische haptische Muster
+- Sie testen diskrete Emotionskategorien
+- Klare Vorhersagen möglich
+
+Hypothese 1: "Jede der sieben Grundemotionen nach Ekman zeigt charakteristische 
+Aktivierungsmuster unabhängig von der Stimulusmodalität (visuell vs. haptisch)."
+
+Sekundärer Fokus: DIMENSIONALER ANSATZ (RUSSELL)
+------------------------------------------------
+Begründung:
+- Sie messen Valenz und Arousal
+- IAPS-Bilder haben validierte Valenz/Arousal-Werte
+- Ermöglicht quantitative Vergleiche
+- Ergänzt kategoriale Analyse
+
+Hypothese 2: "Die Valenz- und Arousal-Dimensionen korrelieren zwischen visueller 
+und haptischer Stimulation und zeigen ähnliche neuronale Aktivierungsmuster."
+
+Tertiärer Fokus: COMMON CODING THEORY
+-------------------------------------
+Begründung:
+- Erklärt crossmodale Emotionsübertragung
+- Theoretische Grundlage für Ihr Experiment
+- Unterstützt Ihre Hauptfragestellung
+
+Hypothese 3: "Visuelle und haptische emotionale Stimuli aktivieren gemeinsame 
+abstrakte Repräsentationen, was sich in ähnlichen Aktivierungsmustern in 
+multimodalen Integrationsarealen zeigt."
+
+3. STRATEGISCHE EMPFEHLUNG: HIERARCHISCHER ANSATZ
+=================================================
+
+STUFE 1: HAUPTFOKUS (80% der Analyse)
+--------------------------------------
+Ekmans Grundemotionen-Theorie:
+- Test der 7 diskreten Emotionskategorien
+- Emotionsspezifische Aktivierungsmuster
+- Modalitätsunabhängige Emotionsrepräsentation
+- Klassifikationsgenauigkeit
+
+STUFE 2: ERGÄNZENDE ANALYSE (15% der Analyse)
+----------------------------------------------
+Russells dimensionaler Ansatz:
+- Valenz-Arousal-Korrelationen
+- Dimensionaler Vergleich visuell vs. haptisch
+- Kontinuierliche Emotionsdimensionen
+
+STUFE 3: THEORETISCHE ERWEITERUNG (5% der Analyse)
+--------------------------------------------------
+Common Coding Theory:
+- Crossmodale Integration
+- Gemeinsame neuronale Repräsentationen
+- Theoretische Implikationen
+
+4. KONKRETE FORSCHUNGSFRAGEN UND HYPOTHESEN
+===========================================
+
+HAUPTFRAGEN (Ekmans Theorie):
+-----------------------------
+F1: Zeigen die sieben Grundemotionen charakteristische fNIRS-Aktivierungsmuster?
+F2: Sind diese Muster konsistent zwischen visueller und haptischer Stimulation?
+F3: Lässt sich die Emotionskategorie aus den fNIRS-Signalen klassifizieren?
+
+H1: Jede Grundemotion zeigt spezifische Aktivierungsmuster in emotionsrelevanten 
+Gehirnregionen (PFC, ACC, Insula).
+
+H2: Diese Aktivierungsmuster sind modalitätsunabhängig (visuell ≈ haptisch).
+
+H3: Die Klassifikationsgenauigkeit liegt über Zufall (14.3% für 7 Emotionen).
+
+ERGÄNZENDE FRAGEN (Russells Ansatz):
+-----------------------------------
+F4: Korrelieren Valenz- und Arousal-Bewertungen zwischen Modalitäten?
+F5: Zeigen Valenz und Arousal unterschiedliche neuronale Korrelate?
+
+H4: Valenz- und Arousal-Bewertungen korrelieren signifikant zwischen visueller 
+und haptischer Stimulation (r > 0.5).
+
+H5: Valenz korreliert mit Aktivierung in ventromedialem PFC, Arousal mit ACC.
+
+THEORETISCHE FRAGEN (Common Coding):
+-----------------------------------
+F6: Welche Gehirnregionen zeigen crossmodale Integration?
+F7: Unterstützen die Ergebnisse die Common Coding Theory?
+
+H6: Multimodale Integrationsareale (Insula, STS) zeigen ähnliche Aktivierung 
+bei visueller und haptischer Stimulation.
+
+5. METHODISCHE UMSETZUNG
+========================
+
+DATENANALYSE-STRATEGIE:
+-----------------------
+1. Hauptanalyse: Emotionsspezifische Aktivierungsmuster (ANOVA: Emotion × Modalität)
+2. Sekundäranalyse: Valenz-Arousal-Korrelationen
+3. Tertiäranalyse: Crossmodale Integration in spezifischen Gehirnregionen
+
+STATISTISCHE TESTS:
+-------------------
+- Repeated-Measures ANOVA (Emotion × Modalität × Gehirnregion)
+- Korrelationsanalysen (Valenz/Arousal zwischen Modalitäten)
+- Klassifikationsanalysen (Machine Learning für Emotionserkennung)
+- Region-of-Interest Analysen (Insula, STS für crossmodale Integration)
+
+6. ERWARTETE ERGEBNISSE UND INTERPRETATION
+==========================================
+
+OPTIMISTISCHES SZENARIO:
+------------------------
+- Ekmans Theorie wird bestätigt: Spezifische Aktivierungsmuster für jede Emotion
+- Crossmodale Äquivalenz: Visuelle und haptische Stimuli zeigen ähnliche Muster
+- Klassifikationsgenauigkeit: >70% für Emotionserkennung
+- Common Coding wird unterstützt: Ähnliche Aktivierung in Integrationsarealen
+
+REALISTISCHES SZENARIO:
+-----------------------
+- Teilweise Bestätigung Ekmans: Einige Emotionen zeigen spezifische Muster
+- Modale Unterschiede: Visuelle Stimuli stärker als haptische
+- Klassifikationsgenauigkeit: 40-60%
+- Dimensionaler Ansatz zeigt stärkere Effekte als kategorialer
+
+7. DISKUSSIONSSTRATEGIE
+=======================
+
+STRUKTUR DER DISKUSSION:
+-----------------------
+1. Hauptbefunde im Kontext Ekmans Theorie
+2. Dimensionaler Ansatz als Ergänzung
+3. Common Coding Theory und crossmodale Integration
+4. Theoretische Implikationen und praktische Anwendungen
+
+KRITISCHE REFLEXION:
+--------------------
+- Stärken und Limitationen jeder Theorie
+- Widersprüche zwischen Theorien
+- Implikationen für zukünftige Forschung
+- Praktische Anwendungen (BCI, emotionale Interfaces)
+
+8. EMPFEHLUNG FÜR IHRE ARBEIT
+==============================
+
+FOKUS-EMPFEHLUNG:
+-----------------
+✅ HAUPTFOKUS: Ekmans Grundemotionen (80% der Analyse)
+✅ ERGÄNZEND: Russells dimensionaler Ansatz (15%)
+✅ THEORETISCH: Common Coding Theory (5%)
+
+BEGRÜNDUNG:
+-----------
+1. Ihr Experiment ist primär auf diskrete Emotionen ausgerichtet
+2. Ekmans Theorie bietet klare, testbare Vorhersagen
+3. Dimensionaler Ansatz ergänzt und erweitert die Analyse
+4. Common Coding Theory erklärt Ihre Hauptfragestellung
+
+DIESE STRATEGIE:
+- Ist wissenschaftlich fundiert
+- Nutzt Ihr Experiment optimal
+- Bietet klare, testbare Hypothesen
+- Ermöglicht umfassende Diskussion
+- Ist realistisch umsetzbar
+
+9. KONKRETE NÄCHSTE SCHRITTE
+============================
+
+1. Formulieren Sie Ihre Haupt-Hypothesen basierend auf Ekmans Theorie
+2. Definieren Sie die statistischen Tests für jede Hypothese
+3. Erstellen Sie eine Analyse-Pipeline für die fNIRS-Daten
+4. Planen Sie die Diskussion entsprechend der theoretischen Hierarchie
+5. Überprüfen Sie die Konsistenz zwischen Theorie und Methodik
+
+Diese strategische Fokussierung wird Ihre Arbeit wissenschaftlich stärken und 
+eine klare, überzeugende Argumentation ermöglichen. 

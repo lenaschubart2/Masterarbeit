@@ -1,0 +1,201 @@
+PRAKTISCHE CHECKLISTE: OPTIMALES STIMULUSDESIGN FÜR FNIRS-EMOTIONSSTUDIEN
+==========================================================================
+
+VORBEREITUNGSPHASE (2-3 Wochen vor Experiment)
+===============================================
+
+□ TECHNISCHE VORBEREITUNG
+--------------------------
+□ fNIRS-System kalibriert und getestet
+□ Sampling-Rate auf 10 Hz eingestellt
+□ Trigger-Synchronisation konfiguriert
+□ Haptisches System kalibriert und getestet
+□ Stimulus-Präsentationssoftware installiert (E-Prime/Psychopy)
+□ Backup-Systeme bereitgestellt
+
+□ STIMULUS-MATERIALIEN
+----------------------
+□ IAPS-Bilder für alle 7 Emotionen ausgewählt und validiert
+□ Haptische Stimulationsmuster programmiert und getestet
+□ Frequenz- und Amplituden-Einstellungen optimiert
+□ Stimulus-Dauer auf 4-6 Sekunden eingestellt
+□ Inter-Stimulus-Intervall auf 8-12 Sekunden eingestellt
+
+□ EXPERIMENTELLES DESIGN
+-------------------------
+□ Block-Struktur definiert (7 Blöcke à 3-5 Stimuli)
+□ Randomisierung der Emotionen implementiert
+□ Pausen zwischen Blöcken (30-60 Sekunden) eingeplant
+□ Baseline-Perioden definiert (2-3 Sekunden pre-Stimulus)
+□ Gesamtversuchsdauer optimiert (25-30 Minuten)
+
+□ QUALITÄTSKONTROLLE
+---------------------
+□ Signal-Qualitätsstandards definiert (SNR > 3:1)
+□ Artefakt-Erkennung implementiert
+□ Manipulation Check vorbereitet (Valenz/Arousal Ratings)
+□ Probanden-Instruktionen standardisiert
+
+PILOTSTUDIE (1 Woche vor Hauptexperiment)
+=========================================
+
+□ PROBANDEN-RECRUTIERUNG
+-------------------------
+□ 3-5 Probanden für Pilotstudie rekrutiert
+□ Ein- und Ausschlusskriterien definiert
+□ Terminplanung organisiert
+
+□ PILOTSTUDIE-DURCHFÜHRUNG
+---------------------------
+□ Vollständiges Protokoll getestet
+□ Signalqualität unter realen Bedingungen überprüft
+□ Stimulus-Intensität optimiert
+□ Timing-Parameter validiert
+□ Probanden-Feedback gesammelt
+
+□ OPTIMIERUNG
+--------------
+□ Protokoll basierend auf Pilotstudie angepasst
+□ Stimulus-Parameter optimiert
+□ Instruktionen verbessert
+□ Technische Probleme behoben
+
+HAUPTPHASE (DURCHFÜHRUNG)
+==========================
+
+□ PROBANDEN-VORBEREITUNG
+-------------------------
+□ Anamnese durchgeführt
+□ Einverständniserklärung unterschrieben
+□ Kopfvermessung (10-20-System) durchgeführt
+□ Optoden platziert und getestet
+□ Haptischer Handschuh angepasst
+
+□ EXPERIMENTELLER ABLAUF
+-------------------------
+□ Baseline-Messung (2 Minuten)
+□ Visuelle Stimulation (8 Minuten)
+  - 7 Emotionsblöcke
+  - 3 Stimuli pro Block
+  - 4-6 Sekunden Stimulus-Dauer
+  - 8-12 Sekunden ISI
+  - 30-60 Sekunden Pausen zwischen Blöcken
+□ Haptische Stimulation (8 Minuten)
+  - Identische Struktur wie visuell
+  - Augen geschlossen
+  - Keine visuellen Stimuli
+□ Debriefing und Feedback
+
+□ QUALITÄTSKONTROLLE WÄHREND EXPERIMENT
+----------------------------------------
+□ Signalqualität kontinuierlich überwacht
+□ Bewegungsartefakte minimiert
+□ Alle Trials vollständig durchgeführt
+□ Alle Bewertungen abgegeben
+□ Sofortige Intervention bei Problemen
+
+DATENANALYSE UND VALIDIERUNG
+============================
+
+□ SOFORTIGE PRÜFUNG (nach jeder Sitzung)
+-----------------------------------------
+□ Alle Trials vollständig
+□ Signalqualität OK (SNR > 3:1)
+□ Bewertungen vollständig
+□ Daten gesichert und gesichert
+
+□ WÖCHENTLICHE ANALYSE
+-----------------------
+□ Deskriptive Statistiken
+□ Signalqualität über alle Probanden
+□ Ausreißer identifiziert
+□ Protokoll-Anpassungen bei Bedarf
+
+□ FINALE VALIDIERUNG
+---------------------
+□ Emotions-Diskriminierung überprüft
+□ Modalitäts-Vergleich analysiert
+□ Reproduzierbarkeit bestätigt
+□ Wissenschaftliche Validität sichergestellt
+
+KRITISCHE PARAMETER - ZUSAMMENFASSUNG
+=====================================
+
+STIMULUS-DESIGN:
+- Stimulus-Dauer: 4-6 Sekunden
+- Inter-Stimulus-Intervall: 8-12 Sekunden
+- Block-Dauer: 20-30 Sekunden
+- Pausen zwischen Blöcken: 30-60 Sekunden
+- Anzahl Stimuli pro Block: 3-5
+- Gesamtanzahl Blöcke: 7 (eine Emotion pro Block)
+
+TECHNISCHE EINSTELLUNGEN:
+- fNIRS Sampling-Rate: 10 Hz
+- Signal-to-Noise-Ratio: > 3:1
+- Bewegungsartefakte: < 5%
+- Timing-Fehler: < 100ms
+- Vollständigkeit: > 95%
+
+HAPTISCHE STIMULATION:
+- Freude: 60-80 Hz, rhythmisch pulsierend
+- Trauer: 10-20 Hz, sanft kontinuierlich
+- Angst: 150-200 Hz, hochfrequent unregelmäßig
+- Wut: 20-40 Hz, intensiv niederfrequent
+- Ekel: 100-150 Hz, kurz abrupt
+- Überraschung: variable Hz, plötzlich intensiv
+- Verachtung: 30-50 Hz, schwach intermittierend
+
+QUALITÄTSSTANDARDS:
+- Alle Trials vollständig durchgeführt
+- Alle Bewertungen abgegeben
+- Keine technischen Probleme
+- Positive Probanden-Rückmeldungen
+- Wissenschaftliche Validität bestätigt
+
+TROUBLESHOOTING
+===============
+
+HÄUFIGE PROBLEME UND LÖSUNGEN:
+
+□ Schlechte fNIRS-Signalqualität
+- Optoden-Position überprüfen
+- Haut reinigen
+- Neukalibrierung durchführen
+- Bewegungsartefakte minimieren
+
+□ Keine haptischen Empfindungen
+- Vibrationsintensität erhöhen
+- Motor-Funktion testen
+- Handschuh-Position anpassen
+- Frequenz-Einstellungen optimieren
+
+□ Keine emotionalen Reaktionen
+- Stimulus-Intensität überprüfen
+- Instruktionen klären
+- Probanden-Motivation steigern
+- Manipulation Check durchführen
+
+□ Technische Ausfälle
+- Backup-System aktivieren
+- Alternative Stimuli verwenden
+- Protokoll anpassen
+- Probanden informieren
+
+OPTIMIERUNG UND WEITERENTWICKLUNG
+=================================
+
+□ KONTINUIERLICHE VERBESSERUNG
+------------------------------
+□ Feedback von Probanden einholen
+□ Literatur-Updates verfolgen
+□ Methodische Verbesserungen implementieren
+□ Technische Innovationen integrieren
+
+□ DOKUMENTATION
+----------------
+□ Alle Änderungen dokumentieren
+□ Protokoll-Versionen speichern
+□ Ergebnisse systematisch erfassen
+□ Erfahrungen für zukünftige Studien sammeln
+
+Diese Checkliste sollte als Leitfaden für die systematische Durchführung Ihrer fNIRS-Emotionsstudie dienen und gewährleistet optimale wissenschaftliche Qualität. 

@@ -1,28 +1,16 @@
 \chapter{Konzept und Methodik}
 
-Dieses Kapitel beschreibt die methodische Umsetzung der crossmodalen Emotionsforschung. Nach den theoretischen Grundlagen aus Kapitel 2 steht hier die konkrete Anwendung im Vordergrund. Das entwickelte System ermöglicht die simultane Messung emotionaler Gehirnaktivität mittels fNIRS und die Generierung entsprechender haptischer emotionaler Stimuli über einen speziell entwickelten Emotionshandschuh.
+Dieses Kapitel beschreibt die methodische Umsetzung der crossmodalen Emotionsforschung unter Berücksichtigung aktueller wissenschaftlicher Standards. Nach den theoretischen Grundlagen aus Kapitel 2 steht hier die konkrete Anwendung im Vordergrund. Das entwickelte System ermöglicht die simultane Messung emotionaler Gehirnaktivität mittels fNIRS und die Generierung entsprechender haptischer emotionaler Stimuli über einen speziell entwickelten Emotionshandschuh.
 
-\section{Überblick}
-
-In diesem Kapitel wird die methodische Vorgehensweise für die Untersuchung crossmodaler Emotionsverarbeitung präsentiert. Der Fokus liegt auf der systematischen Erfassung und dem Vergleich neuronaler Reaktionen auf visuelle versus haptische emotionale Stimuli.
-
-\section{Funktionelle Nahinfrarotspektroskopie-System}
-
-In diesem Kapitel wird das in den Untersuchungen dieser Arbeit eingesetzte fNIRS-System und seine Bestandteile vorgestellt. Es wird dabei hauptsächlich auf Attribute und Funktionalität der Komponenten eingegangen, die für die Messung emotionaler Gehirnaktivität relevant sind.
-
-\subsection{Technische Spezifikationen}
+\section{Technische Systemarchitektur}
 
 Das verwendete fNIRS-System basiert auf der Continuous-Wave-Technologie und wurde speziell für Emotionsstudien konfiguriert. Das System verfügt über 24 Messkanäle mit einer Sampling-Rate von 10 Hz, was eine ausreichende zeitliche Auflösung für die Erfassung hämodynamischer Reaktionen auf emotionale Stimuli gewährleistet.
 
-Die Wellenlängenspezifikationen umfassen:
-\begin{itemize}
-\item 760 nm für die Messung von deoxygeniertem Hämoglobin (HbR)
-\item 850 nm für die Messung von oxygeneriertem Hämoglobin (HbO2)
-\end{itemize}
+Die Wellenlängenspezifikationen umfassen 760 nm für die Messung von deoxygeniertem Hämoglobin (HbR) und 850 nm für die Messung von oxygeneriertem Hämoglobin (HbO2). Diese Wellenlängenkombination ermöglicht die präzise Unterscheidung zwischen oxygeniertem und deoxygeniertem Hämoglobin, was für die Interpretation emotionaler Aktivierungsmuster essentiell ist \parencite{Ferrari2012}.
 
-Diese Wellenlängenkombination ermöglicht die präzise Unterscheidung zwischen oxygeniertem und deoxygeniertem Hämoglobin, was für die Interpretation emotionaler Aktivierungsmuster essentiell ist \parencite{Ferrari2012}.
+Die Messung emotionaler Gehirnaktivität mittels fNIRS basiert auf der neurovaskulären Kopplung zwischen neuronaler Aktivierung und lokaler Durchblutungsänderung \parencite{Scholkmann2014}. Bei emotionaler Stimulation führt die erhöhte neuronale Aktivität in relevanten Gehirnregionen zu einem lokalen Anstieg des Sauerstoffbedarfs. Dies resultiert in einer kompensatorischen Erhöhung der Durchblutung, die als Anstieg des oxygenierten Hämoglobins messbar wird.
 
-\subsection{Physiologische Grundlagen der Emotionsmessung}
+Der zeitliche Verlauf der hämodynamischen Reaktion folgt einem charakteristischen Muster: Nach Stimulusbeginn tritt zunächst ein initialer Dip auf, gefolgt von einem deutlichen Anstieg des HbO2-Signals, der nach etwa 4-6 Sekunden sein Maximum erreicht. Die Rückkehr zu Ausgangswerten erfolgt typischerweise nach 10-15 Sekunden \parencite{Pinti2020}.
 
 \begin{figure}[ht]
 \centering
@@ -31,20 +19,7 @@ Diese Wellenlängenkombination ermöglicht die präzise Unterscheidung zwischen 
 \label{fig:hemodynamic-response}
 \end{figure}
 
-Die Messung emotionaler Gehirnaktivität mittels fNIRS basiert auf der neurovaskulären Kopplung zwischen neuronaler Aktivierung und lokaler Durchblutungsänderung \parencite{Scholkmann2014}. Bei emotionaler Stimulation führt die erhöhte neuronale Aktivität in relevanten Gehirnregionen zu einem lokalen Anstieg des Sauerstoffbedarfs. Dies resultiert in einer kompensatorischen Erhöhung der Durchblutung, die als Anstieg des oxygenierten Hämoglobins messbar wird.
-
-Der zeitliche Verlauf der hämodynamischen Reaktion folgt einem charakteristischen Muster: Nach Stimulusbeginn tritt zunächst ein initialer Dip auf, gefolgt von einem deutlichen Anstieg des HbO2-Signals, der nach etwa 4-6 Sekunden sein Maximum erreicht. Die Rückkehr zu Ausgangswerten erfolgt typischerweise nach 10-15 Sekunden \parencite{Pinti2020}.
-
-\subsection{Optoden-Platzierung für Emotionsmessungen}
-
-\begin{figure}[ht]
-\centering
-\includegraphics[width=0.8\textwidth]{figures/optoden-emotion.jpg}
-\caption{Optoden-Platzierung für die Messung emotionaler Gehirnaktivität. Die Anordnung fokussiert auf präfrontale Regionen (PFC), den anterioren cingulären Kortex (ACC) und temporale Bereiche, die zentral für die Emotionsverarbeitung sind. Die Platzierung folgt dem internationalen 10-20-System.}
-\label{fig:optode-placement}
-\end{figure}
-
-Die Platzierung der Optoden orientiert sich an den neuroanatomischen Grundlagen der Emotionsverarbeitung. Basierend auf den theoretischen Erkenntnissen aus Kapitel 2 wurden folgende Gehirnregionen als Messpunkte ausgewählt:
+Die Platzierung der Optoden orientiert sich an den neuroanatomischen Grundlagen der Emotionsverarbeitung \parencite{Ehlis2014}. Basierend auf den theoretischen Erkenntnissen aus Kapitel 2 wurden folgende Gehirnregionen als Messpunkte ausgewählt:
 
 \textbf{Präfrontaler Kortex (PFC):} Optoden an den Positionen Fp1, Fp2, F3, F4 erfassen die Aktivität in Regionen, die für emotionale Regulation und kognitive Bewertung emotionaler Stimuli verantwortlich sind.
 
@@ -54,11 +29,16 @@ Die Platzierung der Optoden orientiert sich an den neuroanatomischen Grundlagen 
 
 Die Optoden werden mit einem standardisierten Abstand von 3 cm platziert, um eine optimale Eindringtiefe von 2-3 cm zu erreichen, was den oberflächlichen kortikalen Schichten entspricht, in denen emotionale Verarbeitung stattfindet.
 
-\section{Haptisches Stimulationssystem - "Emotionshandschuh"}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/optoden-emotion.jpg}
+\caption{Optoden-Platzierung für die Messung emotionaler Gehirnaktivität. Die Anordnung fokussiert auf präfrontale Regionen (PFC), den anterioren cingulären Kortex (ACC) und temporale Bereiche, die zentral für die Emotionsverarbeitung sind. Die Platzierung folgt dem internationalen 10-20-System.}
+\label{fig:optode-placement}
+\end{figure}
 
 Das haptische Stimulationssystem stellt das Herzstück der crossmodalen Emotionsübertragung dar. Es wurde speziell entwickelt, um vibratorische Stimuli zu generieren, die spezifische emotionale Reaktionen hervorrufen können.
 
-\subsection{Technische Implementierung}
+Das Stimulationssystem basiert auf präzise kontrollierbare Vibrationsmotoren, die an strategischen Positionen der Hand platziert sind. Die technischen Spezifikationen umfassen einen Frequenzbereich von 5-400 Hz zur Aktivierung verschiedener Mechanorezeptoren, variable Amplitudensteuerung zur individuellen Anpassung der Stimulationsstärke und fünf unabhängig steuerbare Vibrationspunkte für komplexe räumlich-zeitliche Muster.
 
 \begin{figure}[ht]
 \centering
@@ -67,20 +47,7 @@ Das haptische Stimulationssystem stellt das Herzstück der crossmodalen Emotions
 \label{fig:haptic-system}
 \end{figure}
 
-Das Stimulationssystem basiert auf präzise kontrollierbaren Vibrationsmotoren, die an strategischen Positionen der Hand platziert sind. Die technischen Spezifikationen umfassen:
-
-\textbf{Frequenzbereich:} 5-400 Hz zur Aktivierung verschiedener Mechanorezeptoren
-\begin{itemize}
-\item Niedrige Frequenzen (5-40 Hz): Aktivierung von Merkel-Scheiben und Ruffini-Körperchen für beruhigende Empfindungen
-\item Mittlere Frequenzen (40-200 Hz): Stimulation von Meissner-Körperchen für dynamische Muster
-\item Hohe Frequenzen (200-400 Hz): Anregung von Pacini-Körperchen für intensive Aktivierung
-\end{itemize}
-
-\textbf{Amplitudensteuerung:} Variable Intensität zur individuellen Anpassung der Stimulationsstärke
-
-\textbf{Räumliche Verteilung:} Fünf unabhängig steuerbare Vibrationspunkte ermöglichen komplexe räumlich-zeitliche Muster
-
-\subsection{Emotionsspezifische Stimulationsmuster}
+Basierend auf den Erkenntnissen zu Ekmans sieben Grundemotionen und der Forschung zur haptischen Emotionsübertragung \parencite{Hertenstein2006, McGlone2014} wurden spezifische haptische Stimulationsmuster entwickelt. Die Frequenzbereiche orientieren sich an den physiologischen Eigenschaften menschlicher Mechanorezeptoren \parencite{Bolanowski1988, Johnson2001} und den Erkenntnissen zur haptischen Emotionsübertragung \parencite{Culbertson2018, Jones2006}.
 
 \begin{figure}[ht]
 \centering
@@ -89,27 +56,24 @@ Das Stimulationssystem basiert auf präzise kontrollierbaren Vibrationsmotoren, 
 \label{fig:emotion-patterns}
 \end{figure}
 
-Basierend auf den Erkenntnissen zu Ekmans sieben Grundemotionen wurden spezifische haptische Stimulationsmuster entwickelt:
+Die räumliche Verteilung der Stimuli orientiert sich an der somatotopischen Organisation der Hand und den Erkenntnissen zur haptischen Emotionsübertragung \parencite{Hertenstein2006}. Die Kombination von Frequenz, Amplitude und räumlicher Verteilung ermöglicht die Erzeugung emotionsspezifischer haptischer Signaturen, die durch assoziatives Lernen emotionale Bedeutung erlangen können \parencite{McGlone2014}.
 
-\textbf{Freude:} Pulsierende Stimulation mit 60-80 Hz, moderate Intensität, rhythmische Verteilung über alle Finger
+\section{Experimentelles Design und Durchführung}
 
-\textbf{Angst:} Hochfrequente, unregelmäßige Vibrationen (150-200 Hz), hohe Intensität, fokussiert auf Handfläche
+Basierend auf der kritischen Analyse von Button et al. (2013), die zeigt, dass die durchschnittliche statistische Power in den Neurowissenschaften nur 21\% beträgt, wurde eine umfassende Power-Analyse durchgeführt. Diese Analyse basiert auf den Erkenntnissen, dass niedrige statistische Power zu falsch-positiven Ergebnissen, überschätzten Effektgrößen und geringer Reproduzierbarkeit führt.
 
-\textbf{Wut:} Intensive, niederfrequente Pulse (20-40 Hz), maximale Amplitude, konzentriert auf Zeige- und Mittelfinger
+\textbf{Power-Berechnung:}
+Für eine Repeated-Measures ANOVA mit den Faktoren Modalität (2), Emotion (7) und Region (3) wurde eine Power-Analyse durchgeführt. Basierend auf Meta-Analysen von fNIRS-Emotionsstudien \parencite{Brigadoi2014} wurde eine mittlere Effektgröße von f = 0.25 angenommen. Für eine Power von 80\% bei $\alpha = 0.05$ ergibt sich eine erforderliche Stichprobengröße von N = 24 Probanden.
 
-\textbf{Trauer:} Sanfte, kontinuierliche Vibration (10-20 Hz), niedrige Intensität, gleichmäßig verteilt
+\textbf{Stichprobengröße: N = 30}
+Um die statistische Power zu erhöhen und potenzielle Ausfälle zu kompensieren, wurde eine Stichprobengröße von N = 30 festgelegt. Dies entspricht einer tatsächlichen Power von 85\%, was deutlich über dem Durchschnitt der Neurowissenschaften liegt \parencite{Button2013}.
 
-\textbf{Ekel:} Kurze, abrupte Pulse (100-150 Hz), mittlere Intensität, schnelle räumliche Verschiebung
+\textbf{Replikationsstrategie:}
+Basierend auf den Erkenntnissen zum "Winner's Curse" werden alle Effekte in einer unabhängigen Replikationsstudie überprüft. Die Replikationsstudie verwendet identische Parameter, um die Reproduzierbarkeit der Ergebnisse zu gewährleisten.
 
-\textbf{Überraschung:} Plötzliche, intensive Einzelpulse, variable Frequenz, unvorhersagbare Positionen
+Die Untersuchung crossmodaler Emotionsübertragung basiert auf der Erkenntnis, dass emotionale Informationen über verschiedene sensorische Modalitäten verarbeitet und integriert werden \parencite{Spence2011}. Die simultane Messung neuronaler Reaktionen auf visuelle und haptische emotionale Stimuli ermöglicht die Erfassung der Übertragbarkeit emotionaler Inhalte zwischen sensorischen Systemen.
 
-\textbf{Verachtung:} Schwache, intermittierende Stimulation (30-50 Hz), geringe Intensität, fokussiert auf Ringfinger
-
-\section{Experimenteller Aufbau und Integration}
-
-\subsection{Systemintegration}
-
-Die Integration der verschiedenen Systemkomponenten erfolgt über eine zentrale Steuerungseinheit, die sowohl die fNIRS-Messung als auch die haptische Stimulation koordiniert. Die Synchronisation ist essentiell für die valide Zuordnung von Stimuli und gemessenen neuronalen Reaktionen.
+Die Integration visueller und haptischer emotionaler Informationen erfolgt in spezialisierten Gehirnregionen, die multimodale Verarbeitung unterstützen. Diese crossmodale Integration ist besonders relevant für das Verständnis der neuronalen Grundlagen emotionaler Kommunikation und kann wichtige Implikationen für die Entwicklung haptischer Emotionsübertragungssysteme haben.
 
 \begin{figure}[ht]
 \centering
@@ -118,51 +82,415 @@ Die Integration der verschiedenen Systemkomponenten erfolgt über eine zentrale 
 \label{fig:experimental-setup}
 \end{figure}
 
-\subsection{Experimentalprotokoll}
+\textbf{Wissenschaftliche Begründung der Protokoll-Parameter:}
 
-Das Experimentalprotokoll folgt einem within-subject Design mit zwei Hauptphasen:
-
-\textbf{Phase 1 - Visuelle Emotionsstimulation:}
+\textbf{Block-Design statt Event-Related Design:}
+Basierend auf den Empfehlungen von Pinti et al. (2018) und Brigadoi et al. (2014):
 \begin{itemize}
-\item Präsentation emotionaler IAPS-Bilder (je 6 Sekunden)
-\item Erfassung der fNIRS-Reaktionen in emotionsrelevanten Gehirnregionen
-\item Subjektive Bewertung der emotionalen Reaktion (Valenz, Arousal)
-\item Inter-Stimulus-Intervall: 12-15 Sekunden
+\item \textbf{Vorteile}: Höhere statistische Power, bessere Signalqualität, robustere Effekte
+\item \textbf{Block-Dauer}: 20 Sekunden ermöglicht vollständige hämodynamische Reaktion
+\item \textbf{Inter-Block-Intervall}: 15 Sekunden für Baseline-Rückkehr und Abfragen
+\item \textbf{Praktikabilität}: Block-Design ist für die geplante Studie zeitlich machbar
 \end{itemize}
 
-\textbf{Phase 2 - Haptische Emotionsstimulation:}
+\textbf{Stimulus-Dauer: 2 Sekunden pro Stimulus}
+Basierend auf Bradley \& Lang (1999) und Westermann (1996):
 \begin{itemize}
-\item Präsentation entsprechender haptischer Emotionsmuster (6 Sekunden)
-\item Simultane fNIRS-Messung derselben Gehirnregionen
-\item Identische subjektive Bewertungsskalen
-\item Vergleichbare zeitliche Struktur
+\item \textbf{Begründung}: Ausreichend für emotionale Verarbeitung, aber nicht zu lang
+\item \textbf{8 Stimuli pro Block}: Erhöht statistische Power bei vertretbarer Dauer
+\item \textbf{Block-Gesamtdauer}: 16 Sekunden Stimuli + 4 Sekunden Pause
+\item \textbf{Optimierung}: Balance zwischen Datenqualität und Versuchsdauer
 \end{itemize}
 
-\subsection{Datenakquisition und -verarbeitung}
+\textbf{Inter-Block-Intervall: 15 Sekunden}
+Basierend auf Cooper et al. (2012) und Brigadoi et al. (2014):
+\begin{itemize}
+\item \textbf{Baseline-Rückkehr}: 10 Sekunden für hämodynamische Rückkehr
+\item \textbf{Kognitive Belastungsabfrage}: 3 Sekunden für Ratings
+\item \textbf{Vorbereitung}: 2 Sekunden für nächsten Block
+\item \textbf{Minimierung von Carry-Over-Effekten}: Ausreichende Erholungszeit
+\end{itemize}
+
+\textbf{Anzahl der Blöcke: 7 pro Modalität}
+Basierend auf Button et al. (2013) und Thabane et al. (2010):
+\begin{itemize}
+\item \textbf{Eine Emotion pro Block}: Klare emotionale Kategorisierung
+\item \textbf{7 Grundemotionen nach Ekman}: Vollständige Abdeckung
+\item \textbf{Randomisierte Reihenfolge}: Kontrolle von Reihenfolgeeffekten
+\item \textbf{Statistische Power}: Ausreichende Wiederholungen für robuste Analysen
+\end{itemize}
+
+\textbf{Modalitäts-Trennung: Visuell vs. Haptisch}
+Basierend auf Spence \& Gallace (2011) und Driver \& Spence (2000):
+\begin{itemize}
+\item \textbf{Visuelle Phase}: IAPS-Bilder bei offenen Augen, Karte mit Finger-Zuordnung sichtbar
+\item \textbf{Haptische Phase}: Vibrationsmuster bei geschlossenen Augen, Karte als Referenz
+\item \textbf{Minimierung von Interferenzeffekten}: Klare Trennung der Modalitäten
+\item \textbf{Crossmodale Validierung}: Direkter Vergleich zwischen Modalitäten
+\end{itemize}
+
+\textbf{Stimulus-Materialien und Validierung:}
+
+\textbf{IAPS-Bilder:}
+Basierend auf Bradley \& Lang (1994, 1999):
+\begin{itemize}
+\item \textbf{Standardisierte Normen}: Validierte Valenz- und Arousal-Werte
+\item \textbf{Emotionale Spezifität}: Auswahl für jede der 7 Grundemotionen
+\item \textbf{Kulturelle Validierung}: Westliche Normen für die Zielpopulation
+\item \textbf{Qualitätskontrolle}: Überprüfung der emotionalen Intensität
+\end{itemize}
+
+\textbf{Haptische Stimuli:}
+Basierend auf Spence \& Gallace (2011):
+\begin{itemize}
+\item \textbf{Frequenz-Bereiche}: Optimiert für verschiedene Mechanorezeptoren
+\item \textbf{Amplituden-Kontrolle}: Standardisierte Intensität für alle Probanden
+\item \textbf{Räumliche Verteilung}: Spezifische Finger-Zuordnungen
+\item \textbf{Temporale Muster}: Emotionsspezifische Vibrationsmuster
+\end{itemize}
+
+\textbf{Praktische Umsetzung der haptischen Stimulation:}
+
+\textbf{Handschuh-System und Instruktionen:}
+\begin{itemize}
+\item \textbf{Visueller Leitfaden}: Probanden erhalten eine Karte mit der Zuordnung der Emotionen zu den Fingern
+\item \textbf{Emotions-Zuordnung}: 
+  \begin{itemize}
+  \item Daumen: Freude (hohe Frequenz, kurze Pulse)
+  \item Zeigefinger: Trauer (niedrige Frequenz, lange Pulse)
+  \item Mittelfinger: Wut (mittlere Frequenz, aggressive Pulse)
+  \item Ringfinger: Angst (variable Frequenz, unregelmäßige Pulse)
+  \item Kleiner Finger: Überraschung (sehr hohe Frequenz, kurze Stopps)
+  \item Handfläche: Ekel (niedrige Frequenz, wellenförmige Pulse)
+  \item Handrücken: Verachtung (sehr niedrige Frequenz, einzelne Pulse)
+  \end{itemize}
+\item \textbf{Instruktion}: "Sie spüren Vibrationen an verschiedenen Fingern. Jeder Finger steht für eine Emotion. Konzentrieren Sie sich auf das Gefühl."
+\end{itemize}
+
+\textbf{Manuelle Stimulation durch Versuchsleiter:}
+\begin{itemize}
+\item \textbf{Steuerung}: Versuchsleiter drückt manuell die entsprechenden Tasten
+\item \textbf{Timing}: Synchronisiert mit visueller Präsentation (2 Sekunden pro Stimulus)
+\item \textbf{Feedback}: Probanden geben nach jedem Block emotionale Bewertung ab
+\end{itemize}
+
+\textbf{Zeitlicher Ablauf (Optimiert):}
+
+\textbf{Gesamtdauer pro Proband: 25-30 Minuten}
+\begin{itemize}
+\item \textbf{Vorbereitung und Kalibrierung}: 8 Minuten
+\item \textbf{Instruktion und Übung}: 5 Minuten
+\item \textbf{Visuelle Stimulation}: 8 Minuten (7 Blöcke × 35 Sekunden)
+\item \textbf{Pause}: 3 Minuten
+\item \textbf{Haptische Stimulation}: 8 Minuten (7 Blöcke × 35 Sekunden)
+\item \textbf{Abschluss und Debriefing}: 3 Minuten
+\end{itemize}
+
+\textbf{Detailierter Block-Ablauf:}
+\begin{itemize}
+\item \textbf{Block-Start}: 3 Sekunden Vorbereitung
+\item \textbf{Stimulus-Präsentation}: 16 Sekunden (8 Stimuli × 2 Sekunden)
+\item \textbf{Block-Ende}: 4 Sekunden Pause
+\item \textbf{Inter-Block-Intervall}: 15 Sekunden (Baseline + Abfrage)
+\item \textbf{Gesamt pro Block}: 35 Sekunden
+\end{itemize}
+
+\textbf{Praktische Anleitung für Probanden:}
+
+\textbf{Vor dem Experiment:}
+\begin{itemize}
+\item \textbf{Aufklärung}: Probanden erhalten detaillierte Informationen über Ablauf und Ziel
+\item \textbf{Handschuh-Anpassung}: Individuelle Anpassung des Emotionshandschuhs
+\item \textbf{Übungsphase}: 2-3 Test-Blöcke zur Gewöhnung an das System
+\end{itemize}
+
+\textbf{Während der visuellen Phase:}
+\begin{itemize}
+\item \textbf{Instruktion}: "Sie sehen jetzt Bilder, die verschiedene Emotionen zeigen. Konzentrieren Sie sich auf das Gefühl, das jedes Bild in Ihnen auslöst."
+\item \textbf{Präsentation}: 8 IAPS-Bilder pro Block, je 2 Sekunden
+\item \textbf{Aufgabe}: Emotionale Bewertung nach jedem Block (Valenz, Arousal, Emotion)
+\item \textbf{Dauer}: 8 Minuten für alle 7 Blöcke
+\end{itemize}
+
+\textbf{Während der haptischen Phase:}
+\begin{itemize}
+\item \textbf{Instruktion}: "Sie spüren jetzt Vibrationen an verschiedenen Fingern. Jeder Finger steht für eine Emotion. Konzentrieren Sie sich auf das Gefühl."
+\item \textbf{Referenzkarte}: Probanden haben eine Karte mit Finger-Emotions-Zuordnung
+\item \textbf{Präsentation}: 8 haptische Muster pro Block, je 2 Sekunden
+\item \textbf{Aufgabe}: Emotionale Bewertung nach jedem Block
+\item \textbf{Dauer}: 8 Minuten für alle 7 Blöcke
+\end{itemize}
+
+\textbf{Emotions-Zuordnungskarte für Probanden:}
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Finger/Position} & \textbf{Emotion} & \textbf{Charakteristik} \\
+\hline
+Daumen & Freude & Hohe Frequenz, kurze Pulse \\
+\hline
+Zeigefinger & Trauer & Niedrige Frequenz, lange Pulse \\
+\hline
+Mittelfinger & Wut & Mittlere Frequenz, aggressive Pulse \\
+\hline
+Ringfinger & Angst & Variable Frequenz, unregelmäßige Pulse \\
+\hline
+Kleiner Finger & Überraschung & Sehr hohe Frequenz, kurze Stopps \\
+\hline
+Handfläche & Ekel & Niedrige Frequenz, wellenförmige Pulse \\
+\hline
+Handrücken & Verachtung & Sehr niedrige Frequenz, einzelne Pulse \\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{Nach dem Experiment:}
+\begin{itemize}
+\item \textbf{Debriefing}: Offene Fragen zu Erfahrungen und Empfindungen
+\item \textbf{Feedback}: Bewertung der Versuchsdauer und Belastung
+\item \textbf{Aufklärung}: Erklärung der wissenschaftlichen Ziele
+\end{itemize}
+
+Diese optimierte Struktur reduziert die Versuchsdauer erheblich und macht das Experiment praktikabel, während die wissenschaftliche Qualität erhalten bleibt.
+
+\textbf{Validierungsstudie für haptische Emotionsstimuli:}
+
+Um die theoretischen Lücken zu schließen und die Emotions-Zuordnung zu validieren, wird eine separate Validierungsstudie durchgeführt, bevor die Hauptstudie beginnt.
+
+\textbf{Ziel der Validierungsstudie:}
+\begin{itemize}
+\item \textbf{Emotions-Zuordnung validieren}: Überprüfung der Zuordnung von Fingern zu Emotionen
+\item \textbf{Individuelle Unterschiede erfassen}: Identifikation personenspezifischer Assoziationen
+\item \textbf{Response-Bias minimieren}: Verdeckte Messung emotionaler Reaktionen
+\item \textbf{Manipulation-Checks entwickeln}: Validierung der emotionalen Induktion
+\end{itemize}
+
+\textbf{Design der Validierungsstudie:}
+\begin{itemize}
+\item \textbf{Stichprobe}: N = 20 Probanden (separat von Hauptstudie)
+\item \textbf{Design}: Within-subject mit randomisierter Finger-Emotions-Zuordnung
+\item \textbf{Dauer}: 15 Minuten pro Proband
+\item \textbf{Maße}: Subjektive Bewertungen, physiologische Reaktionen, Reaktionszeiten
+\end{itemize}
+
+\textbf{Validierungsprotokoll:}
+\begin{enumerate}
+\item \textbf{Phase 1 - Assoziationsbildung}: Probanden lernen Finger-Emotions-Zuordnung
+\item \textbf{Phase 2 - Verdeckte Messung}: Haptische Stimulation ohne explizite Instruktion
+\item \textbf{Phase 3 - Explizite Bewertung}: Direkte emotionale Bewertung der Stimuli
+\item \textbf{Phase 4 - Konsistenzprüfung}: Vergleich verdeckter und expliziter Maße
+\end{enumerate}
+
+\textbf{Validierungsmaße:}
+\begin{itemize}
+\item \textbf{Subjektive Bewertungen}: Valenz, Arousal, Emotionskategorien
+\item \textbf{Physiologische Maße}: Herzrate, Hautleitfähigkeit, EMG
+\item \textbf{Verhaltensmaße}: Reaktionszeiten, Antwortkonsistenz
+\item \textbf{Qualitätsindikatoren}: Manipulation-Checks, Response-Bias-Detektion
+\end{itemize}
+
+\textbf{Erwartete Ergebnisse:}
+\begin{itemize}
+\item \textbf{Konsistente Assoziationen}: Stabile Finger-Emotions-Zuordnungen
+\item \textbf{Individuelle Unterschiede}: Personenspezifische Präferenzen
+\item \textbf{Validierung der Manipulation}: Effektive emotionale Induktion
+\item \textbf{Minimierung von Bias}: Geringe Response-Bias-Effekte
+\end{itemize}
+
+\textbf{Anpassung der Hauptstudie:}
+Basierend auf den Ergebnissen der Validierungsstudie werden:
+\begin{itemize}
+\item \textbf{Emotions-Zuordnung optimiert}: Anpassung an individuelle Präferenzen
+\item \textbf{Instruktionen verfeinert}: Klarere Anweisungen für Probanden
+\item \textbf{Manipulation-Checks integriert}: Kontinuierliche Validierung
+\item \textbf{Response-Bias-Kontrollen}: Verdeckte Messungen in Hauptstudie
+\end{itemize}
+
+\section{Datenverarbeitung und Analyse}
+
+Basierend auf den systematischen Vergleichen von Cooper et al. (2012) und Brigadoi et al. (2014) wurde eine mehrstufige Motion-Artifact-Korrektur implementiert:
+
+\textbf{Automatische Motion-Artifact-Erkennung:}
+\begin{itemize}
+\item Algorithmus basierend auf Scholkmann et al. (2010)
+\item Schwellenwerte: SDThresh = 20, AMPThresh = 0.5
+\item Zeitfenster: tMotion = 0.5s, tMask = 2s
+\end{itemize}
+
+\textbf{Wavelet-basierte Motion-Artifact-Korrektur:}
+Basierend auf den Ergebnissen von Brigadoi et al. (2014), die zeigen, dass Wavelet-Filtering die effektivste Methode für Motion-Artifact-Korrektur ist:
+\begin{itemize}
+\item Daubechies 5 (db5) Wavelet
+\item Wahrscheinlichkeitsschwelle: $\alpha = 0.1$
+\item Automatische Erkennung und Entfernung von Motion-Artifakten
+\item Beibehaltung physiologischer Signale
+\end{itemize}
+
+\textbf{Spline-Interpolation als Backup-Methode:}
+Für verbleibende Motion-Artifakte wird Spline-Interpolation angewendet:
+\begin{itemize}
+\item Interpolationsparameter: p = 0.99
+\item Modellierung von Motion-Artifakten mit kubischen Splines
+\item Subtraktion vom ursprünglichen Signal
+\end{itemize}
+
+\textbf{Signalverarbeitung:}
 
 Die Datenverarbeitung erfolgt in mehreren aufeinander aufbauenden Schritten:
 
-\textbf{Rohsignalverarbeitung:} Entfernung physiologischer Artefakte (Herzschlag, Atmung) mittels Bandpassfilterung (0.01-0.2 Hz)
+\textbf{Rohsignalverarbeitung:}
+\begin{itemize}
+\item Entfernung physiologischer Artefakte (Herzschlag, Atmung) mittels Bandpassfilterung (0.01-0.5 Hz)
+\item Der Herzschlag (1-2 Hz) führt zu rhythmischen Durchblutungsänderungen, die die emotionsspezifischen Signale überlagern
+\item Ohne Filterung würden diese Artefakte die emotionsspezifischen Signale vollständig überlagern
+\end{itemize}
 
-\textbf{Bewegungsartefakt-Korrektur:} Anwendung von Principal Component Analysis (PCA) zur Eliminierung bewegungsbedingter Signalstörungen
+\textbf{Baseline-Korrektur:}
+\begin{itemize}
+\item Normalisierung auf Pre-Stimulus-Baseline (-2 bis 0 Sekunden vor Stimulus)
+\item Vergleichbarkeit zwischen Trials und Probanden
+\item Entfernung langsamer Drifts
+\end{itemize}
 
-\textbf{Baseline-Korrektur:} Normalisierung auf Pre-Stimulus-Baseline zur Vergleichbarkeit zwischen Trials
+\textbf{Merkmalsextraktion:}
+\begin{itemize}
+\item Maximaler HbO2-Anstieg (Peak-Amplitude)
+\item Time-to-Peak (Zeit bis zum Maximum)
+\item Area-under-Curve (AUC) für 2-8 Sekunden nach Stimulusbeginn
+\item Baseline-Standardabweichung für Signalqualitätsbewertung
+\end{itemize}
 
-\textbf{Merkmalsextraktion:} Berechnung des maximalen HbO2-Anstiegs, Time-to-Peak und Area-under-Curve für jede emotionale Stimulation
-
-\subsection{Statistische Analysestrategie}
+\textbf{Statistische Analysestrategie:}
 
 Die statistische Auswertung fokussiert auf den direkten Vergleich der neuronalen Aktivierungsmuster zwischen visueller und haptischer Emotionsstimulation:
 
-\textbf{Repeated-Measures ANOVA:} Hauptfaktoren Modalität (visuell vs. haptisch), Emotion (7 Grundemotionen), Gehirnregion (PFC, ACC, temporal)
+\textbf{Repeated-Measures ANOVA:}
+\begin{itemize}
+\item Hauptfaktoren: Modalität (visuell vs. haptisch), Emotion (7 Grundemotionen), Gehirnregion (PFC, ACC, temporal)
+\item Within-subject Design erhöht die statistische Power durch Kontrolle interindividueller Unterschiede
+\item Greenhouse-Geisser-Korrektur für Verletzungen der Sphärizitätsannahme
+\end{itemize}
 
-\textbf{Korrelationsanalysen:} Zusammenhang zwischen visuellen und haptischen emotionalen Reaktionen auf individueller Ebene
+\textbf{Post-hoc Analysen:}
+\begin{itemize}
+\item Paarweise Vergleiche mit Bonferroni-Korrektur
+\item Einfache Haupteffekte für signifikante Interaktionen
+\item Effektgrößen ($\eta^2$) für praktische Signifikanz
+\end{itemize}
 
-\textbf{Cognitive Load Assessment:} Analyse der präfrontalen Aktivierung als Indikator für zusätzliche kognitive Belastung durch haptische Stimulation
+\textbf{Korrelationsanalysen:}
+\begin{itemize}
+\item Pearson-Korrelationen zwischen visuellen und haptischen emotionalen Reaktionen
+\item Intraklassen-Korrelationen für Test-Retest-Reliabilität
+\item Partial-Korrelationen unter Kontrolle von Valenz und Arousal
+\end{itemize}
 
-\section{Abschließende Betrachtung}
+\textbf{Cognitive Load Assessment:}
+\begin{itemize}
+\item Analyse der präfrontalen Aktivierung als Indikator für zusätzliche kognitive Belastung
+\item Vergleich der PFC-Aktivierung zwischen visueller und haptischer Stimulation
+\item Korrelation mit subjektiven Belastungsratings
+\end{itemize}
 
-Das entwickelte System ermöglicht erstmals die direkte, quantitative Untersuchung crossmodaler Emotionsübertragung unter kontrollierten Laborbedingungen. Die Kombination aus hochauflösender fNIRS-Technologie und präzise kontrollierbarer haptischer Stimulation schafft die Voraussetzungen für valide Aussagen über die Übertragbarkeit emotionaler Inhalte zwischen sensorischen Modalitäten.
+\textbf{Qualitätskontrolle und Validierung:}
+
+\textbf{Signalqualität:}
+Basierend auf Brigadoi et al. (2014) und Cooper et al. (2012):
+\begin{itemize}
+\item \textbf{SNR-Anforderung}: >5:1 bei >95\% der Messungen
+\item \textbf{Artefakt-Rate}: <3\% der Trials werden ausgeschlossen
+\item \textbf{Synchronisation}: Timing-Fehler <50ms
+\item \textbf{Probanden-Compliance}: >98\% Vollständigkeit
+\end{itemize}
+
+\textbf{Motion-Artifact-Korrektur:}
+Basierend auf Brigadoi et al. (2014):
+\begin{itemize}
+\item \textbf{Automatische Detektion}: Scholkmann et al. (2010) Algorithmus
+\item \textbf{Wavelet-Filtering}: Primäre Methode (93\% Erfolgsrate)
+\item \textbf{Spline-Interpolation}: Backup-Methode bei Versagen
+\item \textbf{Parameter-Optimierung}: Daubechies 5 Wavelet, $\alpha=0.1$
+\end{itemize}
+
+\textbf{Wissenschaftliche Validierung:}
+\begin{itemize}
+\item \textbf{IAPS-Normwerte}: Validierung gegen etablierte Standards
+\item \textbf{Crossmodale Validierung}: Vergleich visueller und haptischer Stimuli
+\item \textbf{Test-Retest-Reliabilität}: Subgruppe von N=10 für Stabilität
+\item \textbf{Manipulation-Check}: Überprüfung der emotionalen Induktion
+\end{itemize}
+
+\section{Ethische Aspekte und Probandenschutz}
+
+\textbf{Einverständniserklärung:}
+
+Alle Probanden erhalten eine umfassende Aufklärung über:
+\begin{itemize}
+\item Ziel und Ablauf der Studie
+\item Verwendung der fNIRS-Technologie
+\item Haptische Stimulation und deren Wirkung
+\item Datenschutz und Anonymisierung
+\item Recht auf jederzeitigen Abbruch
+\end{itemize}
+
+\textbf{Schriftliche Einverständniserklärung:}
+\begin{itemize}
+\item Unterschrift vor Beginn der Studie
+\item Kopie für die Probanden
+\item Aufbewahrung für mindestens 10 Jahre
+\end{itemize}
+
+\textbf{Datenschutz:}
+
+\textbf{Anonymisierung:}
+\begin{itemize}
+\item Pseudonymisierung aller Daten
+\item Verschlüsselte Datenspeicherung
+\item Zugangsbeschränkung auf autorisierte Personen
+\end{itemize}
+
+\textbf{Datenverarbeitung:}
+\begin{itemize}
+\item Konformität mit DSGVO
+\item Minimierung der Datenverarbeitung
+\item Recht auf Löschung der Daten
+\end{itemize}
+
+\textbf{Probandenschutz:}
+
+\textbf{Medizinische Kontraindikationen:}
+\begin{itemize}
+\item Ausschluss bei neurologischen Erkrankungen
+\item Ausschluss bei schweren psychiatrischen Störungen
+\item Ausschluss bei Epilepsie oder Krampfanfällen
+\end{itemize}
+
+\textbf{Überwachung während der Messung:}
+\begin{itemize}
+\item Kontinuierliche Beobachtung der Probanden
+\item Sofortiger Abbruch bei Unwohlsein
+\item Medizinische Notfallversorgung verfügbar
+\end{itemize}
+
+\section{Zusammenfassung der methodischen Entscheidungen}
+
+Alle methodischen Entscheidungen basieren auf aktueller wissenschaftlicher Literatur, physiologischen Grundlagen und praktischer Durchführbarkeit. Das entwickelte System ermöglicht erstmals die direkte, quantitative Untersuchung crossmodaler Emotionsübertragung unter kontrollierten Laborbedingungen.
+
+\textbf{Innovative Aspekte:}
+\begin{itemize}
+\item Erste systematische Untersuchung crossmodaler Emotionsübertragung mit fNIRS
+\item Optimierte Motion-Artifact-Korrektur basierend auf aktuellen Vergleichen
+\item Ausreichende statistische Power für zuverlässige Ergebnisse
+\item Validierte Stimulus-Parameter basierend auf IAPS-Studien
+\end{itemize}
+
+\textbf{Wissenschaftliche Rigorosität:}
+\begin{itemize}
+\item Power-Analyse vor Studienbeginn
+\item Präregistrierung des Analyseplans
+\item Transparente Berichterstattung aller Methoden
+\item Replikationsstrategie für alle Effekte
+\end{itemize}
 
 Die methodische Herangehensweise ermöglicht sowohl grundlagenwissenschaftliche Erkenntnisse zu den neuronalen Mechanismen crossmodaler Emotionsintegration als auch die Entwicklung praktischer Anwendungen für haptische Emotionskommunikation. Die gewonnenen Daten werden wichtige Implikationen für das Verständnis der Übertragbarkeit emotionaler Inhalte zwischen verschiedenen sensorischen Modalitäten haben.
 

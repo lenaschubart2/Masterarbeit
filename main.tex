@@ -11,6 +11,8 @@
 \usepackage{xcolor}
 \usepackage{colortbl}
 \usepackage{multicol}
+\usepackage{geometry}
+\usepackage{titling}
 \graphicspath{{figures/}}
 
 % Überschriftengrößen auf 11pt setzen
@@ -23,9 +25,68 @@
 % \addbibresource{bibliography/common.bib}
 \addbibresource{bibliography/literatur.bib}
 
+% Deckblatt-Formatierung
+\pretitle{\begin{center}\LARGE\bfseries}
+\posttitle{\end{center}}
+\preauthor{\begin{center}\large}
+\postauthor{\end{center}}
+\predate{\begin{center}\large}
+\postdate{\end{center}}
+
 \begin{document}
 
 \frontmatter  % Start Roman numerals for front matter
+
+% Deckblatt
+\begin{titlepage}
+\begin{center}
+
+% Titel mit vertikaler Linie
+{\LARGE\bfseries \rule{2pt}{1.2em} MASTERARBEIT}\\[2cm]
+
+% Untertitel
+{\large vorgelegt an der Technischen Hochschule Würzburg-Schweinfurt\\
+in der Fakultät Informatik und Wirtschaftsinformatik zum Abschluss eines\\
+Studiums im Studiengang Digital Business Systems}\\[3cm]
+
+% Haupttitel
+{\LARGE\bfseries Emotionsverarbeitung durch\\
+visuelle vs. taktile Reize}\\[4cm]
+
+% Autor
+{\large Lena Schubart}\\[1cm]
+
+% Datum
+{\large Eingereicht am XX.XX.2025}\\[3cm]
+
+% Prüfer
+{\large Erstprüfer: Prof. Dr. Karsten Huffstadt}\\[0.5cm]
+{\large Zweitprüfer: Prof. Dr. Nicholas Müller}
+
+\end{center}
+\end{titlepage}
+
+% Eidesstattliche Erklärung
+\cleardoublepage
+\thispagestyle{empty}
+\begin{center}
+{\Large\textbf{Eidesstattliche Erklärung}}
+\end{center}
+
+\vspace{1cm}
+
+Hiermit erkläre ich an Eides statt, dass ich die vorliegende Masterarbeit selbstständig und ohne unerlaubte fremde Hilfe angefertigt habe. Alle verwendeten Quellen und Hilfsmittel sind vollständig angegeben.
+
+\vspace{1cm}
+
+\begin{center}
+\begin{tabular}{ll}
+Ort, Datum: & \underline{\hspace{4cm}} \\[0.5cm]
+Unterschrift: & \underline{\hspace{4cm}}
+\end{tabular}
+\end{center}
+
+\clearpage
 
 % Inhaltsverzeichnis
 \tableofcontents
@@ -41,7 +102,7 @@
 % Tabellenverzeichnis (List of Tables)
 \cleardoublepage
 \phantomsection
-\addcontentsline{toc}{chapter}{List of Tables}
+\addcontentsline{toc}{chapter}{Tabellenverzeichnis}
 \listoftables
 \clearpage
 
@@ -56,8 +117,6 @@
 \textbf{ACC} -- Anterior Cingulate Cortex\\
 \textbf{ANOVA} -- Analysis of Variance\\
 \textbf{BCI} -- Brain-Computer Interface\\
-\textbf{CMS} -- Content Management System\\
-\textbf{CRM} -- Customer Relationship Management\\
 \textbf{CT} -- C-taktile Fasern\\
 \textbf{dlPFC} -- Dorsolateraler Präfrontaler Kortex\\
 \textbf{EBA} -- Extrastriataler Körperbereich\\
@@ -68,24 +127,23 @@
 \textbf{GABA} -- Gamma-Aminobuttersäure\\
 \textbf{HbO} -- oxygeniertes Hämoglobin\\
 \textbf{HbR} -- deoxygeniertes Hämoglobin\\
-\textbf{HCI} -- Human-Computer Interaction\\
 \textbf{HPA} -- Hypothalamus-Hypophysen-Nebennierenrinden-Achse\\
 \textbf{Hz} -- Hertz\\
 \textbf{IAPS} -- International Affective Picture System\\
-\textbf{KPI} -- Key Performance Indicator\\
-\columnbreak
+\textbf{ISI} -- Inter-Stimulus-Interval\\
 \textbf{LED} -- Leuchtdiode\\
 \textbf{nm} -- Nanometer\\
 \textbf{OFC} -- Orbitofrontaler Kortex\\
 \textbf{PAG} -- Periaquäduktaler Grauer\\
 \textbf{PCA} -- Principal Component Analysis\\
 \textbf{PCC} -- Posteriorer Cingulärer Kortex\\
+\textbf{ROI} -- Region of Interest\\
 \textbf{S1} -- Primärer somatosensorischer Kortex\\
 \textbf{S2} -- Sekundärer somatosensorischer Kortex\\
+\textbf{SAM} -- Self-Assessment Manikin\\
 \textbf{SD} -- Standardabweichung\\
+\textbf{SNR} -- Signal-to-Noise Ratio\\
 \textbf{STS} -- Superiorer temporaler Sulcus\\
-\textbf{UI} -- User Interface\\
-\textbf{UX} -- User Experience\\
 \textbf{vmPFC} -- Ventromedialer Präfrontaler Kortex\\
 \textbf{VPL} -- Ventraler posteriorer lateraler Kern\\
 \textbf{VPM} -- Ventraler posteriorer medialer Kern\\
@@ -100,20 +158,21 @@
 
 \mainmatter  % Start Arabic numerals for main content
 
+\input{chapters/abstract}
 \input{chapters/introduction}
 \input{chapters/theorie}
 \input{chapters/konzept}
 \input{chapters/Auswertung}
+\input{chapters/discussion}
+\input{chapters/Limitation}
 \input{chapters/Fazit}
-
 
 % Literaturverzeichnis
 \cleardoublepage
 \phantomsection
-\addcontentsline{toc}{chapter}{Bibliography}
+\addcontentsline{toc}{chapter}{Literaturverzeichnis}
 \printbibliography
 
 \cleardoublepage
-
 
 \end{document}

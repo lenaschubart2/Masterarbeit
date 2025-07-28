@@ -1,0 +1,4047 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/apasortcite//global/global/global}
+    \entry{Ackerley2014}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=df04d317eaa153838ec59a531376571b}{%
+           family={Ackerley},
+           familyi={A\bibinitperiod},
+           given={Rochelle},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fad781191d2a04a2fa30cbda7d803341}{%
+           family={Backlund\bibnamedelima Wasling},
+           familyi={B\bibinitperiod\bibinitdelim W\bibinitperiod},
+           given={Helena},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=44e7922992fde196a246ac6e9bba8e2c}{%
+           family={Liljencrantz},
+           familyi={L\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=efbf401bc93e808e357f08510d240f53}{%
+           family={Olausson},
+           familyi={O\bibinitperiod},
+           given={Håkan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8c69c224222424665e6b9d602eea343}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Richard\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b4dd9f663087e02b6557c74680e7d47}{%
+           family={Wessberg},
+           familyi={W\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ea4fd77b6361c942af7df4b108f19563}
+      \strng{fullhash}{497f09af2f5816792a369566bbaafd00}
+      \strng{fullhashraw}{497f09af2f5816792a369566bbaafd00}
+      \strng{bibnamehash}{497f09af2f5816792a369566bbaafd00}
+      \strng{authorbibnamehash}{497f09af2f5816792a369566bbaafd00}
+      \strng{authornamehash}{ea4fd77b6361c942af7df4b108f19563}
+      \strng{authorfullhash}{497f09af2f5816792a369566bbaafd00}
+      \strng{authorfullhashraw}{497f09af2f5816792a369566bbaafd00}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Neuroscience}
+      \field{number}{8}
+      \field{title}{Human C-tactile afferents are tuned to the temperature of a skin-stroking caress}
+      \field{volume}{34}
+      \field{year}{2014}
+      \field{pages}{2879\bibrangedash 2883}
+      \range{pages}{5}
+    \endentry
+    \entry{Allison2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9bd547aa8cbc926e7509a463a0e731d4}{%
+           family={Allison},
+           familyi={A\bibinitperiod},
+           given={Truett},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f03f826d4eace568f0b2b86453469fce}{%
+           family={Puce},
+           familyi={P\bibinitperiod},
+           given={Aina},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=817932534bc4d454e272c7f98ae1d0fd}{%
+           family={McCarthy},
+           familyi={M\bibinitperiod},
+           given={Gregory},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52ea1782cf8fb72097cc6db5e7c0ff32}
+      \strng{fullhash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{fullhashraw}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{bibnamehash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{authorbibnamehash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{authornamehash}{52ea1782cf8fb72097cc6db5e7c0ff32}
+      \strng{authorfullhash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{authorfullhashraw}{a0747a12010fd25112d00f74c0d65b0e}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{7}
+      \field{title}{Social perception from visual cues: Role of the STS region}
+      \field{volume}{4}
+      \field{year}{2000}
+      \field{pages}{267\bibrangedash 278}
+      \range{pages}{12}
+    \endentry
+    \entry{Barrett2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=910680efe2caa9888b8c230706e41c13}{%
+           family={Barrett},
+           familyi={B\bibinitperiod},
+           given={Lisa\bibnamedelima Feldman},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boston, MA}%
+      }
+      \list{publisher}{1}{%
+        {Houghton Mifflin Harcourt}%
+      }
+      \strng{namehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{fullhash}{910680efe2caa9888b8c230706e41c13}
+      \strng{fullhashraw}{910680efe2caa9888b8c230706e41c13}
+      \strng{bibnamehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authorbibnamehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authornamehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authorfullhash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authorfullhashraw}{910680efe2caa9888b8c230706e41c13}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{How emotions are made: The secret life of the brain}
+      \field{year}{2017}
+    \endentry
+    \entry{Barsalou2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f275c5de8dca2c54f894fa89586c6a73}{%
+           family={Barsalou},
+           familyi={B\bibinitperiod},
+           given={Lawrence\bibnamedelima W.},
+           giveni={L\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{fullhash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{fullhashraw}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{bibnamehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authorbibnamehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authornamehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authorfullhash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authorfullhashraw}{f275c5de8dca2c54f894fa89586c6a73}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Psychology}
+      \field{title}{Grounded cognition}
+      \field{volume}{59}
+      \field{year}{2008}
+      \field{pages}{617\bibrangedash 645}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.1146/annurev.psych.59.103006.093639
+      \endverb
+    \endentry
+    \entry{Bolanowski1988}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=c9b00c57cedea808bfd2dbcea17ae347}{%
+           family={Bolanowski},
+           familyi={B\bibinitperiod},
+           given={Stanley\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b83f90a8503671d75db0ba520aa77afb}{%
+           family={Gescheider},
+           familyi={G\bibinitperiod},
+           given={George\bibnamedelima A.},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd8de40e3fc8dd112e01e09faf9d9832}{%
+           family={Verrillo},
+           familyi={V\bibinitperiod},
+           given={Ronald\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1c90f52ff875910ea2dae71bc232c5c3}{%
+           family={Checkosky},
+           familyi={C\bibinitperiod},
+           given={Catherine\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{442f8ae830af56d02c9ec34414522060}
+      \strng{fullhash}{58a099d29c1089012f8cc402da229cee}
+      \strng{fullhashraw}{58a099d29c1089012f8cc402da229cee}
+      \strng{bibnamehash}{58a099d29c1089012f8cc402da229cee}
+      \strng{authorbibnamehash}{58a099d29c1089012f8cc402da229cee}
+      \strng{authornamehash}{442f8ae830af56d02c9ec34414522060}
+      \strng{authorfullhash}{58a099d29c1089012f8cc402da229cee}
+      \strng{authorfullhashraw}{58a099d29c1089012f8cc402da229cee}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Acoustical Society of America}
+      \field{number}{5}
+      \field{title}{Four channels mediate the mechanical aspects of touch}
+      \field{volume}{84}
+      \field{year}{1988}
+      \field{pages}{1680\bibrangedash 1694}
+      \range{pages}{15}
+    \endentry
+    \entry{Bush2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=adaa62b0dafb0a03b46ef03ef5852c31}{%
+           family={Bush},
+           familyi={B\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3bf34e36dd1fe6e2f3471324360c0d7d}{%
+           family={Luu},
+           familyi={L\bibinitperiod},
+           given={Phan},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab01cf1d6dd5b228ed091e16d94db592}{%
+           family={Posner},
+           familyi={P\bibinitperiod},
+           given={Michael\bibnamedelima I.},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{08d9a542a1ca787a31e44f5b17a31fd7}
+      \strng{fullhash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{fullhashraw}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{bibnamehash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{authorbibnamehash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{authornamehash}{08d9a542a1ca787a31e44f5b17a31fd7}
+      \strng{authorfullhash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{authorfullhashraw}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{6}
+      \field{title}{Cognitive and emotional influences in anterior cingulate cortex}
+      \field{volume}{4}
+      \field{year}{2000}
+      \field{pages}{215\bibrangedash 222}
+      \range{pages}{8}
+    \endentry
+    \entry{Craig2003}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=75387225561271385b2da55ef8a31ad9}{%
+           family={Craig},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \strng{bibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorbibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authornamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Current Opinion in Neurobiology}
+      \field{number}{4}
+      \field{title}{Interoception: The sense of the physiological condition of the body}
+      \field{volume}{13}
+      \field{year}{2003}
+      \field{pages}{500\bibrangedash 505}
+      \range{pages}{6}
+    \endentry
+    \entry{Craig2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=75387225561271385b2da55ef8a31ad9}{%
+           family={Craig},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \strng{bibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorbibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authornamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Neuroscience}
+      \field{number}{1}
+      \field{title}{How do you feel--now? The anterior insula and human awareness}
+      \field{volume}{10}
+      \field{year}{2009}
+      \field{pages}{59\bibrangedash 70}
+      \range{pages}{12}
+    \endentry
+    \entry{Culbertson2018}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5ae35ad1caddfeba9ae050932ce45b2b}{%
+           family={Culbertson},
+           familyi={C\bibinitperiod},
+           given={Heather},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=08942e6f4cd7c6690fb40ddff9719d54}{%
+           family={Schorr},
+           familyi={S\bibinitperiod},
+           given={Samuel\bibnamedelima B.},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bac61a3e8656a1a0694c87bf2a42acae}{%
+           family={Okamura},
+           familyi={O\bibinitperiod},
+           given={Allison\bibnamedelima M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d737d660c351d25b5e9a362fe32696d3}
+      \strng{fullhash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{fullhashraw}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{bibnamehash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{authorbibnamehash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{authornamehash}{d737d660c351d25b5e9a362fe32696d3}
+      \strng{authorfullhash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{authorfullhashraw}{7721e4a3a695daef1ef54a4b61a95eba}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Control, Robotics, and Autonomous Systems}
+      \field{title}{Haptics: The present and future of artificial touch sensation}
+      \field{volume}{1}
+      \field{year}{2018}
+      \field{pages}{385\bibrangedash 409}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1146/annurev-control-060117-105043
+      \endverb
+    \endentry
+    \entry{Cutini2012}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7a764777d9b47f9b7f9e0425f423fc65}{%
+           family={Cutini},
+           familyi={C\bibinitperiod},
+           given={Sara},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a462e9b0692bd806b31cf0e140cf123a}{%
+           family={Basso\bibnamedelima Moro},
+           familyi={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Serena},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d82ad17f86ea38c7d5830c1f2c14d9cb}{%
+           family={Bisconti},
+           familyi={B\bibinitperiod},
+           given={Silvia},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ca5cd73c549bb2a30a2f5d95174b1b39}
+      \strng{fullhash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{fullhashraw}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{bibnamehash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{authorbibnamehash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{authornamehash}{ca5cd73c549bb2a30a2f5d95174b1b39}
+      \strng{authorfullhash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{authorfullhashraw}{48c7ce29513d8186e7e7307e3d95fd86}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Near Infrared Spectroscopy}
+      \field{number}{1}
+      \field{title}{Functional near infrared optical imaging in cognitive neuroscience: An introductory review}
+      \field{volume}{20}
+      \field{year}{2012}
+      \field{pages}{75\bibrangedash 92}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1255/jnirs.969
+      \endverb
+    \endentry
+    \entry{Damasio1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1c7feaf9112057d7bbbaf584ea34e408}{%
+           family={Damasio},
+           familyi={D\bibinitperiod},
+           given={Antonio\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Vintage Books}%
+      }
+      \strng{namehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{fullhash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{fullhashraw}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{bibnamehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authorbibnamehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authornamehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authorfullhash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authorfullhashraw}{1c7feaf9112057d7bbbaf584ea34e408}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Descartes' error: Emotion, reason, and the human brain}
+      \field{year}{1996}
+    \endentry
+    \entry{Darwin1872}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d0e4f38206db228a7b870a49f6f52db2}{%
+           family={Darwin},
+           familyi={D\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {John Murray}%
+      }
+      \strng{namehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{fullhash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{fullhashraw}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{bibnamehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authorbibnamehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authornamehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authorfullhash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authorfullhashraw}{d0e4f38206db228a7b870a49f6f52db2}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Expression of the Emotions in Man and Animals}
+      \field{year}{1872}
+    \endentry
+    \entry{Ehlis2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8fcb1403324fa2472464b7d3e55556fa}{%
+           family={Ehlis},
+           familyi={E\bibinitperiod},
+           given={Ann-Christine},
+           giveni={A\bibinithyphendelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2d89a214ea8bc73052ffb8cf64b41ed}{%
+           family={Schneider},
+           familyi={S\bibinitperiod},
+           given={Silke},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5c962b7c448b8532a666c2543d22697}{%
+           family={Dresler},
+           familyi={D\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=810123315396d46d49be0325b26983a3}{%
+           family={Fallgatter},
+           familyi={F\bibinitperiod},
+           given={Andreas\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f8e8c30562660539fef9cdd8602885b3}
+      \strng{fullhash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{fullhashraw}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{bibnamehash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{authorbibnamehash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{authornamehash}{f8e8c30562660539fef9cdd8602885b3}
+      \strng{authorfullhash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{authorfullhashraw}{73a7407c7b27fc26186c16de018c58c4}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{title}{Application of functional near-infrared spectroscopy in psychiatry}
+      \field{volume}{85}
+      \field{year}{2014}
+      \field{pages}{478\bibrangedash 488}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2013.03.067
+      \endverb
+    \endentry
+    \entry{Eisenberger2012}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=07db33241fe06944f7fcb48cc1eea031}{%
+           family={Eisenberger},
+           familyi={E\bibinitperiod},
+           given={Naomi\bibnamedelima I.},
+           giveni={N\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{fullhash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{fullhashraw}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{bibnamehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authorbibnamehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authornamehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authorfullhash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authorfullhashraw}{07db33241fe06944f7fcb48cc1eea031}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Neuroscience}
+      \field{number}{6}
+      \field{title}{The pain of social disconnection: Examining the shared neural underpinnings of physical and social pain}
+      \field{volume}{13}
+      \field{year}{2012}
+      \field{pages}{421\bibrangedash 434}
+      \range{pages}{14}
+    \endentry
+    \entry{Ekman1992}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f57fd5f1b9feec71b7d8f0ce35b57dbc}{%
+           family={Ekman},
+           familyi={E\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{fullhash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{fullhashraw}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{bibnamehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authorbibnamehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authornamehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authorfullhash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authorfullhashraw}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cognition and Emotion}
+      \field{number}{3-4}
+      \field{title}{An argument for basic emotions}
+      \field{volume}{6}
+      \field{year}{1992}
+      \field{pages}{169\bibrangedash 200}
+      \range{pages}{32}
+    \endentry
+    \entry{Ferrari2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2962ce7ec314fd78eec3865bec92ad53}{%
+           family={Ferrari},
+           familyi={F\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d053d7575dc2f043e9dc0cc1ffd65be1}{%
+           family={Quaresima},
+           familyi={Q\bibinitperiod},
+           given={Valentina},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{fullhash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{fullhashraw}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{bibnamehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authorbibnamehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authornamehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authorfullhash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authorfullhashraw}{c575bcce9ae1c064d3c23da5b63cb054}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{number}{2}
+      \field{title}{A brief review on the history of human functional near-infrared spectroscopy ({fNIRS}) development and fields of application}
+      \field{volume}{63}
+      \field{year}{2012}
+      \field{pages}{921\bibrangedash 935}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2012.03.049
+      \endverb
+    \endentry
+    \entry{Haxby2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5090141b15cfd6734156b10e5c100be2}{%
+           family={Haxby},
+           familyi={H\bibinitperiod},
+           given={James\bibnamedelima V.},
+           giveni={J\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81688ca406092007912ac4f66f173601}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Elizabeth\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=63e1e05ce096ef54ae0335234b665c9a}{%
+           family={Gobbini},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi Ida},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{299f0195968d345a0e735b5bf3517c91}
+      \strng{fullhash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{fullhashraw}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{bibnamehash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{authorbibnamehash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{authornamehash}{299f0195968d345a0e735b5bf3517c91}
+      \strng{authorfullhash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{authorfullhashraw}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{6}
+      \field{title}{The distributed human neural system for face perception}
+      \field{volume}{4}
+      \field{year}{2000}
+      \field{pages}{223\bibrangedash 233}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/S1364-6613(00)01482-0
+      \endverb
+    \endentry
+    \entry{Hertenstein2006}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d11c032379064a40d59c4c166a58998b}{%
+           family={Hertenstein},
+           familyi={H\bibinitperiod},
+           given={Matthew\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=be733c96e43a98d76496bd3a47fe0be6}{%
+           family={Keltner},
+           familyi={K\bibinitperiod},
+           given={Dacher},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e1028d79a459d412720d0dcaccfce27}{%
+           family={App},
+           familyi={A\bibinitperiod},
+           given={Betsy},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc216dd591f71ac747a15f4bb3762fd1}{%
+           family={Bulleit},
+           familyi={B\bibinitperiod},
+           given={Brittany\bibnamedelima A.},
+           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b6fcbbc0e98524c9bd5a062abfb883f}{%
+           family={Jaskolka},
+           familyi={J\bibinitperiod},
+           given={Ariane\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9d95c465c330adf168b844d707cb8eaa}
+      \strng{fullhash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{fullhashraw}{8581ee696d247f01e698a3559d54a71e}
+      \strng{bibnamehash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{authorbibnamehash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{authornamehash}{9d95c465c330adf168b844d707cb8eaa}
+      \strng{authorfullhash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{authorfullhashraw}{8581ee696d247f01e698a3559d54a71e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Emotion}
+      \field{number}{3}
+      \field{title}{Touch communicates distinct emotions}
+      \field{volume}{6}
+      \field{year}{2006}
+      \field{pages}{528\bibrangedash 533}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1037/1528-3542.6.3.528
+      \endverb
+    \endentry
+    \entry{James1884}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7e6824f8d67a0e956aae72188825dbf2}{%
+           family={James},
+           familyi={J\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{fullhash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{fullhashraw}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{bibnamehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authorbibnamehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authornamehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authorfullhash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authorfullhashraw}{7e6824f8d67a0e956aae72188825dbf2}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mind}
+      \field{number}{34}
+      \field{title}{What is an emotion?}
+      \field{volume}{9}
+      \field{year}{1884}
+      \field{pages}{188\bibrangedash 205}
+      \range{pages}{18}
+    \endentry
+    \entry{Johnson2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ca8ff9a3a0a74c7370ee7484974196d3}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Kenneth\bibnamedelima O.},
+           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{fullhash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{fullhashraw}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{bibnamehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authorbibnamehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authornamehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authorfullhash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authorfullhashraw}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Current Opinion in Neurobiology}
+      \field{number}{4}
+      \field{title}{The roles and functions of cutaneous mechanoreceptors}
+      \field{volume}{11}
+      \field{year}{2001}
+      \field{pages}{455\bibrangedash 461}
+      \range{pages}{7}
+    \endentry
+    \entry{Jones2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=aac2b7457de5d0de64b8172a5bcbf3d7}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={Lynette\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=110f4e74ff72204ba7e4ba95021cca44}{%
+           family={Sarter},
+           familyi={S\bibinitperiod},
+           given={Nadine\bibnamedelima B.},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{fullhash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{fullhashraw}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{bibnamehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authorbibnamehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authornamehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authorfullhash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authorfullhashraw}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Human Factors}
+      \field{number}{2}
+      \field{title}{Tactile displays: Guidance for their design and application}
+      \field{volume}{48}
+      \field{year}{2006}
+      \field{pages}{90\bibrangedash 111}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1518/001872006776412199
+      \endverb
+    \endentry
+    \entry{Kanwisher1997}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c08fa15373eeeaf086260703015358d5}{%
+           family={Kanwisher},
+           familyi={K\bibinitperiod},
+           given={Nancy},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e20ac8bc06095600b8bdbf6d3f9d5872}{%
+           family={McDermott},
+           familyi={M\bibinitperiod},
+           given={Josh},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79dbf74245956ac8fc2f9b4f38077755}{%
+           family={Chun},
+           familyi={C\bibinitperiod},
+           given={Marvin\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{79a2224cd6badcefde0bec68499130a1}
+      \strng{fullhash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{fullhashraw}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{bibnamehash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{authorbibnamehash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{authornamehash}{79a2224cd6badcefde0bec68499130a1}
+      \strng{authorfullhash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{authorfullhashraw}{9e902bd35f5105462c77cb43e088b2c4}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Neuroscience}
+      \field{number}{11}
+      \field{title}{The fusiform face area: A module in human extrastriate cortex specialized for face perception}
+      \field{volume}{17}
+      \field{year}{1997}
+      \field{pages}{4302\bibrangedash 4311}
+      \range{pages}{10}
+    \endentry
+    \entry{Kotz2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e4c0555571a9c7fcd135ad25802b0592}{%
+           family={Kotz},
+           familyi={K\bibinitperiod},
+           given={Sonja\bibnamedelima A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e1be438d27fd42557174c9ca72842a52}{%
+           family={Paulmann},
+           familyi={P\bibinitperiod},
+           given={Silke},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{fullhash}{d44ca19a43276aa0237882682c488a96}
+      \strng{fullhashraw}{d44ca19a43276aa0237882682c488a96}
+      \strng{bibnamehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authorbibnamehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authornamehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authorfullhash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authorfullhashraw}{d44ca19a43276aa0237882682c488a96}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Language and Linguistics Compass}
+      \field{number}{2}
+      \field{title}{Emotion, language, and the brain}
+      \field{volume}{7}
+      \field{year}{2013}
+      \field{pages}{108\bibrangedash 125}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1111/lnc3.12012
+      \endverb
+    \endentry
+    \entry{Lang1997}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=83afdc8aa8ffb1b3f2a4f55ea065d03d}{%
+           family={Lang},
+           familyi={L\bibinitperiod},
+           given={Peter\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8dbb474aab518a60ef996c0d75ec6fc}{%
+           family={Bradley},
+           familyi={B\bibinitperiod},
+           given={Margaret\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=957265cec1df1530d912fa9e4ad0df95}{%
+           family={Cuthbert},
+           familyi={C\bibinitperiod},
+           given={Bruce\bibnamedelima N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Gainesville, FL}%
+      }
+      \strng{namehash}{e8863b2fc95d87a7c5e86fec4302e047}
+      \strng{fullhash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{fullhashraw}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{bibnamehash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{authorbibnamehash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{authornamehash}{e8863b2fc95d87a7c5e86fec4302e047}
+      \strng{authorfullhash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{authorfullhashraw}{cbb2d09ab9498d68ce7f670defa827c5}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NIMH Center for the Study of Emotion and Attention}
+      \field{title}{International affective picture system ({IAPS}): Technical manual and affective ratings}
+      \field{volume}{1}
+      \field{year}{1997}
+      \field{pages}{39\bibrangedash 58}
+      \range{pages}{20}
+    \endentry
+    \entry{Lange1885}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2d3eb931c9165d4a8c15321af89f5953}{%
+           family={Lange},
+           familyi={L\bibinitperiod},
+           given={Carl\bibnamedelima Georg},
+           giveni={C\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Copenhagen}%
+      }
+      \strng{namehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{fullhash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{fullhashraw}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{bibnamehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authorbibnamehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authornamehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authorfullhash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authorfullhashraw}{2d3eb931c9165d4a8c15321af89f5953}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Kronar}
+      \field{title}{Om sindsbevaegelser: Et psyko-fysiologisk studie}
+      \field{year}{1885}
+    \endentry
+    \entry{Lazarus1991}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3c3711bd375c3f88df9dc526de14be67}{%
+           family={Lazarus},
+           familyi={L\bibinitperiod},
+           given={Richard\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{fullhash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{fullhashraw}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{bibnamehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authorbibnamehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authornamehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authorfullhash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authorfullhashraw}{3c3711bd375c3f88df9dc526de14be67}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Psychologist}
+      \field{number}{8}
+      \field{title}{Progress on a cognitive-motivational-relational theory of emotion}
+      \field{volume}{46}
+      \field{year}{1991}
+      \field{pages}{819\bibrangedash 834}
+      \range{pages}{16}
+    \endentry
+    \entry{Lebedev2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f8ed8009bde704d5dc2e5f942a3e51bc}{%
+           family={Lebedev},
+           familyi={L\bibinitperiod},
+           given={Mikhail\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e8941dfa4e514ec3cfa53e7d8012185b}{%
+           family={Nicolelis},
+           familyi={N\bibinitperiod},
+           given={Miguel\bibnamedelimb A.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ce48031742f4649613aba155b35d068e}
+      \strng{fullhash}{ce48031742f4649613aba155b35d068e}
+      \strng{fullhashraw}{ce48031742f4649613aba155b35d068e}
+      \strng{bibnamehash}{ce48031742f4649613aba155b35d068e}
+      \strng{authorbibnamehash}{ce48031742f4649613aba155b35d068e}
+      \strng{authornamehash}{ce48031742f4649613aba155b35d068e}
+      \strng{authorfullhash}{ce48031742f4649613aba155b35d068e}
+      \strng{authorfullhashraw}{ce48031742f4649613aba155b35d068e}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physiological Reviews}
+      \field{number}{2}
+      \field{title}{Brain-machine interfaces: From basic science to neuroprosthetics and neurorehabilitation}
+      \field{volume}{97}
+      \field{year}{2017}
+      \field{pages}{767\bibrangedash 837}
+      \range{pages}{71}
+      \verb{doi}
+      \verb 10.1152/physrev.00027.2016
+      \endverb
+    \endentry
+    \entry{LeDoux1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=61a21701bf3b8dc1d060ec7e5ec47ed2}{%
+           family={LeDoux},
+           familyi={L\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Simon \& Schuster}%
+      }
+      \strng{namehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{fullhash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{fullhashraw}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{bibnamehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authorbibnamehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authornamehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authorfullhash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authorfullhashraw}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Emotional Brain: The Mysterious Underpinnings of Emotional Life}
+      \field{year}{1996}
+    \endentry
+    \entry{Lindquist2012}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=ec219ce7cc127a42ebefcd11f869ef6d}{%
+           family={Lindquist},
+           familyi={L\bibinitperiod},
+           given={Kristen\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2e9073e8ee7185f6f59f6ef810ea97d5}{%
+           family={Wager},
+           familyi={W\bibinitperiod},
+           given={Tor\bibnamedelima D.},
+           giveni={T\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae922952d307e2d67df4a1a20d06dc20}{%
+           family={Kober},
+           familyi={K\bibinitperiod},
+           given={Hedy},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb248d77c860456a7f2559dc37794e0a}{%
+           family={Bliss-Moreau},
+           familyi={B\bibinithyphendelim M\bibinitperiod},
+           given={Eliza},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=910680efe2caa9888b8c230706e41c13}{%
+           family={Barrett},
+           familyi={B\bibinitperiod},
+           given={Lisa\bibnamedelima Feldman},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3b4b0afe177cc0a6e98fc16ae05a35c9}
+      \strng{fullhash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{fullhashraw}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{bibnamehash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{authorbibnamehash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{authornamehash}{3b4b0afe177cc0a6e98fc16ae05a35c9}
+      \strng{authorfullhash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{authorfullhashraw}{cd6e3172250cfdb5348476c13f0dae90}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Behavioral and Brain Sciences}
+      \field{number}{3}
+      \field{title}{The brain basis of emotion: A meta-analytic review}
+      \field{volume}{35}
+      \field{year}{2012}
+      \field{pages}{121\bibrangedash 143}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1017/S0140525X11000446
+      \endverb
+    \endentry
+    \entry{Logothetis2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4176c8b9eb8ba9d0bf25cb3028bf02ac}{%
+           family={Logothetis},
+           familyi={L\bibinitperiod},
+           given={Nikos\bibnamedelima K.},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{fullhash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{fullhashraw}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{bibnamehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authorbibnamehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authornamehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authorfullhash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authorfullhashraw}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{7197}
+      \field{title}{What we can do and what we cannot do with fMRI}
+      \field{volume}{453}
+      \field{year}{2008}
+      \field{pages}{869\bibrangedash 878}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1038/nature06976
+      \endverb
+    \endentry
+    \entry{Löken2009}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=08b285c446506716789b1e8e14233fac}{%
+           family={Löken},
+           familyi={L\bibinitperiod},
+           given={Lina\bibnamedelima S.},
+           giveni={L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b4dd9f663087e02b6557c74680e7d47}{%
+           family={Wessberg},
+           familyi={W\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=78146647d6c9dab5f611e3ea87d3f55a}{%
+           family={Morrison},
+           familyi={M\bibinitperiod},
+           given={India},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=20189cfc67c7f1172650b2afb41555dc}{%
+           family={McGlone},
+           familyi={M\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=efbf401bc93e808e357f08510d240f53}{%
+           family={Olausson},
+           familyi={O\bibinitperiod},
+           given={Håkan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9e13a5f129cd444b61c04b6ca0060a0b}
+      \strng{fullhash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{fullhashraw}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{bibnamehash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{authorbibnamehash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{authornamehash}{9e13a5f129cd444b61c04b6ca0060a0b}
+      \strng{authorfullhash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{authorfullhashraw}{6c0f333a0e55a7399cafa40ed8d66844}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Neuroscience}
+      \field{number}{5}
+      \field{title}{Coding of pleasant touch by unmyelinated afferents in humans}
+      \field{volume}{12}
+      \field{year}{2009}
+      \field{pages}{547\bibrangedash 548}
+      \range{pages}{2}
+    \endentry
+    \entry{McGlone2014}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=20189cfc67c7f1172650b2afb41555dc}{%
+           family={McGlone},
+           familyi={M\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b4dd9f663087e02b6557c74680e7d47}{%
+           family={Wessberg},
+           familyi={W\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=efbf401bc93e808e357f08510d240f53}{%
+           family={Olausson},
+           familyi={O\bibinitperiod},
+           given={Håkan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{94b3b3e70bbaa81801785761aec5b1ec}
+      \strng{fullhash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{fullhashraw}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{bibnamehash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{authorbibnamehash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{authornamehash}{94b3b3e70bbaa81801785761aec5b1ec}
+      \strng{authorfullhash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{authorfullhashraw}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neuron}
+      \field{number}{4}
+      \field{title}{Discriminative and affective touch: Sensing and feeling}
+      \field{volume}{82}
+      \field{year}{2014}
+      \field{pages}{737\bibrangedash 755}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1016/j.neuron.2014.05.001
+      \endverb
+    \endentry
+    \entry{Menon2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b44a744ff97304def7d937a15492b959}{%
+           family={Menon},
+           familyi={M\bibinitperiod},
+           given={Vinod},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b44a744ff97304def7d937a15492b959}
+      \strng{fullhash}{b44a744ff97304def7d937a15492b959}
+      \strng{fullhashraw}{b44a744ff97304def7d937a15492b959}
+      \strng{bibnamehash}{b44a744ff97304def7d937a15492b959}
+      \strng{authorbibnamehash}{b44a744ff97304def7d937a15492b959}
+      \strng{authornamehash}{b44a744ff97304def7d937a15492b959}
+      \strng{authorfullhash}{b44a744ff97304def7d937a15492b959}
+      \strng{authorfullhashraw}{b44a744ff97304def7d937a15492b959}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{10}
+      \field{title}{Large-scale brain networks and psychopathology: A unifying triple network model}
+      \field{volume}{15}
+      \field{year}{2011}
+      \field{pages}{483\bibrangedash 506}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1016/j.tics.2011.08.003
+      \endverb
+    \endentry
+    \entry{Michel2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=84654bb428b6a5c32b7d04a127a1c472}{%
+           family={Michel},
+           familyi={M\bibinitperiod},
+           given={Christoph\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=880ce41cbdd37350f38cbcda892c35d2}{%
+           family={Murray},
+           familyi={M\bibinitperiod},
+           given={Micah\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{fullhash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{fullhashraw}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{bibnamehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authorbibnamehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authornamehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authorfullhash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authorfullhashraw}{f0b0cc709860491b3fb306c6b142e736}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{number}{2}
+      \field{title}{Towards the utilization of EEG as a brain imaging tool}
+      \field{volume}{61}
+      \field{year}{2012}
+      \field{pages}{371\bibrangedash 385}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2011.12.039
+      \endverb
+    \endentry
+    \entry{Ochsner2005}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d1e91d677130b6f3e61d571ef0384b84}{%
+           family={Ochsner},
+           familyi={O\bibinitperiod},
+           given={Kevin\bibnamedelima N.},
+           giveni={K\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=706bd7333d79e3e84cdf7c79bdd4db2a}{%
+           family={Gross},
+           familyi={G\bibinitperiod},
+           given={James\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{fullhash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{fullhashraw}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{bibnamehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authorbibnamehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authornamehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authorfullhash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authorfullhashraw}{cbd42a54d3388f6e78fb12a635d970a6}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{5}
+      \field{title}{The cognitive control of emotion}
+      \field{volume}{9}
+      \field{year}{2005}
+      \field{pages}{242\bibrangedash 249}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.tics.2005.03.010
+      \endverb
+    \endentry
+    \entry{Pessoa2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b9091f9ac3929a82c651b02a265f166c}{%
+           family={Pessoa},
+           familyi={P\bibinitperiod},
+           given={Luiz},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{bibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorbibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authornamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Neuroscience}
+      \field{number}{2}
+      \field{title}{On the relationship between emotion and cognition}
+      \field{volume}{9}
+      \field{year}{2008}
+      \field{pages}{148\bibrangedash 158}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1038/nrn2317
+      \endverb
+    \endentry
+    \entry{Pessoa2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b9091f9ac3929a82c651b02a265f166c}{%
+           family={Pessoa},
+           familyi={P\bibinitperiod},
+           given={Luiz},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{bibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorbibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authornamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Cognitive-Emotional Brain: From Interactions to Integration}
+      \field{year}{2017}
+    \endentry
+    \entry{Pinti2020}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=4c5637032f48d0bda72ac822da4e0357}{%
+           family={Pinti},
+           familyi={P\bibinitperiod},
+           given={Paola},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=edce2e5cc6cf5a7eeff0c264da387678}{%
+           family={Tachtsidis},
+           familyi={T\bibinitperiod},
+           given={Ilias},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92d4fdd820c4e14b3fba8b27aba01abe}{%
+           family={Hamilton},
+           familyi={H\bibinitperiod},
+           given={Antonia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ecf8ea2c2495359a946d5ce67ca1ce1}{%
+           family={Hirsch},
+           familyi={H\bibinitperiod},
+           given={Joy},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e444c7fe425f062bf888eee3ac1f5b44}{%
+           family={Aichelburg},
+           familyi={A\bibinitperiod},
+           given={Clarisse},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7731709247fdd192823c945047a8132}{%
+           family={Gilbert},
+           familyi={G\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=29d3e7f02f8bd4b64ac68774197240ef}{%
+           family={Burgess},
+           familyi={B\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dfb0c2892570ed60b5c2ac3934d6b570}
+      \strng{fullhash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{fullhashraw}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{bibnamehash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{authorbibnamehash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{authornamehash}{dfb0c2892570ed60b5c2ac3934d6b570}
+      \strng{authorfullhash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{authorfullhashraw}{05d73b94026bf8a952dbb592342b5f0c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annals of the New York Academy Sciences}
+      \field{number}{1}
+      \field{title}{The present and future use of functional near-infrared spectroscopy ({fNIRS}) for cognitive neuroscience}
+      \field{volume}{1464}
+      \field{year}{2020}
+      \field{pages}{5\bibrangedash 29}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/nyas.13948
+      \endverb
+    \endentry
+    \entry{Prinz1997}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a555baa1883826f27a0300cfdfba3d77}{%
+           family={Prinz},
+           familyi={P\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{fullhash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{fullhashraw}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{bibnamehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authorbibnamehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authornamehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authorfullhash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authorfullhashraw}{a555baa1883826f27a0300cfdfba3d77}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Cognitive Psychology}
+      \field{number}{2}
+      \field{title}{Perception and action planning}
+      \field{volume}{9}
+      \field{year}{1997}
+      \field{pages}{129\bibrangedash 154}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1080/713752551
+      \endverb
+    \endentry
+    \entry{Redcay2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=999b67797464f1ff853d8f74369def78}{%
+           family={Redcay},
+           familyi={R\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{999b67797464f1ff853d8f74369def78}
+      \strng{fullhash}{999b67797464f1ff853d8f74369def78}
+      \strng{fullhashraw}{999b67797464f1ff853d8f74369def78}
+      \strng{bibnamehash}{999b67797464f1ff853d8f74369def78}
+      \strng{authorbibnamehash}{999b67797464f1ff853d8f74369def78}
+      \strng{authornamehash}{999b67797464f1ff853d8f74369def78}
+      \strng{authorfullhash}{999b67797464f1ff853d8f74369def78}
+      \strng{authorfullhashraw}{999b67797464f1ff853d8f74369def78}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neuroscience \& Biobehavioral Reviews}
+      \field{number}{1}
+      \field{title}{The superior temporal sulcus performs a common function for social and speech perception: Implications for the emergence of autism}
+      \field{volume}{32}
+      \field{year}{2008}
+      \field{pages}{123\bibrangedash 142}
+      \range{pages}{20}
+    \endentry
+    \entry{Rolls2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8ca67accf9a24a6fce1e0281ccfd8928}{%
+           family={Rolls},
+           familyi={R\bibinitperiod},
+           given={Edmund\bibnamedelima T.},
+           giveni={E\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{fullhash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{fullhashraw}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{bibnamehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authorbibnamehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authornamehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authorfullhash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authorfullhashraw}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Brain and Emotion}
+      \field{year}{2000}
+    \endentry
+    \entry{Russell1980}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ee6848fb2fac892f7b0fe7674e81f502}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={James\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{fullhash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{fullhashraw}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{bibnamehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authorbibnamehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authornamehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authorfullhash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authorfullhashraw}{ee6848fb2fac892f7b0fe7674e81f502}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Personality and Social Psychology}
+      \field{number}{6}
+      \field{title}{A circumplex model of affect}
+      \field{volume}{39}
+      \field{year}{1980}
+      \field{pages}{1161\bibrangedash 1178}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1037/h0077714
+      \endverb
+    \endentry
+    \entry{Schachter1962}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=43579cf723cecab2dda1a9fcdb589f9a}{%
+           family={Schachter},
+           familyi={S\bibinitperiod},
+           given={Stanley},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dad95de74452e6e4cb0934d1a882079e}{%
+           family={Singer},
+           familyi={S\bibinitperiod},
+           given={Jerome},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{fullhash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{fullhashraw}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{bibnamehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authorbibnamehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authornamehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authorfullhash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authorfullhashraw}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychological Review}
+      \field{number}{5}
+      \field{title}{Cognitive, social, and physiological determinants of emotional state}
+      \field{volume}{69}
+      \field{year}{1962}
+      \field{pages}{379\bibrangedash 399}
+      \range{pages}{21}
+    \endentry
+    \entry{Scholkmann2014}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=65bbf9345e6ae745f929b81a24ee2c2f}{%
+           family={Scholkmann},
+           familyi={S\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da2290edae450f1025cb08c71172bf4d}{%
+           family={Kleiser},
+           familyi={K\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d1ef40749a9ebc765a04dd0ea09e167}{%
+           family={Metz},
+           familyi={M\bibinitperiod},
+           given={Alexander\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=282aa25979bdea674e2e17fb871a110e}{%
+           family={Zimmermann},
+           familyi={Z\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f1514fa1f967bf7151b2bd76cca0e34}{%
+           family={Pavia},
+           familyi={P\bibinitperiod},
+           given={Juan\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=348144c6ab2741d12a2a9ed7f731a4bc}{%
+           family={Wolf},
+           familyi={W\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a5f87e4b6a089b811c418e40405335b}{%
+           family={Wolf},
+           familyi={W\bibinitperiod},
+           given={Urs},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5c1c92766057ff1ab5f0106e9c8289d7}
+      \strng{fullhash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{fullhashraw}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{bibnamehash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{authorbibnamehash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{authornamehash}{5c1c92766057ff1ab5f0106e9c8289d7}
+      \strng{authorfullhash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{authorfullhashraw}{819f62c7edf3fef46dfe3cde572350f6}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{title}{A review on continuous wave functional near-infrared spectroscopy and imaging instrumentation and methodology}
+      \field{volume}{85}
+      \field{year}{2014}
+      \field{pages}{6\bibrangedash 27}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2013.05.004
+      \endverb
+    \endentry
+    \entry{Spence2011}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=114b05f6dd02c63aee3364435e3de721}{%
+           family={Spence},
+           familyi={S\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fce9cf3ad1c78248db8925853f65b8a0}{%
+           family={Gallace},
+           familyi={G\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{fullhash}{c27000499088abadcd51f4a2f921a032}
+      \strng{fullhashraw}{c27000499088abadcd51f4a2f921a032}
+      \strng{bibnamehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authorbibnamehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authornamehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authorfullhash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authorfullhashraw}{c27000499088abadcd51f4a2f921a032}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychology \& Marketing}
+      \field{number}{3}
+      \field{title}{Multisensory design: Reaching out to touch the consumer}
+      \field{volume}{28}
+      \field{year}{2011}
+      \field{pages}{267\bibrangedash 308}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1002/mar.20392
+      \endverb
+    \endentry
+    \entry{Sweller2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9612a12907a8ce45293ceed61ce5e09b}{%
+           family={Sweller},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fc77dcc24c334c41b99f254c0df077f}{%
+           family={Ayres},
+           familyi={A\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99a18376d82b4a481c34042dfbe62d1c}{%
+           family={Kalyuga},
+           familyi={K\bibinitperiod},
+           given={Slava},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Academic Press}%
+      }
+      \strng{namehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{fullhash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{fullhashraw}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{bibnamehash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{authorbibnamehash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{authornamehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{authorfullhash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{authorfullhashraw}{8463239c8f1902824e8dc2ce807210bf}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychology of Learning and Motivation}
+      \field{title}{Cognitive load theory}
+      \field{volume}{55}
+      \field{year}{2011}
+      \field{pages}{37\bibrangedash 76}
+      \range{pages}{40}
+    \endentry
+    \entry{Wickens2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=35d0501ed166584f21edaceffad9057d}{%
+           family={Wickens},
+           familyi={W\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{fullhash}{35d0501ed166584f21edaceffad9057d}
+      \strng{fullhashraw}{35d0501ed166584f21edaceffad9057d}
+      \strng{bibnamehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authorbibnamehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authornamehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authorfullhash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authorfullhashraw}{35d0501ed166584f21edaceffad9057d}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Human Factors}
+      \field{number}{3}
+      \field{title}{Multiple resources and mental workload}
+      \field{volume}{50}
+      \field{year}{2008}
+      \field{pages}{449\bibrangedash 455}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1518/001872008X288394
+      \endverb
+    \endentry
+    \entry{Wicker2003}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=b630bfec6cda57ae9ef643ddb519c014}{%
+           family={Wicker},
+           familyi={W\bibinitperiod},
+           given={Bruno},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc5f2776625190607ecfda701984b6ed}{%
+           family={Keysers},
+           familyi={K\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c41e7f5a8126987e8c9056e83a718610}{%
+           family={Plailly},
+           familyi={P\bibinitperiod},
+           given={Jane},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d87204c7de7e18e0415845d556433181}{%
+           family={Royet},
+           familyi={R\bibinitperiod},
+           given={Jean-Pierre},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31cabe217286371ab6f4346a05e93fb0}{%
+           family={Gallese},
+           familyi={G\bibinitperiod},
+           given={Vittorio},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f23e299987982dfb60500aae21a124d}{%
+           family={Rizzolatti},
+           familyi={R\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f793f1f16974cca9f6c1524aa5461ccc}
+      \strng{fullhash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{fullhashraw}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{bibnamehash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{authorbibnamehash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{authornamehash}{f793f1f16974cca9f6c1524aa5461ccc}
+      \strng{authorfullhash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{authorfullhashraw}{fda4763351bfb9adce6bc0ec09445563}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neuron}
+      \field{number}{3}
+      \field{title}{Both of us disgusted in My insula: The common neural basis of seeing and feeling disgust}
+      \field{volume}{40}
+      \field{year}{2003}
+      \field{pages}{655\bibrangedash 664}
+      \range{pages}{10}
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{Ackerley2014}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=df04d317eaa153838ec59a531376571b}{%
+           family={Ackerley},
+           familyi={A\bibinitperiod},
+           given={Rochelle},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fad781191d2a04a2fa30cbda7d803341}{%
+           family={Backlund\bibnamedelima Wasling},
+           familyi={B\bibinitperiod\bibinitdelim W\bibinitperiod},
+           given={Helena},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=44e7922992fde196a246ac6e9bba8e2c}{%
+           family={Liljencrantz},
+           familyi={L\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=efbf401bc93e808e357f08510d240f53}{%
+           family={Olausson},
+           familyi={O\bibinitperiod},
+           given={Håkan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8c69c224222424665e6b9d602eea343}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Richard\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b4dd9f663087e02b6557c74680e7d47}{%
+           family={Wessberg},
+           familyi={W\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ea4fd77b6361c942af7df4b108f19563}
+      \strng{fullhash}{497f09af2f5816792a369566bbaafd00}
+      \strng{fullhashraw}{497f09af2f5816792a369566bbaafd00}
+      \strng{bibnamehash}{497f09af2f5816792a369566bbaafd00}
+      \strng{authorbibnamehash}{497f09af2f5816792a369566bbaafd00}
+      \strng{authornamehash}{ea4fd77b6361c942af7df4b108f19563}
+      \strng{authorfullhash}{497f09af2f5816792a369566bbaafd00}
+      \strng{authorfullhashraw}{497f09af2f5816792a369566bbaafd00}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Neuroscience}
+      \field{number}{8}
+      \field{title}{Human C-tactile afferents are tuned to the temperature of a skin-stroking caress}
+      \field{volume}{34}
+      \field{year}{2014}
+      \field{pages}{2879\bibrangedash 2883}
+      \range{pages}{5}
+    \endentry
+    \entry{Allison2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9bd547aa8cbc926e7509a463a0e731d4}{%
+           family={Allison},
+           familyi={A\bibinitperiod},
+           given={Truett},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f03f826d4eace568f0b2b86453469fce}{%
+           family={Puce},
+           familyi={P\bibinitperiod},
+           given={Aina},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=817932534bc4d454e272c7f98ae1d0fd}{%
+           family={McCarthy},
+           familyi={M\bibinitperiod},
+           given={Gregory},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52ea1782cf8fb72097cc6db5e7c0ff32}
+      \strng{fullhash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{fullhashraw}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{bibnamehash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{authorbibnamehash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{authornamehash}{52ea1782cf8fb72097cc6db5e7c0ff32}
+      \strng{authorfullhash}{a0747a12010fd25112d00f74c0d65b0e}
+      \strng{authorfullhashraw}{a0747a12010fd25112d00f74c0d65b0e}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{7}
+      \field{title}{Social perception from visual cues: Role of the STS region}
+      \field{volume}{4}
+      \field{year}{2000}
+      \field{pages}{267\bibrangedash 278}
+      \range{pages}{12}
+    \endentry
+    \entry{Barrett2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=910680efe2caa9888b8c230706e41c13}{%
+           family={Barrett},
+           familyi={B\bibinitperiod},
+           given={Lisa\bibnamedelima Feldman},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boston, MA}%
+      }
+      \list{publisher}{1}{%
+        {Houghton Mifflin Harcourt}%
+      }
+      \strng{namehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{fullhash}{910680efe2caa9888b8c230706e41c13}
+      \strng{fullhashraw}{910680efe2caa9888b8c230706e41c13}
+      \strng{bibnamehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authorbibnamehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authornamehash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authorfullhash}{910680efe2caa9888b8c230706e41c13}
+      \strng{authorfullhashraw}{910680efe2caa9888b8c230706e41c13}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{How emotions are made: The secret life of the brain}
+      \field{year}{2017}
+    \endentry
+    \entry{Barsalou2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f275c5de8dca2c54f894fa89586c6a73}{%
+           family={Barsalou},
+           familyi={B\bibinitperiod},
+           given={Lawrence\bibnamedelima W.},
+           giveni={L\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{fullhash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{fullhashraw}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{bibnamehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authorbibnamehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authornamehash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authorfullhash}{f275c5de8dca2c54f894fa89586c6a73}
+      \strng{authorfullhashraw}{f275c5de8dca2c54f894fa89586c6a73}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Psychology}
+      \field{title}{Grounded cognition}
+      \field{volume}{59}
+      \field{year}{2008}
+      \field{pages}{617\bibrangedash 645}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.1146/annurev.psych.59.103006.093639
+      \endverb
+    \endentry
+    \entry{Bolanowski1988}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=c9b00c57cedea808bfd2dbcea17ae347}{%
+           family={Bolanowski},
+           familyi={B\bibinitperiod},
+           given={Stanley\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b83f90a8503671d75db0ba520aa77afb}{%
+           family={Gescheider},
+           familyi={G\bibinitperiod},
+           given={George\bibnamedelima A.},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd8de40e3fc8dd112e01e09faf9d9832}{%
+           family={Verrillo},
+           familyi={V\bibinitperiod},
+           given={Ronald\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1c90f52ff875910ea2dae71bc232c5c3}{%
+           family={Checkosky},
+           familyi={C\bibinitperiod},
+           given={Catherine\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{442f8ae830af56d02c9ec34414522060}
+      \strng{fullhash}{58a099d29c1089012f8cc402da229cee}
+      \strng{fullhashraw}{58a099d29c1089012f8cc402da229cee}
+      \strng{bibnamehash}{58a099d29c1089012f8cc402da229cee}
+      \strng{authorbibnamehash}{58a099d29c1089012f8cc402da229cee}
+      \strng{authornamehash}{442f8ae830af56d02c9ec34414522060}
+      \strng{authorfullhash}{58a099d29c1089012f8cc402da229cee}
+      \strng{authorfullhashraw}{58a099d29c1089012f8cc402da229cee}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Acoustical Society of America}
+      \field{number}{5}
+      \field{title}{Four channels mediate the mechanical aspects of touch}
+      \field{volume}{84}
+      \field{year}{1988}
+      \field{pages}{1680\bibrangedash 1694}
+      \range{pages}{15}
+    \endentry
+    \entry{Bush2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=adaa62b0dafb0a03b46ef03ef5852c31}{%
+           family={Bush},
+           familyi={B\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3bf34e36dd1fe6e2f3471324360c0d7d}{%
+           family={Luu},
+           familyi={L\bibinitperiod},
+           given={Phan},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab01cf1d6dd5b228ed091e16d94db592}{%
+           family={Posner},
+           familyi={P\bibinitperiod},
+           given={Michael\bibnamedelima I.},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{08d9a542a1ca787a31e44f5b17a31fd7}
+      \strng{fullhash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{fullhashraw}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{bibnamehash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{authorbibnamehash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{authornamehash}{08d9a542a1ca787a31e44f5b17a31fd7}
+      \strng{authorfullhash}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \strng{authorfullhashraw}{a09f0fd1edffb7228a4aac7f3da2fc4f}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{6}
+      \field{title}{Cognitive and emotional influences in anterior cingulate cortex}
+      \field{volume}{4}
+      \field{year}{2000}
+      \field{pages}{215\bibrangedash 222}
+      \range{pages}{8}
+    \endentry
+    \entry{Craig2003}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=75387225561271385b2da55ef8a31ad9}{%
+           family={Craig},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \strng{bibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorbibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authornamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Current Opinion in Neurobiology}
+      \field{number}{4}
+      \field{title}{Interoception: The sense of the physiological condition of the body}
+      \field{volume}{13}
+      \field{year}{2003}
+      \field{pages}{500\bibrangedash 505}
+      \range{pages}{6}
+    \endentry
+    \entry{Craig2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=75387225561271385b2da55ef8a31ad9}{%
+           family={Craig},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{fullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \strng{bibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorbibnamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authornamehash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhash}{75387225561271385b2da55ef8a31ad9}
+      \strng{authorfullhashraw}{75387225561271385b2da55ef8a31ad9}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Neuroscience}
+      \field{number}{1}
+      \field{title}{How do you feel--now? The anterior insula and human awareness}
+      \field{volume}{10}
+      \field{year}{2009}
+      \field{pages}{59\bibrangedash 70}
+      \range{pages}{12}
+    \endentry
+    \entry{Culbertson2018}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5ae35ad1caddfeba9ae050932ce45b2b}{%
+           family={Culbertson},
+           familyi={C\bibinitperiod},
+           given={Heather},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=08942e6f4cd7c6690fb40ddff9719d54}{%
+           family={Schorr},
+           familyi={S\bibinitperiod},
+           given={Samuel\bibnamedelima B.},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bac61a3e8656a1a0694c87bf2a42acae}{%
+           family={Okamura},
+           familyi={O\bibinitperiod},
+           given={Allison\bibnamedelima M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d737d660c351d25b5e9a362fe32696d3}
+      \strng{fullhash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{fullhashraw}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{bibnamehash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{authorbibnamehash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{authornamehash}{d737d660c351d25b5e9a362fe32696d3}
+      \strng{authorfullhash}{7721e4a3a695daef1ef54a4b61a95eba}
+      \strng{authorfullhashraw}{7721e4a3a695daef1ef54a4b61a95eba}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Control, Robotics, and Autonomous Systems}
+      \field{title}{Haptics: The present and future of artificial touch sensation}
+      \field{volume}{1}
+      \field{year}{2018}
+      \field{pages}{385\bibrangedash 409}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1146/annurev-control-060117-105043
+      \endverb
+    \endentry
+    \entry{Cutini2012}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7a764777d9b47f9b7f9e0425f423fc65}{%
+           family={Cutini},
+           familyi={C\bibinitperiod},
+           given={Sara},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a462e9b0692bd806b31cf0e140cf123a}{%
+           family={Basso\bibnamedelima Moro},
+           familyi={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Serena},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d82ad17f86ea38c7d5830c1f2c14d9cb}{%
+           family={Bisconti},
+           familyi={B\bibinitperiod},
+           given={Silvia},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ca5cd73c549bb2a30a2f5d95174b1b39}
+      \strng{fullhash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{fullhashraw}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{bibnamehash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{authorbibnamehash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{authornamehash}{ca5cd73c549bb2a30a2f5d95174b1b39}
+      \strng{authorfullhash}{48c7ce29513d8186e7e7307e3d95fd86}
+      \strng{authorfullhashraw}{48c7ce29513d8186e7e7307e3d95fd86}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Near Infrared Spectroscopy}
+      \field{number}{1}
+      \field{title}{Functional near infrared optical imaging in cognitive neuroscience: An introductory review}
+      \field{volume}{20}
+      \field{year}{2012}
+      \field{pages}{75\bibrangedash 92}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1255/jnirs.969
+      \endverb
+    \endentry
+    \entry{Damasio1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1c7feaf9112057d7bbbaf584ea34e408}{%
+           family={Damasio},
+           familyi={D\bibinitperiod},
+           given={Antonio\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Vintage Books}%
+      }
+      \strng{namehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{fullhash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{fullhashraw}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{bibnamehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authorbibnamehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authornamehash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authorfullhash}{1c7feaf9112057d7bbbaf584ea34e408}
+      \strng{authorfullhashraw}{1c7feaf9112057d7bbbaf584ea34e408}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Descartes' error: Emotion, reason, and the human brain}
+      \field{year}{1996}
+    \endentry
+    \entry{Darwin1872}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d0e4f38206db228a7b870a49f6f52db2}{%
+           family={Darwin},
+           familyi={D\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {John Murray}%
+      }
+      \strng{namehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{fullhash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{fullhashraw}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{bibnamehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authorbibnamehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authornamehash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authorfullhash}{d0e4f38206db228a7b870a49f6f52db2}
+      \strng{authorfullhashraw}{d0e4f38206db228a7b870a49f6f52db2}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Expression of the Emotions in Man and Animals}
+      \field{year}{1872}
+    \endentry
+    \entry{Ehlis2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8fcb1403324fa2472464b7d3e55556fa}{%
+           family={Ehlis},
+           familyi={E\bibinitperiod},
+           given={Ann-Christine},
+           giveni={A\bibinithyphendelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2d89a214ea8bc73052ffb8cf64b41ed}{%
+           family={Schneider},
+           familyi={S\bibinitperiod},
+           given={Silke},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5c962b7c448b8532a666c2543d22697}{%
+           family={Dresler},
+           familyi={D\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=810123315396d46d49be0325b26983a3}{%
+           family={Fallgatter},
+           familyi={F\bibinitperiod},
+           given={Andreas\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f8e8c30562660539fef9cdd8602885b3}
+      \strng{fullhash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{fullhashraw}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{bibnamehash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{authorbibnamehash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{authornamehash}{f8e8c30562660539fef9cdd8602885b3}
+      \strng{authorfullhash}{73a7407c7b27fc26186c16de018c58c4}
+      \strng{authorfullhashraw}{73a7407c7b27fc26186c16de018c58c4}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{title}{Application of functional near-infrared spectroscopy in psychiatry}
+      \field{volume}{85}
+      \field{year}{2014}
+      \field{pages}{478\bibrangedash 488}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2013.03.067
+      \endverb
+    \endentry
+    \entry{Eisenberger2012}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=07db33241fe06944f7fcb48cc1eea031}{%
+           family={Eisenberger},
+           familyi={E\bibinitperiod},
+           given={Naomi\bibnamedelima I.},
+           giveni={N\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{fullhash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{fullhashraw}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{bibnamehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authorbibnamehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authornamehash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authorfullhash}{07db33241fe06944f7fcb48cc1eea031}
+      \strng{authorfullhashraw}{07db33241fe06944f7fcb48cc1eea031}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Neuroscience}
+      \field{number}{6}
+      \field{title}{The pain of social disconnection: Examining the shared neural underpinnings of physical and social pain}
+      \field{volume}{13}
+      \field{year}{2012}
+      \field{pages}{421\bibrangedash 434}
+      \range{pages}{14}
+    \endentry
+    \entry{Ekman1992}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f57fd5f1b9feec71b7d8f0ce35b57dbc}{%
+           family={Ekman},
+           familyi={E\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{fullhash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{fullhashraw}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{bibnamehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authorbibnamehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authornamehash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authorfullhash}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \strng{authorfullhashraw}{f57fd5f1b9feec71b7d8f0ce35b57dbc}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cognition and Emotion}
+      \field{number}{3-4}
+      \field{title}{An argument for basic emotions}
+      \field{volume}{6}
+      \field{year}{1992}
+      \field{pages}{169\bibrangedash 200}
+      \range{pages}{32}
+    \endentry
+    \entry{Ferrari2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2962ce7ec314fd78eec3865bec92ad53}{%
+           family={Ferrari},
+           familyi={F\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d053d7575dc2f043e9dc0cc1ffd65be1}{%
+           family={Quaresima},
+           familyi={Q\bibinitperiod},
+           given={Valentina},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{fullhash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{fullhashraw}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{bibnamehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authorbibnamehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authornamehash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authorfullhash}{c575bcce9ae1c064d3c23da5b63cb054}
+      \strng{authorfullhashraw}{c575bcce9ae1c064d3c23da5b63cb054}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{number}{2}
+      \field{title}{A brief review on the history of human functional near-infrared spectroscopy ({fNIRS}) development and fields of application}
+      \field{volume}{63}
+      \field{year}{2012}
+      \field{pages}{921\bibrangedash 935}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2012.03.049
+      \endverb
+    \endentry
+    \entry{Haxby2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5090141b15cfd6734156b10e5c100be2}{%
+           family={Haxby},
+           familyi={H\bibinitperiod},
+           given={James\bibnamedelima V.},
+           giveni={J\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81688ca406092007912ac4f66f173601}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Elizabeth\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=63e1e05ce096ef54ae0335234b665c9a}{%
+           family={Gobbini},
+           familyi={G\bibinitperiod},
+           given={M.\bibnamedelimi Ida},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{299f0195968d345a0e735b5bf3517c91}
+      \strng{fullhash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{fullhashraw}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{bibnamehash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{authorbibnamehash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{authornamehash}{299f0195968d345a0e735b5bf3517c91}
+      \strng{authorfullhash}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \strng{authorfullhashraw}{9a284b2e4a8c12d5c58960e59f90ea2d}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{6}
+      \field{title}{The distributed human neural system for face perception}
+      \field{volume}{4}
+      \field{year}{2000}
+      \field{pages}{223\bibrangedash 233}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/S1364-6613(00)01482-0
+      \endverb
+    \endentry
+    \entry{Hertenstein2006}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d11c032379064a40d59c4c166a58998b}{%
+           family={Hertenstein},
+           familyi={H\bibinitperiod},
+           given={Matthew\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=be733c96e43a98d76496bd3a47fe0be6}{%
+           family={Keltner},
+           familyi={K\bibinitperiod},
+           given={Dacher},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e1028d79a459d412720d0dcaccfce27}{%
+           family={App},
+           familyi={A\bibinitperiod},
+           given={Betsy},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc216dd591f71ac747a15f4bb3762fd1}{%
+           family={Bulleit},
+           familyi={B\bibinitperiod},
+           given={Brittany\bibnamedelima A.},
+           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b6fcbbc0e98524c9bd5a062abfb883f}{%
+           family={Jaskolka},
+           familyi={J\bibinitperiod},
+           given={Ariane\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9d95c465c330adf168b844d707cb8eaa}
+      \strng{fullhash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{fullhashraw}{8581ee696d247f01e698a3559d54a71e}
+      \strng{bibnamehash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{authorbibnamehash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{authornamehash}{9d95c465c330adf168b844d707cb8eaa}
+      \strng{authorfullhash}{8581ee696d247f01e698a3559d54a71e}
+      \strng{authorfullhashraw}{8581ee696d247f01e698a3559d54a71e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Emotion}
+      \field{number}{3}
+      \field{title}{Touch communicates distinct emotions}
+      \field{volume}{6}
+      \field{year}{2006}
+      \field{pages}{528\bibrangedash 533}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1037/1528-3542.6.3.528
+      \endverb
+    \endentry
+    \entry{James1884}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7e6824f8d67a0e956aae72188825dbf2}{%
+           family={James},
+           familyi={J\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{fullhash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{fullhashraw}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{bibnamehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authorbibnamehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authornamehash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authorfullhash}{7e6824f8d67a0e956aae72188825dbf2}
+      \strng{authorfullhashraw}{7e6824f8d67a0e956aae72188825dbf2}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mind}
+      \field{number}{34}
+      \field{title}{What is an emotion?}
+      \field{volume}{9}
+      \field{year}{1884}
+      \field{pages}{188\bibrangedash 205}
+      \range{pages}{18}
+    \endentry
+    \entry{Johnson2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ca8ff9a3a0a74c7370ee7484974196d3}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Kenneth\bibnamedelima O.},
+           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{fullhash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{fullhashraw}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{bibnamehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authorbibnamehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authornamehash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authorfullhash}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \strng{authorfullhashraw}{ca8ff9a3a0a74c7370ee7484974196d3}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Current Opinion in Neurobiology}
+      \field{number}{4}
+      \field{title}{The roles and functions of cutaneous mechanoreceptors}
+      \field{volume}{11}
+      \field{year}{2001}
+      \field{pages}{455\bibrangedash 461}
+      \range{pages}{7}
+    \endentry
+    \entry{Jones2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=aac2b7457de5d0de64b8172a5bcbf3d7}{%
+           family={Jones},
+           familyi={J\bibinitperiod},
+           given={Lynette\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=110f4e74ff72204ba7e4ba95021cca44}{%
+           family={Sarter},
+           familyi={S\bibinitperiod},
+           given={Nadine\bibnamedelima B.},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{fullhash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{fullhashraw}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{bibnamehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authorbibnamehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authornamehash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authorfullhash}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \strng{authorfullhashraw}{65c7bd055ca5f3a4ee99b6bc5a2b2181}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Human Factors}
+      \field{number}{2}
+      \field{title}{Tactile displays: Guidance for their design and application}
+      \field{volume}{48}
+      \field{year}{2006}
+      \field{pages}{90\bibrangedash 111}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1518/001872006776412199
+      \endverb
+    \endentry
+    \entry{Kanwisher1997}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c08fa15373eeeaf086260703015358d5}{%
+           family={Kanwisher},
+           familyi={K\bibinitperiod},
+           given={Nancy},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e20ac8bc06095600b8bdbf6d3f9d5872}{%
+           family={McDermott},
+           familyi={M\bibinitperiod},
+           given={Josh},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79dbf74245956ac8fc2f9b4f38077755}{%
+           family={Chun},
+           familyi={C\bibinitperiod},
+           given={Marvin\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{79a2224cd6badcefde0bec68499130a1}
+      \strng{fullhash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{fullhashraw}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{bibnamehash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{authorbibnamehash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{authornamehash}{79a2224cd6badcefde0bec68499130a1}
+      \strng{authorfullhash}{9e902bd35f5105462c77cb43e088b2c4}
+      \strng{authorfullhashraw}{9e902bd35f5105462c77cb43e088b2c4}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Neuroscience}
+      \field{number}{11}
+      \field{title}{The fusiform face area: A module in human extrastriate cortex specialized for face perception}
+      \field{volume}{17}
+      \field{year}{1997}
+      \field{pages}{4302\bibrangedash 4311}
+      \range{pages}{10}
+    \endentry
+    \entry{Kotz2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e4c0555571a9c7fcd135ad25802b0592}{%
+           family={Kotz},
+           familyi={K\bibinitperiod},
+           given={Sonja\bibnamedelima A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e1be438d27fd42557174c9ca72842a52}{%
+           family={Paulmann},
+           familyi={P\bibinitperiod},
+           given={Silke},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{fullhash}{d44ca19a43276aa0237882682c488a96}
+      \strng{fullhashraw}{d44ca19a43276aa0237882682c488a96}
+      \strng{bibnamehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authorbibnamehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authornamehash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authorfullhash}{d44ca19a43276aa0237882682c488a96}
+      \strng{authorfullhashraw}{d44ca19a43276aa0237882682c488a96}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Language and Linguistics Compass}
+      \field{number}{2}
+      \field{title}{Emotion, language, and the brain}
+      \field{volume}{7}
+      \field{year}{2013}
+      \field{pages}{108\bibrangedash 125}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1111/lnc3.12012
+      \endverb
+    \endentry
+    \entry{Lang1997}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=83afdc8aa8ffb1b3f2a4f55ea065d03d}{%
+           family={Lang},
+           familyi={L\bibinitperiod},
+           given={Peter\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8dbb474aab518a60ef996c0d75ec6fc}{%
+           family={Bradley},
+           familyi={B\bibinitperiod},
+           given={Margaret\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=957265cec1df1530d912fa9e4ad0df95}{%
+           family={Cuthbert},
+           familyi={C\bibinitperiod},
+           given={Bruce\bibnamedelima N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Gainesville, FL}%
+      }
+      \strng{namehash}{e8863b2fc95d87a7c5e86fec4302e047}
+      \strng{fullhash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{fullhashraw}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{bibnamehash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{authorbibnamehash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{authornamehash}{e8863b2fc95d87a7c5e86fec4302e047}
+      \strng{authorfullhash}{cbb2d09ab9498d68ce7f670defa827c5}
+      \strng{authorfullhashraw}{cbb2d09ab9498d68ce7f670defa827c5}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NIMH Center for the Study of Emotion and Attention}
+      \field{title}{International affective picture system ({IAPS}): Technical manual and affective ratings}
+      \field{volume}{1}
+      \field{year}{1997}
+      \field{pages}{39\bibrangedash 58}
+      \range{pages}{20}
+    \endentry
+    \entry{Lange1885}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2d3eb931c9165d4a8c15321af89f5953}{%
+           family={Lange},
+           familyi={L\bibinitperiod},
+           given={Carl\bibnamedelima Georg},
+           giveni={C\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Copenhagen}%
+      }
+      \strng{namehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{fullhash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{fullhashraw}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{bibnamehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authorbibnamehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authornamehash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authorfullhash}{2d3eb931c9165d4a8c15321af89f5953}
+      \strng{authorfullhashraw}{2d3eb931c9165d4a8c15321af89f5953}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Kronar}
+      \field{title}{Om sindsbevaegelser: Et psyko-fysiologisk studie}
+      \field{year}{1885}
+    \endentry
+    \entry{Lazarus1991}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3c3711bd375c3f88df9dc526de14be67}{%
+           family={Lazarus},
+           familyi={L\bibinitperiod},
+           given={Richard\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{fullhash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{fullhashraw}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{bibnamehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authorbibnamehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authornamehash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authorfullhash}{3c3711bd375c3f88df9dc526de14be67}
+      \strng{authorfullhashraw}{3c3711bd375c3f88df9dc526de14be67}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Psychologist}
+      \field{number}{8}
+      \field{title}{Progress on a cognitive-motivational-relational theory of emotion}
+      \field{volume}{46}
+      \field{year}{1991}
+      \field{pages}{819\bibrangedash 834}
+      \range{pages}{16}
+    \endentry
+    \entry{Lebedev2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f8ed8009bde704d5dc2e5f942a3e51bc}{%
+           family={Lebedev},
+           familyi={L\bibinitperiod},
+           given={Mikhail\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e8941dfa4e514ec3cfa53e7d8012185b}{%
+           family={Nicolelis},
+           familyi={N\bibinitperiod},
+           given={Miguel\bibnamedelimb A.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ce48031742f4649613aba155b35d068e}
+      \strng{fullhash}{ce48031742f4649613aba155b35d068e}
+      \strng{fullhashraw}{ce48031742f4649613aba155b35d068e}
+      \strng{bibnamehash}{ce48031742f4649613aba155b35d068e}
+      \strng{authorbibnamehash}{ce48031742f4649613aba155b35d068e}
+      \strng{authornamehash}{ce48031742f4649613aba155b35d068e}
+      \strng{authorfullhash}{ce48031742f4649613aba155b35d068e}
+      \strng{authorfullhashraw}{ce48031742f4649613aba155b35d068e}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physiological Reviews}
+      \field{number}{2}
+      \field{title}{Brain-machine interfaces: From basic science to neuroprosthetics and neurorehabilitation}
+      \field{volume}{97}
+      \field{year}{2017}
+      \field{pages}{767\bibrangedash 837}
+      \range{pages}{71}
+      \verb{doi}
+      \verb 10.1152/physrev.00027.2016
+      \endverb
+    \endentry
+    \entry{LeDoux1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=61a21701bf3b8dc1d060ec7e5ec47ed2}{%
+           family={LeDoux},
+           familyi={L\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York, NY}%
+      }
+      \list{publisher}{1}{%
+        {Simon \& Schuster}%
+      }
+      \strng{namehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{fullhash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{fullhashraw}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{bibnamehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authorbibnamehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authornamehash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authorfullhash}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \strng{authorfullhashraw}{61a21701bf3b8dc1d060ec7e5ec47ed2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Emotional Brain: The Mysterious Underpinnings of Emotional Life}
+      \field{year}{1996}
+    \endentry
+    \entry{Lindquist2012}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=ec219ce7cc127a42ebefcd11f869ef6d}{%
+           family={Lindquist},
+           familyi={L\bibinitperiod},
+           given={Kristen\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2e9073e8ee7185f6f59f6ef810ea97d5}{%
+           family={Wager},
+           familyi={W\bibinitperiod},
+           given={Tor\bibnamedelima D.},
+           giveni={T\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae922952d307e2d67df4a1a20d06dc20}{%
+           family={Kober},
+           familyi={K\bibinitperiod},
+           given={Hedy},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb248d77c860456a7f2559dc37794e0a}{%
+           family={Bliss-Moreau},
+           familyi={B\bibinithyphendelim M\bibinitperiod},
+           given={Eliza},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=910680efe2caa9888b8c230706e41c13}{%
+           family={Barrett},
+           familyi={B\bibinitperiod},
+           given={Lisa\bibnamedelima Feldman},
+           giveni={L\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3b4b0afe177cc0a6e98fc16ae05a35c9}
+      \strng{fullhash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{fullhashraw}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{bibnamehash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{authorbibnamehash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{authornamehash}{3b4b0afe177cc0a6e98fc16ae05a35c9}
+      \strng{authorfullhash}{cd6e3172250cfdb5348476c13f0dae90}
+      \strng{authorfullhashraw}{cd6e3172250cfdb5348476c13f0dae90}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Behavioral and Brain Sciences}
+      \field{number}{3}
+      \field{title}{The brain basis of emotion: A meta-analytic review}
+      \field{volume}{35}
+      \field{year}{2012}
+      \field{pages}{121\bibrangedash 143}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1017/S0140525X11000446
+      \endverb
+    \endentry
+    \entry{Logothetis2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4176c8b9eb8ba9d0bf25cb3028bf02ac}{%
+           family={Logothetis},
+           familyi={L\bibinitperiod},
+           given={Nikos\bibnamedelima K.},
+           giveni={N\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{fullhash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{fullhashraw}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{bibnamehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authorbibnamehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authornamehash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authorfullhash}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \strng{authorfullhashraw}{4176c8b9eb8ba9d0bf25cb3028bf02ac}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{7197}
+      \field{title}{What we can do and what we cannot do with fMRI}
+      \field{volume}{453}
+      \field{year}{2008}
+      \field{pages}{869\bibrangedash 878}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1038/nature06976
+      \endverb
+    \endentry
+    \entry{Löken2009}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=08b285c446506716789b1e8e14233fac}{%
+           family={Löken},
+           familyi={L\bibinitperiod},
+           given={Lina\bibnamedelima S.},
+           giveni={L\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b4dd9f663087e02b6557c74680e7d47}{%
+           family={Wessberg},
+           familyi={W\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=78146647d6c9dab5f611e3ea87d3f55a}{%
+           family={Morrison},
+           familyi={M\bibinitperiod},
+           given={India},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=20189cfc67c7f1172650b2afb41555dc}{%
+           family={McGlone},
+           familyi={M\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=efbf401bc93e808e357f08510d240f53}{%
+           family={Olausson},
+           familyi={O\bibinitperiod},
+           given={Håkan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9e13a5f129cd444b61c04b6ca0060a0b}
+      \strng{fullhash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{fullhashraw}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{bibnamehash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{authorbibnamehash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{authornamehash}{9e13a5f129cd444b61c04b6ca0060a0b}
+      \strng{authorfullhash}{6c0f333a0e55a7399cafa40ed8d66844}
+      \strng{authorfullhashraw}{6c0f333a0e55a7399cafa40ed8d66844}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Neuroscience}
+      \field{number}{5}
+      \field{title}{Coding of pleasant touch by unmyelinated afferents in humans}
+      \field{volume}{12}
+      \field{year}{2009}
+      \field{pages}{547\bibrangedash 548}
+      \range{pages}{2}
+    \endentry
+    \entry{McGlone2014}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=20189cfc67c7f1172650b2afb41555dc}{%
+           family={McGlone},
+           familyi={M\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4b4dd9f663087e02b6557c74680e7d47}{%
+           family={Wessberg},
+           familyi={W\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=efbf401bc93e808e357f08510d240f53}{%
+           family={Olausson},
+           familyi={O\bibinitperiod},
+           given={Håkan},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{94b3b3e70bbaa81801785761aec5b1ec}
+      \strng{fullhash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{fullhashraw}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{bibnamehash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{authorbibnamehash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{authornamehash}{94b3b3e70bbaa81801785761aec5b1ec}
+      \strng{authorfullhash}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \strng{authorfullhashraw}{aa866cd02cf4b4ce45861f06a7834e4b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neuron}
+      \field{number}{4}
+      \field{title}{Discriminative and affective touch: Sensing and feeling}
+      \field{volume}{82}
+      \field{year}{2014}
+      \field{pages}{737\bibrangedash 755}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1016/j.neuron.2014.05.001
+      \endverb
+    \endentry
+    \entry{Menon2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b44a744ff97304def7d937a15492b959}{%
+           family={Menon},
+           familyi={M\bibinitperiod},
+           given={Vinod},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b44a744ff97304def7d937a15492b959}
+      \strng{fullhash}{b44a744ff97304def7d937a15492b959}
+      \strng{fullhashraw}{b44a744ff97304def7d937a15492b959}
+      \strng{bibnamehash}{b44a744ff97304def7d937a15492b959}
+      \strng{authorbibnamehash}{b44a744ff97304def7d937a15492b959}
+      \strng{authornamehash}{b44a744ff97304def7d937a15492b959}
+      \strng{authorfullhash}{b44a744ff97304def7d937a15492b959}
+      \strng{authorfullhashraw}{b44a744ff97304def7d937a15492b959}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{10}
+      \field{title}{Large-scale brain networks and psychopathology: A unifying triple network model}
+      \field{volume}{15}
+      \field{year}{2011}
+      \field{pages}{483\bibrangedash 506}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1016/j.tics.2011.08.003
+      \endverb
+    \endentry
+    \entry{Michel2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=84654bb428b6a5c32b7d04a127a1c472}{%
+           family={Michel},
+           familyi={M\bibinitperiod},
+           given={Christoph\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=880ce41cbdd37350f38cbcda892c35d2}{%
+           family={Murray},
+           familyi={M\bibinitperiod},
+           given={Micah\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{fullhash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{fullhashraw}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{bibnamehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authorbibnamehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authornamehash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authorfullhash}{f0b0cc709860491b3fb306c6b142e736}
+      \strng{authorfullhashraw}{f0b0cc709860491b3fb306c6b142e736}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{number}{2}
+      \field{title}{Towards the utilization of EEG as a brain imaging tool}
+      \field{volume}{61}
+      \field{year}{2012}
+      \field{pages}{371\bibrangedash 385}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2011.12.039
+      \endverb
+    \endentry
+    \entry{Ochsner2005}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d1e91d677130b6f3e61d571ef0384b84}{%
+           family={Ochsner},
+           familyi={O\bibinitperiod},
+           given={Kevin\bibnamedelima N.},
+           giveni={K\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=706bd7333d79e3e84cdf7c79bdd4db2a}{%
+           family={Gross},
+           familyi={G\bibinitperiod},
+           given={James\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{fullhash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{fullhashraw}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{bibnamehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authorbibnamehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authornamehash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authorfullhash}{cbd42a54d3388f6e78fb12a635d970a6}
+      \strng{authorfullhashraw}{cbd42a54d3388f6e78fb12a635d970a6}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Trends in Cognitive Sciences}
+      \field{number}{5}
+      \field{title}{The cognitive control of emotion}
+      \field{volume}{9}
+      \field{year}{2005}
+      \field{pages}{242\bibrangedash 249}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.tics.2005.03.010
+      \endverb
+    \endentry
+    \entry{Pessoa2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b9091f9ac3929a82c651b02a265f166c}{%
+           family={Pessoa},
+           familyi={P\bibinitperiod},
+           given={Luiz},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{bibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorbibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authornamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Reviews Neuroscience}
+      \field{number}{2}
+      \field{title}{On the relationship between emotion and cognition}
+      \field{volume}{9}
+      \field{year}{2008}
+      \field{pages}{148\bibrangedash 158}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1038/nrn2317
+      \endverb
+    \endentry
+    \entry{Pessoa2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b9091f9ac3929a82c651b02a265f166c}{%
+           family={Pessoa},
+           familyi={P\bibinitperiod},
+           given={Luiz},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{fullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{bibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorbibnamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authornamehash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhash}{b9091f9ac3929a82c651b02a265f166c}
+      \strng{authorfullhashraw}{b9091f9ac3929a82c651b02a265f166c}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Cognitive-Emotional Brain: From Interactions to Integration}
+      \field{year}{2017}
+    \endentry
+    \entry{Pinti2020}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=4c5637032f48d0bda72ac822da4e0357}{%
+           family={Pinti},
+           familyi={P\bibinitperiod},
+           given={Paola},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=edce2e5cc6cf5a7eeff0c264da387678}{%
+           family={Tachtsidis},
+           familyi={T\bibinitperiod},
+           given={Ilias},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=92d4fdd820c4e14b3fba8b27aba01abe}{%
+           family={Hamilton},
+           familyi={H\bibinitperiod},
+           given={Antonia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ecf8ea2c2495359a946d5ce67ca1ce1}{%
+           family={Hirsch},
+           familyi={H\bibinitperiod},
+           given={Joy},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e444c7fe425f062bf888eee3ac1f5b44}{%
+           family={Aichelburg},
+           familyi={A\bibinitperiod},
+           given={Clarisse},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7731709247fdd192823c945047a8132}{%
+           family={Gilbert},
+           familyi={G\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=29d3e7f02f8bd4b64ac68774197240ef}{%
+           family={Burgess},
+           familyi={B\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dfb0c2892570ed60b5c2ac3934d6b570}
+      \strng{fullhash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{fullhashraw}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{bibnamehash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{authorbibnamehash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{authornamehash}{dfb0c2892570ed60b5c2ac3934d6b570}
+      \strng{authorfullhash}{05d73b94026bf8a952dbb592342b5f0c}
+      \strng{authorfullhashraw}{05d73b94026bf8a952dbb592342b5f0c}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annals of the New York Academy Sciences}
+      \field{number}{1}
+      \field{title}{The present and future use of functional near-infrared spectroscopy ({fNIRS}) for cognitive neuroscience}
+      \field{volume}{1464}
+      \field{year}{2020}
+      \field{pages}{5\bibrangedash 29}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/nyas.13948
+      \endverb
+    \endentry
+    \entry{Prinz1997}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a555baa1883826f27a0300cfdfba3d77}{%
+           family={Prinz},
+           familyi={P\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{fullhash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{fullhashraw}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{bibnamehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authorbibnamehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authornamehash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authorfullhash}{a555baa1883826f27a0300cfdfba3d77}
+      \strng{authorfullhashraw}{a555baa1883826f27a0300cfdfba3d77}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Cognitive Psychology}
+      \field{number}{2}
+      \field{title}{Perception and action planning}
+      \field{volume}{9}
+      \field{year}{1997}
+      \field{pages}{129\bibrangedash 154}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1080/713752551
+      \endverb
+    \endentry
+    \entry{Redcay2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=999b67797464f1ff853d8f74369def78}{%
+           family={Redcay},
+           familyi={R\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{999b67797464f1ff853d8f74369def78}
+      \strng{fullhash}{999b67797464f1ff853d8f74369def78}
+      \strng{fullhashraw}{999b67797464f1ff853d8f74369def78}
+      \strng{bibnamehash}{999b67797464f1ff853d8f74369def78}
+      \strng{authorbibnamehash}{999b67797464f1ff853d8f74369def78}
+      \strng{authornamehash}{999b67797464f1ff853d8f74369def78}
+      \strng{authorfullhash}{999b67797464f1ff853d8f74369def78}
+      \strng{authorfullhashraw}{999b67797464f1ff853d8f74369def78}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neuroscience \& Biobehavioral Reviews}
+      \field{number}{1}
+      \field{title}{The superior temporal sulcus performs a common function for social and speech perception: Implications for the emergence of autism}
+      \field{volume}{32}
+      \field{year}{2008}
+      \field{pages}{123\bibrangedash 142}
+      \range{pages}{20}
+    \endentry
+    \entry{Rolls2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8ca67accf9a24a6fce1e0281ccfd8928}{%
+           family={Rolls},
+           familyi={R\bibinitperiod},
+           given={Edmund\bibnamedelima T.},
+           giveni={E\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{fullhash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{fullhashraw}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{bibnamehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authorbibnamehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authornamehash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authorfullhash}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \strng{authorfullhashraw}{8ca67accf9a24a6fce1e0281ccfd8928}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Brain and Emotion}
+      \field{year}{2000}
+    \endentry
+    \entry{Russell1980}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ee6848fb2fac892f7b0fe7674e81f502}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={James\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{fullhash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{fullhashraw}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{bibnamehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authorbibnamehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authornamehash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authorfullhash}{ee6848fb2fac892f7b0fe7674e81f502}
+      \strng{authorfullhashraw}{ee6848fb2fac892f7b0fe7674e81f502}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Personality and Social Psychology}
+      \field{number}{6}
+      \field{title}{A circumplex model of affect}
+      \field{volume}{39}
+      \field{year}{1980}
+      \field{pages}{1161\bibrangedash 1178}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1037/h0077714
+      \endverb
+    \endentry
+    \entry{Schachter1962}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=43579cf723cecab2dda1a9fcdb589f9a}{%
+           family={Schachter},
+           familyi={S\bibinitperiod},
+           given={Stanley},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dad95de74452e6e4cb0934d1a882079e}{%
+           family={Singer},
+           familyi={S\bibinitperiod},
+           given={Jerome},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{fullhash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{fullhashraw}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{bibnamehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authorbibnamehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authornamehash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authorfullhash}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \strng{authorfullhashraw}{ac5a512b70bd1e37a5a1d5333369d00a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychological Review}
+      \field{number}{5}
+      \field{title}{Cognitive, social, and physiological determinants of emotional state}
+      \field{volume}{69}
+      \field{year}{1962}
+      \field{pages}{379\bibrangedash 399}
+      \range{pages}{21}
+    \endentry
+    \entry{Scholkmann2014}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=65bbf9345e6ae745f929b81a24ee2c2f}{%
+           family={Scholkmann},
+           familyi={S\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da2290edae450f1025cb08c71172bf4d}{%
+           family={Kleiser},
+           familyi={K\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d1ef40749a9ebc765a04dd0ea09e167}{%
+           family={Metz},
+           familyi={M\bibinitperiod},
+           given={Alexander\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=282aa25979bdea674e2e17fb871a110e}{%
+           family={Zimmermann},
+           familyi={Z\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f1514fa1f967bf7151b2bd76cca0e34}{%
+           family={Pavia},
+           familyi={P\bibinitperiod},
+           given={Juan\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=348144c6ab2741d12a2a9ed7f731a4bc}{%
+           family={Wolf},
+           familyi={W\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a5f87e4b6a089b811c418e40405335b}{%
+           family={Wolf},
+           familyi={W\bibinitperiod},
+           given={Urs},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5c1c92766057ff1ab5f0106e9c8289d7}
+      \strng{fullhash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{fullhashraw}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{bibnamehash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{authorbibnamehash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{authornamehash}{5c1c92766057ff1ab5f0106e9c8289d7}
+      \strng{authorfullhash}{819f62c7edf3fef46dfe3cde572350f6}
+      \strng{authorfullhashraw}{819f62c7edf3fef46dfe3cde572350f6}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{NeuroImage}
+      \field{title}{A review on continuous wave functional near-infrared spectroscopy and imaging instrumentation and methodology}
+      \field{volume}{85}
+      \field{year}{2014}
+      \field{pages}{6\bibrangedash 27}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1016/j.neuroimage.2013.05.004
+      \endverb
+    \endentry
+    \entry{Spence2011}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=114b05f6dd02c63aee3364435e3de721}{%
+           family={Spence},
+           familyi={S\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fce9cf3ad1c78248db8925853f65b8a0}{%
+           family={Gallace},
+           familyi={G\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{fullhash}{c27000499088abadcd51f4a2f921a032}
+      \strng{fullhashraw}{c27000499088abadcd51f4a2f921a032}
+      \strng{bibnamehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authorbibnamehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authornamehash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authorfullhash}{c27000499088abadcd51f4a2f921a032}
+      \strng{authorfullhashraw}{c27000499088abadcd51f4a2f921a032}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychology \& Marketing}
+      \field{number}{3}
+      \field{title}{Multisensory design: Reaching out to touch the consumer}
+      \field{volume}{28}
+      \field{year}{2011}
+      \field{pages}{267\bibrangedash 308}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1002/mar.20392
+      \endverb
+    \endentry
+    \entry{Sweller2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9612a12907a8ce45293ceed61ce5e09b}{%
+           family={Sweller},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fc77dcc24c334c41b99f254c0df077f}{%
+           family={Ayres},
+           familyi={A\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99a18376d82b4a481c34042dfbe62d1c}{%
+           family={Kalyuga},
+           familyi={K\bibinitperiod},
+           given={Slava},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Academic Press}%
+      }
+      \strng{namehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{fullhash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{fullhashraw}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{bibnamehash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{authorbibnamehash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{authornamehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{authorfullhash}{8463239c8f1902824e8dc2ce807210bf}
+      \strng{authorfullhashraw}{8463239c8f1902824e8dc2ce807210bf}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychology of Learning and Motivation}
+      \field{title}{Cognitive load theory}
+      \field{volume}{55}
+      \field{year}{2011}
+      \field{pages}{37\bibrangedash 76}
+      \range{pages}{40}
+    \endentry
+    \entry{Wickens2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=35d0501ed166584f21edaceffad9057d}{%
+           family={Wickens},
+           familyi={W\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{fullhash}{35d0501ed166584f21edaceffad9057d}
+      \strng{fullhashraw}{35d0501ed166584f21edaceffad9057d}
+      \strng{bibnamehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authorbibnamehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authornamehash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authorfullhash}{35d0501ed166584f21edaceffad9057d}
+      \strng{authorfullhashraw}{35d0501ed166584f21edaceffad9057d}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Human Factors}
+      \field{number}{3}
+      \field{title}{Multiple resources and mental workload}
+      \field{volume}{50}
+      \field{year}{2008}
+      \field{pages}{449\bibrangedash 455}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1518/001872008X288394
+      \endverb
+    \endentry
+    \entry{Wicker2003}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=b630bfec6cda57ae9ef643ddb519c014}{%
+           family={Wicker},
+           familyi={W\bibinitperiod},
+           given={Bruno},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cc5f2776625190607ecfda701984b6ed}{%
+           family={Keysers},
+           familyi={K\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c41e7f5a8126987e8c9056e83a718610}{%
+           family={Plailly},
+           familyi={P\bibinitperiod},
+           given={Jane},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d87204c7de7e18e0415845d556433181}{%
+           family={Royet},
+           familyi={R\bibinitperiod},
+           given={Jean-Pierre},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31cabe217286371ab6f4346a05e93fb0}{%
+           family={Gallese},
+           familyi={G\bibinitperiod},
+           given={Vittorio},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f23e299987982dfb60500aae21a124d}{%
+           family={Rizzolatti},
+           familyi={R\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f793f1f16974cca9f6c1524aa5461ccc}
+      \strng{fullhash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{fullhashraw}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{bibnamehash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{authorbibnamehash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{authornamehash}{f793f1f16974cca9f6c1524aa5461ccc}
+      \strng{authorfullhash}{fda4763351bfb9adce6bc0ec09445563}
+      \strng{authorfullhashraw}{fda4763351bfb9adce6bc0ec09445563}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neuron}
+      \field{number}{3}
+      \field{title}{Both of us disgusted in My insula: The common neural basis of seeing and feeling disgust}
+      \field{volume}{40}
+      \field{year}{2003}
+      \field{pages}{655\bibrangedash 664}
+      \range{pages}{10}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

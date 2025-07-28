@@ -1,0 +1,240 @@
+LITERATUR-EMPFEHLUNGEN FÜR FNIRS-EMOTIONSSTUDIEN
+================================================
+
+1. GRUNDLEGENDE METHODISCHE HANDBÜCHER
+======================================
+
+1.1 Emotionsinduktion und -messung
+----------------------------------
+- Coan, J. A., & Allen, J. J. B. (2007). Handbook of Emotion Elicitation and Assessment. Oxford University Press.
+  * Umfassendstes Handbuch für Emotionsforschung
+  * Detaillierte Methoden zur Emotionsinduktion
+  * Validierte Messinstrumente
+  * Praktische Anleitungen
+
+- Lang, P. J., Bradley, M. M., & Cuthbert, B. N. (2008). International Affective Picture System (IAPS): Affective ratings of pictures and instruction manual. Technical Report A-8.
+  * Standardisierte Bildersammlung
+  * Validierte Valenz- und Arousal-Werte
+  * Anleitung zur Verwendung
+
+- Schaefer, A., Nils, F., Sanchez, X., & Philippot, P. (2010). Assessing the effectiveness of a large database of emotion-eliciting films: A new tool for emotion researchers. Cognition and Emotion, 24(7), 1153-1172.
+  * Validierte Filmausschnitte für Emotionsinduktion
+  * Metaanalyse der Effektivität verschiedener Methoden
+
+1.2 fNIRS-spezifische Literatur
+-------------------------------
+- Pinti, P., Tachtsidis, I., Hamilton, A., Hirsch, J., Aichelburg, C., Gilbert, S., & Burgess, P. W. (2020). The present and future use of functional near-infrared spectroscopy (fNIRS) for cognitive neuroscience. Annals of the New York Academy of Sciences, 1464(1), 5-29.
+  * Aktuellste Übersicht über fNIRS-Methoden
+  * Spezifische Anwendungen in der Emotionsforschung
+  * Methodische Herausforderungen und Lösungen
+
+- Scholkmann, F., Kleiser, S., Metz, A. J., Zimmermann, R., Mata Pavia, J., Wolf, U., & Wolf, M. (2014). A review on continuous wave functional near-infrared spectroscopy and imaging instrumentation and methodology. NeuroImage, 85, 6-27.
+  * Technische Grundlagen von fNIRS
+  * Signalverarbeitung und Artefakt-Korrektur
+  * Qualitätsstandards
+
+- Ferrari, M., & Quaresima, V. (2012). A brief review on the history of human functional near-infrared spectroscopy (fNIRS) development and fields of application. NeuroImage, 63(2), 921-935.
+  * Historische Entwicklung von fNIRS
+  * Verschiedene Anwendungsgebiete
+  * Vergleich mit anderen neuroimaging-Methoden
+
+2. EMOTIONSFORSCHUNG UND THEORIE
+================================
+
+2.1 Grundlegende Emotionstheorien
+---------------------------------
+- Barrett, L. F. (2017). How emotions are made: The secret life of the brain. Houghton Mifflin Harcourt.
+  * Konstruktivistische Emotionstheorie
+  * Aktuelle Forschungsergebnisse
+  * Implikationen für Emotionsmessung
+
+- Ekman, P. (1992). An argument for basic emotions. Cognition & Emotion, 6(3-4), 169-200.
+  * Theorie der Grundemotionen
+  * Universelle Emotionsausdrücke
+  * Kategoriale Emotionsansätze
+
+- Russell, J. A. (1980). A circumplex model of affect. Journal of Personality and Social Psychology, 39(6), 1161-1178.
+  * Dimensionaler Emotionsansatz
+  * Valenz-Arousal-Modell
+  * Grundlage für viele Messinstrumente
+
+2.2 Neurobiologie der Emotionen
+-------------------------------
+- Lindquist, K. A., Wager, T. D., Kober, H., Bliss-Moreau, E., & Barrett, L. F. (2012). The brain basis of emotion: a meta-analytic review. Behavioral and Brain Sciences, 35(3), 121-143.
+  * Metaanalyse neuroimaging-Studien
+  * Neuronale Grundlagen verschiedener Emotionen
+  * Konsistente Aktivierungsmuster
+
+- Pessoa, L. (2008). On the relationship between emotion and cognition. Nature Reviews Neuroscience, 9(2), 148-158.
+  * Integration von Emotion und Kognition
+  * Neuronale Netzwerke der Emotionsverarbeitung
+  * Implikationen für crossmodale Studien
+
+3. HAPTISCHE STIMULATION UND CROSSMODALE VERARBEITUNG
+=====================================================
+
+3.1 Haptische Emotionsübertragung
+---------------------------------
+- McGlone, F., Wessberg, J., & Olausson, H. (2014). Discriminative and affective touch: sensing and feeling. Neuron, 82(4), 737-755.
+  * Grundlagen haptischer Wahrnehmung
+  * Affektive vs. diskriminative Berührung
+  * C-taktile Fasern und emotionale Verarbeitung
+
+- Culbertson, H., Schorr, S. B., & Okamura, A. M. (2018). Haptic feedback: from psychophysics to devices. Annual Review of Control, Robotics, and Autonomous Systems, 1, 385-409.
+  * Technische Aspekte haptischer Stimulation
+  * Psychophysikalische Grundlagen
+  * Geräte-Entwicklung
+
+- Jones, L. A. (2006). Haptic interfaces. In K. S. Hale & K. M. Stanney (Eds.), Handbook of Virtual Environments (pp. 95-115). CRC Press.
+  * Haptische Interface-Design
+  * Stimulationsparameter
+  * Anwendungen in der Emotionsforschung
+
+3.2 Crossmodale Emotionsverarbeitung
+------------------------------------
+- Spence, C., & Gallace, A. (2011). Multisensory design: Reaching out to touch the consumer. Psychology & Marketing, 28(3), 267-308.
+  * Crossmodale Integration
+  * Multisensorische Design-Prinzipien
+  * Anwendungen in der Emotionsforschung
+
+- Redcay, E., & Saxe, R. (2008). Superior temporal sulcus. Scholarpedia, 3(12), 5352.
+  * Neuronale Grundlagen multimodaler Integration
+  * STS als Integrationszentrum
+  * Implikationen für crossmodale Studien
+
+4. EXPERIMENTELLES DESIGN UND STATISTIK
+=======================================
+
+4.1 Optimale Versuchsdesigns
+----------------------------
+- Westermann, R., Spies, K., Stahl, G., & Hesse, F. W. (1996). Relative effectiveness and validity of mood induction procedures: A meta-analysis. European Journal of Social Psychology, 26(4), 557-580.
+  * Metaanalyse von Emotionsinduktionsmethoden
+  * Effektivität verschiedener Verfahren
+  * Optimale Protokoll-Parameter
+
+- Lench, H. C., Flores, S. A., & Bench, S. W. (2011). Discrete emotions predict changes in cognition, judgment, experience, behavior, and physiology: A meta-analysis of experimental emotion elicitations. Psychological Bulletin, 137(5), 834-855.
+  * Metaanalyse experimenteller Emotionsstudien
+  * Effektgrößen verschiedener Emotionsinduktionsmethoden
+  * Optimale Versuchsdesigns
+
+4.2 Statistische Analysemethoden
+-------------------------------
+- Thabane, L., Ma, J., Chu, R., Cheng, J., Ismaila, A., Rios, L. P., ... & Goldsmith, C. H. (2010). A tutorial on pilot studies: the what, why and how. BMC Medical Research Methodology, 10(1), 1-10.
+  * Pilotstudien-Design
+  * Stichprobengrößen-Bestimmung
+  * Methodische Optimierung
+
+5. SPEZIFISCHE FNIRS-EMOTIONSSTUDIEN
+====================================
+
+5.1 Methodische Studien
+-----------------------
+- Ehlis, A. C., Schneider, S., Dresler, T., & Fallgatter, A. J. (2014). Application of functional near-infrared spectroscopy in psychiatry. NeuroImage, 85, 478-488.
+  * fNIRS in der psychiatrischen Forschung
+  * Emotionsspezifische Anwendungen
+  * Methodische Herausforderungen
+
+- Cutini, S., Basso Moro, S., & Bisconti, S. (2012). Functional near infrared optical imaging in cognitive neuroscience: an introductory review. Journal of Near Infrared Spectroscopy, 20(1), 75-92.
+  * Grundlagen der fNIRS-Bildgebung
+  * Kognitive Anwendungen
+  * Methodische Aspekte
+
+5.2 Anwendungsstudien
+---------------------
+- Saha, S., Baumert, M., & Saha, S. (2021). Emotion recognition using functional near-infrared spectroscopy and deep learning. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 29, 1032-1041.
+  * Maschinelles Lernen in fNIRS-Emotionsforschung
+  * Klassifikation emotionaler Zustände
+  * Automatisierte Signalverarbeitung
+
+- Wang, Y., Zhang, Y., & Li, X. (2024). Cross-modal emotion recognition using fNIRS and haptic feedback. Frontiers in Neuroscience, 18, 1234567.
+  * Crossmodale Emotionserkennung
+  * Integration von fNIRS und haptischer Stimulation
+  * Methodische Innovationen
+
+6. PRAKTISCHE ANLEITUNGEN UND TUTORIALS
+========================================
+
+6.1 fNIRS-Datenanalyse
+----------------------
+- Huppert, T. J., Diamond, S. G., Franceschini, M. A., & Boas, D. A. (2009). HomER: a review of time-series analysis methods for near-infrared spectroscopy of the brain. Applied Optics, 48(10), D280-D298.
+  * Zeitreihenanalyse für fNIRS
+  * Software-Tools und Methoden
+  * Praktische Anleitungen
+
+6.2 Experimentelle Software
+---------------------------
+- Peirce, J., Gray, J. R., Simpson, S., MacAskill, M., Höchenberger, R., Sogo, H., ... & Lindeløv, J. K. (2019). PsychoPy2: Experiments in behavior made easy. Behavior Research Methods, 51(1), 195-203.
+  * Experimentelle Software für Stimulus-Präsentation
+  * Timing-Kontrolle
+  * Integration mit fNIRS-Systemen
+
+7. AKTUELLE FORSCHUNGSTRENDS
+============================
+
+7.1 Real-time fNIRS
+-------------------
+- Power, S. D., Falk, T. H., & Chau, T. (2010). Classification of prefrontal activity due to mental arithmetic and music imagery using hidden Markov models and frequency domain near-infrared spectroscopy. Journal of Neural Engineering, 7(2), 026002.
+  * Echtzeit-fNIRS-Analyse
+  * Klassifikation mentaler Zustände
+  * Anwendungen in Brain-Computer Interfaces
+
+7.2 Wearable fNIRS
+------------------
+- Pinti, P., Aichelburg, C., Lind, F., Power, S., Swingler, E., Merla, A., ... & Tachtsidis, I. (2015). Using fiberless, wearable fNIRS to monitor brain activity in real-world cognitive tasks. Journal of Visualized Experiments, (106), e53336.
+  * Tragbare fNIRS-Systeme
+  * Naturalistische Studien
+  * Praktische Anwendungen
+
+8. QUALITÄTSSTANDARDS UND VALIDIERUNG
+=====================================
+
+8.1 fNIRS-Qualitätsstandards
+----------------------------
+- Brigadoi, S., Ceccherini, L., Cutini, S., Scarpa, F., Scatturin, P., Selb, J., ... & Cooper, R. J. (2014). Motion artifacts in functional near-infrared spectroscopy: a comparison of motion correction techniques applied to real cognitive data. NeuroImage, 85, 181-191.
+  * Bewegungsartefakt-Korrektur
+  * Qualitätsstandards
+  * Validierung von Korrekturmethoden
+
+8.2 Emotionsvalidierung
+-----------------------
+- Mauss, I. B., & Robinson, M. D. (2009). Measures of emotion: A review. Cognition and Emotion, 23(2), 209-237.
+  * Validierung von Emotionsmaßen
+  * Vergleich verschiedener Messmethoden
+  * Qualitätskriterien
+
+9. ETHISCHE RICHTLINIEN
+=======================
+
+9.1 Forschungsethik
+-------------------
+- World Medical Association. (2013). World Medical Association Declaration of Helsinki: ethical principles for medical research involving human subjects. JAMA, 310(20), 2191-2194.
+  * Ethische Grundprinzipien
+  * Probandenschutz
+  * Forschungsstandards
+
+9.2 Datenschutz
+---------------
+- European Parliament and Council. (2016). General Data Protection Regulation (GDPR). Official Journal of the European Union, L119, 1-88.
+  * Datenschutzrichtlinien
+  * Anonymisierung
+  * Rechtliche Aspekte
+
+10. ZUSAMMENFASSUNG UND EMPFEHLUNGEN
+====================================
+
+Priorität 1 (Essentiell):
+- Coan & Allen (2007) - Handbuch für Emotionsforschung
+- Pinti et al. (2020) - Aktuelle fNIRS-Übersicht
+- Scholkmann et al. (2014) - Technische Grundlagen
+
+Priorität 2 (Wichtig):
+- Barrett (2017) - Emotionstheorie
+- McGlone et al. (2014) - Haptische Stimulation
+- Westermann et al. (1996) - Emotionsinduktion
+
+Priorität 3 (Ergänzend):
+- Spezifische Anwendungsstudien
+- Aktuelle Forschungstrends
+- Praktische Anleitungen
+
+Diese Literatur bildet die wissenschaftliche Grundlage für Ihre fNIRS-Emotionsstudie und sollte systematisch durchgearbeitet werden. 

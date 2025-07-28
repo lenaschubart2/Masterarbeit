@@ -1,0 +1,235 @@
+STIMULUS DESIGN UND TIMING GUIDE FÜR FNIRS-EMOTIONSSTUDIEN
+================================================================
+
+1. OPTIMALE STIMULUS-DAUER UND TIMING
+=====================================
+
+1.1 Stimulus-Dauer
+------------------
+- OPTIMAL: 4-6 Sekunden
+- Begründung: 
+  * HbO2-Maximum wird nach 4-6 Sekunden erreicht
+  * Vollständige hämodynamische Reaktion erfassbar
+  * Ausreichend Zeit für emotionale Verarbeitung
+  * Vermeidung von Habituation
+
+1.2 Inter-Stimulus-Intervall (ISI)
+----------------------------------
+- OPTIMAL: 8-12 Sekunden
+- Begründung:
+  * Rückkehr zu 85-90% der Baseline-Werte
+  * Vermeidung von Carry-over-Effekten
+  * Ausreichend Zeit für subjektive Bewertung
+  * Optimale Versuchsdauer
+
+1.3 Baseline-Perioden
+---------------------
+- Pre-Stimulus: 2-3 Sekunden
+- Post-Stimulus: 4-6 Sekunden
+- Gesamt-Baseline: 30-60 Sekunden vor Experiment
+
+2. STIMULUS-MATERIALIEN UND VALIDIERUNG
+=======================================
+
+2.1 Visuelle Stimuli (IAPS)
+---------------------------
+Empfohlene IAPS-Bilder pro Emotion:
+- Freude: 1610, 2340, 2341, 2345, 2347
+- Trauer: 2900, 2901, 2902, 2903, 2904
+- Angst: 1050, 1051, 1052, 1300, 1301
+- Wut: 2800, 2801, 2802, 2803, 2804
+- Ekel: 9300, 9301, 9302, 9303, 9304
+- Überraschung: 7000, 7001, 7002, 7003, 7004
+- Verachtung: 2500, 2501, 2502, 2503, 2504
+
+Validierung:
+- Valenz-Werte: 1.5-3.0 (negativ) / 7.0-8.5 (positiv)
+- Arousal-Werte: 5.0-8.0 (hoch aktivierend)
+- Konsistenz über Studien hinweg
+
+2.2 Haptische Stimuli
+---------------------
+Frequenzbereiche pro Emotion:
+- Freude: 60-80 Hz, rhythmisch pulsierend
+- Trauer: 10-20 Hz, sanft kontinuierlich
+- Angst: 150-200 Hz, hochfrequent unregelmäßig
+- Wut: 20-40 Hz, intensiv niederfrequent
+- Ekel: 100-150 Hz, kurz abrupt
+- Überraschung: variable Hz, plötzlich intensiv
+- Verachtung: 30-50 Hz, schwach intermittierend
+
+Amplituden-Einstellungen:
+- Standard: 0.5-2.0 mm Auslenkung
+- Anpassung an individuelle Empfindlichkeit
+- Konsistente Intensität über Trials
+
+3. EXPERIMENTELLES DESIGN
+=========================
+
+3.1 Block-Design vs. Event-Related Design
+----------------------------------------
+Für Emotionsstudien empfohlen: MIXED DESIGN
+
+Block-Design Vorteile:
+- Höhere Signal-zu-Rausch-Ratio
+- Stabilere emotionale Zustände
+- Einfachere Analyse
+
+Event-Related Vorteile:
+- Natürlichere emotionale Reaktionen
+- Vermeidung von Habituation
+- Flexiblere Stimulus-Reihenfolge
+
+3.2 Optimale Block-Struktur
+---------------------------
+- Block-Dauer: 20-30 Sekunden
+- Anzahl Stimuli pro Block: 3-5
+- Pausen zwischen Blöcken: 30-60 Sekunden
+- Gesamtanzahl Blöcke: 7 (eine Emotion pro Block)
+
+3.3 Randomisierung
+------------------
+- Emotionen randomisiert über Blöcke
+- Stimuli randomisiert innerhalb Blöcke
+- Modalitäten (visuell/haptisch) getrennt
+
+4. ZEITLICHE SYNCHRONISATION
+============================
+
+4.1 fNIRS-System
+----------------
+- Sampling-Rate: 10 Hz (optimal für Emotionsstudien)
+- Trigger-Synchronisation mit Stimulus-Präsentation
+- Timing-Fehler < 100ms tolerierbar
+
+4.2 Stimulus-Präsentation
+-------------------------
+- Software: E-Prime, Presentation, Psychopy
+- Trigger-Output für fNIRS-Synchronisation
+- Exakte Timing-Kontrolle (±1ms)
+
+4.3 Haptisches System
+---------------------
+- Synchronisation mit visuellen Stimuli
+- Latenz < 50ms für haptische Stimulation
+- Kontinuierliche Qualitätskontrolle
+
+5. QUALITÄTSKONTROLLE
+=====================
+
+5.1 Signal-Qualität
+-------------------
+- Signal-to-Noise-Ratio > 3:1
+- Bewegungsartefakte < 5% der Trials
+- Konsistente Optoden-Position
+
+5.2 Probanden-Compliance
+------------------------
+- Vollständige Trials > 95%
+- Alle Bewertungen abgegeben
+- Keine technischen Probleme
+
+5.3 Manipulation Check
+----------------------
+- Subjektive Bewertungen nach jedem Stimulus
+- Valenz und Arousal Ratings
+- Emotionale Intensität (1-9 Skala)
+
+6. EMPFOHLENE LITERATUR
+========================
+
+6.1 Methodische Handbücher
+--------------------------
+- Coan, J. A., & Allen, J. J. B. (2007). Handbook of Emotion Elicitation and Assessment
+- Lang, P. J., Bradley, M. M., & Cuthbert, B. N. (2008). International Affective Picture System
+- Scholkmann, F., et al. (2014). A review on continuous wave functional near-infrared spectroscopy
+
+6.2 fNIRS-spezifische Literatur
+-------------------------------
+- Pinti, P., et al. (2020). The present and future use of functional near-infrared spectroscopy
+- Ehlis, A. C., et al. (2014). Application of functional near-infrared spectroscopy in psychiatry
+- Ferrari, M., & Quaresima, V. (2012). A brief review on the history of human functional near-infrared spectroscopy
+
+6.3 Emotionsforschung
+---------------------
+- Barrett, L. F. (2017). How emotions are made: The secret life of the brain
+- Ekman, P. (1992). An argument for basic emotions
+- Russell, J. A. (1980). A circumplex model of affect
+
+6.4 Haptische Stimulation
+-------------------------
+- McGlone, F., et al. (2014). Discriminative and affective touch: sensing and feeling
+- Culbertson, H., et al. (2018). Haptic feedback: from psychophysics to devices
+- Jones, L. A. (2006). Haptic interfaces. In Handbook of Virtual Environments
+
+7. PRAKTISCHE EMPFEHLUNGEN
+==========================
+
+7.1 Pilotstudie
+---------------
+- Mindestens 3-5 Probanden
+- Test aller Stimulus-Parameter
+- Optimierung der Timing-Parameter
+- Validierung der emotionalen Reaktionen
+
+7.2 Probanden-Instruktionen
+---------------------------
+- Klare, standardisierte Instruktionen
+- Training der Bewertungsskalen
+- Wichtige Regeln (keine Bewegung, etc.)
+- Debriefing nach Experiment
+
+7.3 Datenanalyse
+----------------
+- Sofortige Qualitätskontrolle nach jeder Sitzung
+- Wöchentliche Zwischenauswertung
+- Anpassung des Protokolls bei Problemen
+- Dokumentation aller Änderungen
+
+8. TROUBLESHOOTING
+==================
+
+8.1 Häufige Probleme
+--------------------
+- Schlechte Signalqualität: Optoden-Position überprüfen
+- Keine emotionalen Reaktionen: Stimulus-Intensität erhöhen
+- Technische Ausfälle: Backup-Systeme bereithalten
+- Probanden-Abbrüche: Instruktionen optimieren
+
+8.2 Optimierung
+---------------
+- Kontinuierliche Anpassung basierend auf Daten
+- Feedback von Probanden einholen
+- Literatur-Updates verfolgen
+- Methodische Verbesserungen implementieren
+
+9. ETHISCHE ASPEKTE
+===================
+
+9.1 Probandenschutz
+-------------------
+- Emotionen nicht über alltägliche Intensität hinaus
+- Negative Emotionen vor Verlassen des Labors verflogen
+- Aufklärung über Untersuchungszweck
+- Möglichkeit zum Abbruch jederzeit
+
+9.2 Datenschutz
+---------------
+- Anonymisierung der Daten
+- Sichere Datenspeicherung
+- Einverständniserklärung
+- Ethische Genehmigung einholen
+
+10. ZUSAMMENFASSUNG DER OPTIMALEN PARAMETER
+===========================================
+
+Stimulus-Dauer: 4-6 Sekunden
+ISI: 8-12 Sekunden
+Block-Dauer: 20-30 Sekunden
+Pausen zwischen Blöcken: 30-60 Sekunden
+Sampling-Rate: 10 Hz
+Signal-to-Noise-Ratio: > 3:1
+Artefakt-Rate: < 5%
+Vollständigkeit: > 95%
+
+Diese Parameter wurden basierend auf aktueller Literatur und praktischer Erfahrung optimiert und sollten als Ausgangspunkt für Ihre Studie dienen. 

@@ -1,0 +1,1714 @@
+European Journal of Social Psychology, Vol. 26, 557-580 (1996)
+
+Relative effectiveness and validity of
+mood induction procedures: a metaanalysis
+RAINER WESTERMANN
+E r n s t - M o r i ~ - ~ n ~ - U n i v e rGreifswald,
+si~t
+Germany
+
+KORDELIA SPIES
+Georg-August-Universitat Gottingen, Germany
+
+GUNTER STAHL
+Universitat Bayreuth, Germany
+
+and
+FRIEDRICH W. HESSE
+Deutsches lnstitut fur Fernstudienforschungan der
+Universitat Tubingen, Germany
+
+Abstract
+The effectiveness and validity of I I important mood induction procedures (MIPs) were
+comparatively evaluated by meta-analyticalprocedures. Two hundred andfifty effects of
+the experimental induction ofpositive, elated and negative, depressed mood in adult, nonclinical samples were integrated. Effect sizes were generally largerfor negative thanfor
+positive mood inductions. Thepresentationof afilm or story turnedout to be most effective
+in inducing both positive and negative mood states. The effects are especially large when
+subjects are explicitly instructed to enter the specified mood state. For elated mood, all
+other MIPs yielded considerably lower effectivenessscores. For the induction of negative
+mood states, Imagination, Velten, Music. Social Interaction and Feedback MIPs were
+about as effective as the Film/Story MIP without instruction. Induction effects covaried
+with several study characteristics.Effects tend to be smaller when demand characteristics
+are controlled or subjects are not informed about the purpose of the experiment. For
+
+Addressee for correspondence: Rainer Westermann, Institut fiir Psychologie, Franz-Mehrhg-Strasse 47,
+D17487 Greifswald, Germany.
+The authors thank several anonymous reviewers for valuable comments on earlier versions of this
+article, and Andrea Riihenbeck and Sebastian Krapoth for help with the literature analysis.
+
+CCC 0046-2772/96/040557-24
+01996 by John Wiley & Sons, Ltd.
+
+Received 27 January 1995
+Accepted 28 April 1995
+
+R. Westermann et al.
+
+behavioural measures, effects are smaller thanfor self-reports but still larger than zero.
+Hence, the effects of MIPS can be partly, but not fully due to &mand effects.
+
+INTRODUCTION
+Over the past two decades there has been increasing interest in studying the
+psychological effects of mood. (In this text the term mood is considered synonymous
+with emotion, affectivestate, and related terms.) A number of techniques have been
+developed to induce positive and negative mood states experimentally. Results from
+studies using mood inductionprocedures (MIPs) provide a substantial contribution to
+our understanding of the relation between emotion, cognition, and behaviour.
+Doubts have arisen, however, about the effectiveness and validity of the standard
+procedures used in mood induction research. While some authors question whether a
+sufficient intensity of mood is produced (e.g. Marston, Hart, Hileman & Faunce,
+1984), others consider the possibility that the observed effectivenessis due mainly to
+demand characteristics of the experimental situation (e.g. Buchwald, Strack &
+Coyne, 1981).
+The conventional narrative reviews on the effectiveness and validity of MIPS (e.g.
+Clark, 1983; Goodwin & Williams, 1982; Kenealy, 1986) are limited to a small
+number of MIPS and generally come to inconsistent conclusions. As far as we know,
+no systematic quantitative review on the effectiveness of MIPShas been published up
+to now. The only quantitative meta-analysis of mood induction procedures we know
+of (Larsen & Sinnett, 1991) deals exclusively with the Velten MIP and problems
+concerning the validity of t h i s method. A preliminary work of our research group
+(Gerrards-Hesse, Spies & Hesse, 1994) was aimed at the effectiveness of different
+MIPS but used only a simple votecounting procedure comparing frequencies of
+significant and insignificant results without more refined statistical analyses.
+The present study provides a substantial improvement over these former reviews.
+Quantitative results on both effectiveness and validity of a wide range of MIPS are
+integrated systematicallyusing statistical techniques of modem meta-analysis (Glass,
+McGaw & Smith, 1981; Hedges & Olkin, 1985; Hunter & Schmidt, 1990; Mullen,
+1989; Rosenthal, 1984). Specifically,our main intention is to assess and compare the
+effectiveness of the MIPS and to ask whether the magnitude of the observed effects
+depends on specific characteristics of the studies, subjects, and procedures.
+
+Mood induction procedures
+For our meta-analysis, the different mood induction procedures used in experimental
+research are grouped into the following classes used in the literature: Imagination
+MIPs, Velten MIPS, Film/Story MIPS (with and without instruction), Music MIPs
+(with and without instruction), Feedback MIPs, Social Interaction MIPs, Gift MIPs,
+Facial Expression MIPs, and Combined MIPs. They are briefly characterized in the
+following. Other procedures, such as mood induction by hypnosis (e.g. Bower &
+Mayer, 1985) or drugs, are excluded because they are applicable only to selected
+subjects being hypnotizable or willing to take the drugs, respectively.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+558
+
+559
+
+Imagination MIP
+
+In this class of mood induction procedures, it is assumed that moods can be induced
+by imagining emotion-ridden events. Subjects are instructed to imagine situations
+from their lives that had evoked the desired mood (e.g. Brewer, Doughtie & Lubin,
+1980; Schwarz & Clore, 1983). In addition, they are usually asked to imagine vividly
+and try to re-experience the original perceptions, sensations, and affective reactions.
+To intensify this process, they are sometimes instructed to write down the imagined
+event and to elaborate the related thoughts and feelings. In a very few cases, the type
+of event to be imagined is prescribed.
+
+Velten MIP
+
+The self-referent-statement technique developed by Velten (1968) is by far the most
+widely used MIP. A number of statements describing either positivelnegative selfevaluations (e.g. ‘I’ve doubted that I’m a worthwhile person’) or somatic states (e.g.
+‘I feel rather sluggish now’) are presented, and subjects are instructed to try to feel
+the mood described by these statements. Additionally, most experimenters use
+affectively neutral, non-self-referent statements for control group subjects. The
+original procedure was varied in later experiments. The number of statements was
+reduced from 60 to 25 or fewer, and either the reading rate was shortened, or subjects
+were instructed to read at their own pace.
+
+FilmlStory MIP
+
+In this class of mood induction procedures, subjects are presented some narrative or
+descriptive material to stimulate their imagination. The presentation of stones and
+films is subsumed into one class of MIPS because in both cases subjects may identify
+with certain protagonists. The complexity of the stimulus material differs
+considerably and covers elaborate stones, short scenes from a film,descriptions of
+scenarios, etc. The Film/Story MIP is employed either with or without explicit
+instruction. In the Film/Story + Instruction MIP, subjects are explicitly asked to
+imagine and ‘get involved’ in the situation described and in the feelings suggested.
+(For a detailed analysis of emotion-eliciting films, see Gross and Levenson, 1995.)
+
+Music MIP
+
+Like the FilmIStory MIP, this class of methods is used either with or without explicit
+instruction. In the Music + Instruction MIP, subjects listen to a mood-suggestive
+piece of classical or modem music after being instructed to try to get into the mood
+expressed by the music. Usually the experimenter determines the kind of music used
+for the induction. In some studies, however, each subject is given the opportunity to
+choose the piece of music that he or she judges to be best suited for putting him or
+her into the intended mood (e.g. Sutherland, Newman & Rachman, 1982). The
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+Music MIP without instruction simply presents a piece of music without
+emphasizing its emotional character.
+Feedback MIP
+
+Since mood can be influenced by experiences of success or failure, in some studies
+subjects are given positive or negative feedback on their performance on a test. In
+most cases, cognitive abilities such as perceptual motor skills, intelligence, spatial
+and analytical abilities or concept formation are ‘tested‘ and the subject receives false
+feedback. In a very few studies, subjects received correct feedback on their
+performance (e.g. Stiiudel & Paetzold, 1984).
+Social Interaction MIP
+
+In order to induce a positive or negative mood state, subjects are exposed to certain
+social interactions arranged by the experimenter. Usually subjects interact with a
+confederate trained to behave in a depressed, an elated, or a neutral manner. The
+assumption here is that the behaviour of others will affect one’s own emotional state.
+In some studies (e.g. Yinon & Landau, 1987), subjects are given the opportunity to
+‘help’ a friend of the experimenter, figuring that people feel good after having helped
+another person.
+G$t MIP
+
+This MIP has been primarily used by Isen and her colleagues (for a review see Isen,
+Daubman & Gorgoglione, 1987) and is based on the assumption that most people
+are delighted when they are offered an unexpected gift. Usually subjects receive a
+small gift (e.g. a candy bar, a McDonald’s gift certificate or a nailclipper) and are
+told that the gift was a token of appreciation for participating in the experiment.
+Facial Expression MIP
+
+Following the facial feedback hypothesis (Leventhal, 1980), some experimenters
+manipulate the expression of their subjects’ faces in order to induce certain mood
+states. Subjects are instructed on how to contract and relax different facial muscles to
+produce a frown, a smile, a neutral face etc. To obscure the purpose of this
+procedure, subjects are often told that the experiment is concerned with measuring
+muscular activity while performing cognitive and perceptual tasks.
+Combined MIPs
+
+To increase the effectiveness of the induction, some authors combine different types
+of MIPs. Especially suited for such a combination are procedures that are similar to
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+560
+
+561
+
+one another, for example the Velten and Imagination MIPs, or that can be applied
+simultaneously, for example the Velten and Music MIPs.
+
+Effectiveness
+The effectiveness of the MIPs has been discussed in several review articles both in
+general and by considering a number of different aspects, such as specificity, group
+differences, and demand effects. In the following, the results of these studies will be
+briefly described giving rise to the set of criteria considered in our own evaluation of
+MIPs’ effectiveness.
+According to Martin (1990), the Velten and Facial Expression MIPs achieve an
+average success rate of 50 per cent, whereas the Imagination, Film, and Music MIPs
+induce the required mood in more than 75 per cent of the subjects. These findings are
+in agreement with those of Clark (1983), who has reported that between one-third
+and one-half of the subjects show little or no mood change after the Velten MIP,
+whereas 100 per cent demonstrated a critical level of change after the Music MIP.
+However, in interpreting the success rates reported by Martin (1990) or Clark (1983)
+one has to keep in mind that they are average scores from studies varying
+considerably in their operational definition of success rate.
+Discrepant evaluations of the effectiveness of mood induction procedures are
+given especially in the case of the Velten MIP. Goodwin and Williams (1982)
+conclude that the Velten procedure ‘is a potent manipulator of mood. . .’ (p. 373),
+whereas Kenealy (1986) stresses that ‘reported findings relating to the procedure’s
+effectiveness . . . are generally inconsistent and equivocal’ (p.331). Larsen and
+Sinnett’s (1991) meta-analysis of Velten mood inductions yields a large mean effect
+size (d=0.76). This result is based on a quite comprehensive data basis (380 effect
+sizes from 62 articles published between 1950 and 1989), but it is difficult to interpret
+because there are no comparisons with the effects of other MIPs and the effect sizes
+are not independent from one another. We suppose that further meta-analytical
+comparisons will lead to clearer conclusions.
+
+Spec@y of the induced mood
+Evidence indicates that MIPs give rise to multiple affective states instead of
+producing particular, pure emotions. According to Izard (1972)’ ‘oneemotion can
+almost instantaneously elicit another emotion that amplifies, attenuates, inhibits or
+interacts with the original emotional experience’ (p. 77). Consequently, several
+investigators, using multiple affect inventories to test the effectiveness of the mood
+induction, found elevations in affects additional to the target emotion (e.g. Atkinson
+& Polivy, 1976; Strickland, Hale & Anderson, 1975). Polivy (1981), reviewing the
+literature relating to the specifity of induced mood states, pointed out that especially
+the negative emotions of depression, anxiety, and hostility appear to covary.
+Accordingly, ‘we should be aware that our investigations of “an emotion” are most
+probably investigations of several simultaneous emotions’ (p. 816).
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+Individual differences
+
+There is some evidence of systematic differences between subjects in their
+susceptibility to certain MIPs. Findings reported by Laird and Crosby (1974)
+suggest that subjects responding to the Facial Expression MIP differ from those
+whose mood remains unaffected by this MIP. Their everyday mood state seems to be
+more strongly influenced by self-produced rather than situational cues. Gouaux and
+Gouaux (1971) reported in their influential study that women are more susceptible to
+the effects of the Velten technique than men. Such gender-related differences with
+respect to mood changes can be explained in different ways. On the one hand,
+women show a greater vulnerability to depressed mood and naturally occurring
+depression (Radloff, 1975; Weissman & Myers, 1978) and they may be more
+susceptible to externally influenced mood shifts. On the other hand, it may be
+possible that women demonstrate stronger demand effects than men (Robins, 1988).
+Although some researchers (e.g. Albersnagel, 1988; Robins, 1988) have shown
+gender-related differences for other MIPS as well, most studies have not provided
+further support for the hypothesis of gender differences (see also Clark, 1983).
+Demand effects
+
+Demand characteristics pose a serious problem to the validity of mood induction
+procedures. One can argue that subjects do not really achieve the mood state to be
+induced but simply pretend to be in the desired mood because they guess the purpose
+of the study and want to comply with experimental demands. Such demand effects
+obviously pose an important threat to experimental construct validity in the sense of
+Cook and Campbell (1979).
+There are several possible strategies for controlling the effects of demand
+characteristics: subjects can be deceived about the true purpose of the experiment;
+suspicious subjects can be excluded from data analysis; mood induction and
+assessment of the dependent variables can be done successively in two ostensibly
+independent experiments; or additional demand control groups can be introduced.
+The best way to judge the importance of demand characteristics is to use
+additional demand control groups. Especially for the Velten MIP, there are several
+studies with such control groups where subjects were either instructed to behave as f
+a certain mood state had been induced (e.g. Buchwald et al. 1981; Velten, 1968), or
+were told that the mood induction would have an effect just opposite to that
+expected (e.g. Polivy & Doyle, 1980). In some studies (Alloy, Abramson & Viscusi,
+1981; Carlson, Gantz & Masters, 1983; Ranieri & Zeiss, 1984; Velten, 1968) no
+demand effects occurred. Other studies could not exclude the possibility that
+observed effects were entirely (Buchwald et al. 1981) or at least to a certain degree
+(Polivy & Doyle, 1980) attributable to demand characteristics(for a comprehensive
+discussion see Berkowitz & Troccoli, 1986; Kenealy, 1986).
+Demand effects are said to be most likely to occur if subjects are explicitly
+instructed to try to enter a specified mood state. Thus, Film/Story+Instruction,
+Music + Instruction, Velten, and Imagination MIPs should be especially vulnerable
+to demand effects. Consistent with this assumption, Larsen and Sinnett (1991) found
+in their meta-analysis that the mean effect of the Velten MIP was much larger when
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+562
+
+563
+
+subjects were told honestly about the purpose of the manipulation. However, it may
+also be claimed that an explicit instruction helps subjects to realZy get into the intended
+mood state. Interfering thoughts dealing with the possible purpose of the whole
+procedure are prevented so that subjects can concentrate on the induction procedure.
+In addition, knowing the purpose makes it possible for subjects to support the
+manipulation by using, for instance, idiosyncratic ways of mood induction.
+Another factor that may influence the occurrence of demand effects is the kind of
+measure used to check whether the mood induction has been effective. Rating scales
+and other self-report measures may be rather susceptible to demand effects (Clark,
+1983). Subjects are less likely to guess the experimenters’ intentions and hypotheses
+when behavioural (e.g. psychomotor speed) or physiological manipulation check
+measures are used. Accordingly, in the meta-analysis by Larsen and Sinnett (1991)
+effects for the Velten MIP were larger when self-report as compared to behavioural
+measures were applied. However, one cannot rule out the alternative explanation
+mentioned by Larsen and Sinnett (1991) that self-report measures are more valid
+indicators of mood states, as there are especially close links between mood-related
+thoughts and verbally expressed feelings.
+In conclusion, the question of demand characteristics with respect to mood
+induction procedures is still under debate and thus deserves further investigation.
+
+The current study
+The primary aim of our study was to assess and compare the mean effects of mood
+inductions for positive and negative mood states and for different classes of induction
+procedures.
+Secondly, we analysed the effects of MIPSfor different kinds of manipulation check
+measures. According to the arguments given above, effects were expected to be larger
+for self-reports than for behavioural measures. In addition, we wanted to compare
+the results of studies that use special selfconstructed scales with those using standard
+mood or depression scales.
+Finally, we wanted to test whether the effects of the mood induction procedures
+depend on the control of demand effects, the sex and profession of the subjects, and
+other putatively relevant study characteristics. For most of these variables, our
+investigation is exploratory. But for several study characteristics, directional
+hypotheses can be derived from former studies and discussions: we expected larger
+mood induction effects
+when demand effects are not controlled;
+when subjects are given information about the purpose of the induction procedure;
+0 when the manipulation check measure immediately follows the induction, and
+0 when only female subjects are considered.
+
+0
+
+0
+
+METHOD
+There are several forms of meta-analytic methods which differ in purpose, unit of
+analysis, treatment of study variation, and outcomes of analysis (Bangert-Drowns,
+1986; Cooper & Hedges, 1994; Kulik & Kulik, 1989). Our meta-analysis is based
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+both on the classical approach of Glass (1978; Glass et al., 1981; Smith, Glass &
+Miller, 1980) and on more refined statistical methods for analysing effect sizes
+(Hedges & Olkin, 1985; Rosenthal, 1984, 1991). Contrary to Glass's position, we
+decided to exclude studies with a very low design quality. In addition, we eliminated
+dependencies between effects sizes before mean effects were calculated. Our
+approach can be characterized by the following main steps:
+(1) A set of studies and results of mood induction procedures is selected.
+(2) Each finding is transformed into a common effect size measure.
+(3) Each finding is rated with respect to several variables that are assumed to be
+related to effect size.
+(4) Means of effect sizes are calculated for the different qualities of induced moods,
+for the different kinds of MIPS, and for the different manipulation check
+measures. The homogeneity of the effect sizes is assessed in each of the resulting
+subsets.
+(5) Tests are conducted to determine which mean effects are significantly different.
+(6) The degree of association between effect sizes on the one hand and quality of
+induced mood, kind of MIP, and study characteristics on the other hand is
+assessed by multiple regressions and correlations.
+Selection of studies and effects
+In contrast to most other meta-analyses, we did not attempt to integrate as many
+studies as possible and thus refrained from computerized literature search. Because
+assumptions on the effectiveness of MIPS are auxiliary hypotheses which must be
+valid in all published experiments with manipulated mood variables, we preferred to
+analyse a complete set of studies that were published in recent volumes of a
+putatively typical subset of reputable academicjournals. To get such a typical set we
+took into consideration all psychological journals which were available in the
+psychological or the medical library of our University. This set comprises journals in
+German and English from Europe and North America. Out of this initial set, 25
+journals were selected which we judged to have a good chance of containing typical
+empirical research with mood induction procedures'. The 1975 to 1990 volumes of
+these journals were chosen for analysis.
+It is admittedly an inevitable consequence of our sampling approach that several
+journals with outstanding articles dealing with mood induction are not incorporated
+in our analysis (e.g. the Personality and Social Psychology Bulletin, the Journal of
+Music Therapy, and the Journal of Comumer Research). Our specific sample of
+
+'List of selected journals: Archiv ftir Psychologie, Behaviour Research and Therapy, Britbh Journal of
+Clinical Psychology, Bulletin of the Psychonomic Society, Cognition and Emotion, Cognitive Therapy and
+Research, European Journal of Social Psychology, Journal of Abnormal Psychology, Journal of Clinical
+Psychology, Journal of Comlting and Clinical Psychology, Journal of Experimental Psychology: Learning.
+Memory and Cognition, Journal of Experimental Social Psychology, Journal of Personality and Social
+Psychology, Journal of Research in Personality, Journal of Verbal Learning and Verbal Behavior, Memory
+and Cognition. Motivation and Emotion, Psychological Reports. Psychophysiology. Psychosomatic
+Medicine, Scandinavian Journal of Psychology, Social Cognition, Social Psychology Quarterly. Zeitschrqt
+ftir experimentelle wrd angewandte Psychologie, Zeitschrgt ftir Sozialpsychologie.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+564
+
+565
+
+journals may mislead us into underestimating the relative effectiveness of a certain
+MIP if its most successful applications are preferably published in one of these nonselected journals. This risk seems to be rather low, however.
+As our meta-analysis pertains only to articles published in scientificjournals, some
+of which are relatively high-status, successful mood manipulations are generally
+favoured. Such a publication bias and the corresponding inflated Type I error
+probabilities are serious threats to the validity of all meta-analyses. However, as this
+holds true for all MIPs under consideration, findings about differences in the
+effectiveness of the MIPs and about the influence of study characteristics on the
+effects should not be distorted.
+All articles in the selected volumes were scrutinized by reading at least the
+abstracts. The relevant articles were identified in three successively stricter
+examination steps. Every effort was made to avoid erroneous exclusions. In
+particular, the following specific decision criteria were applied.
+(1) There had to be an induction of a general elated or depressed mood or some
+equivalent quality (e.g. positive, good, happy or joyful mood or negative, bad or sad
+mood). To ensure a sufficient degree of comparability between the studies,
+inductions of more specific emotional qualities such as anger or anxiety were
+excluded.
+(2) One of the standard MIPs described above must have been applied. In
+addition, there had to be a control condition or a control group in which the person’s
+mood can be assumed to be neutral.
+(3) Self-report or behavioural measures must have been used as manipulation
+check measures. Physiological measures such as heart rate or blood pressure were
+excluded from the analysis because of the difficulties in fmding reliable physiological
+profiles for distinct emotional stress (e.g. Stemmler, 1989).
+(4) Studies pertaining to clinical patients or children were excluded, as we were
+interested only in the effectiveness of MIPs for nonclinical adult subjects.
+(5) The minimum necessary statistical information to allow for the estimation of
+an appropriate effect size must have been provided.
+Using these criteria, 111 articles published in 22 journals were selected for the
+meta-analysis2.
+Many studies led to effect sizes that can be regarded as independent: in some
+studies both a positive and a negative mood induction group were compared with a
+control group in which a neutral mood was induced, while in other studies scale
+values before and after the mood induction were compared for a positively and a
+negatively induced group. On the other hand, effect sizes must be regarded as
+dependent and partially redundant when several manipulation check measures were
+used to assess the effect of a single mood induction.
+In order to eliminate dependencies between effect sizes, we did not follow the
+common recommendation to average all effect sizes within each study (e.g.
+Iaffaldano & Muchinsky, 1985). Instead, we tried to identify and select the most
+comparable manipulation check measure out of each set of dependent effect sizes.
+Above all, we preferred self-report measures to behavioural measures (behavioural
+
+2No relevant studies were found in Memory and Cognition, Psychosomatic Medicine, and Scandinavian
+Journal of Psychology. The complete reference list is available on request from the first author.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+observations, psychomotor speed etc.). Although behavioural measures may be less
+biased by demand characteristics, they are only seldomly applied, making it difficult
+to compare various MIPS with regard to this criterion.
+If more than one self-report procedure was used in a study, standard scales such as
+the Multiple Affect Adjective Check List (MAACL, Zuckerman & Lubin, 1965), the
+Depression Adjective Check List (DACL, Lubin, 1967), and the Beck Depression
+Inventory (BDI, Beck, Ward, Mendelsohn, Mock & Erbaugh, 1961) were taken as
+more appropriate than self-constructed scales or indices, and both as more
+appropriate than other self-report measures. In addition, scales for measuring both
+negative and positive transient mood states (e.g. the DACL and the depression
+subscale of the MAACL) were considered better manipulation check measures than
+scales for the assessment of clinical depression (e.g. the BDI), and both are better
+than measurements of other mood-related constructs (e.g. the anxiety and hostility
+subscales of the MAACL).
+The non-selected effect sizes were considered only for comparing MIP effects for
+different classes of manipulation check measures. In the case of studies with more
+than one behavioural manipulation, the corresponding effect sizes were averaged, for
+it seemed hardly possible to determine the best kind of behavioural measures.
+(Methods for deriving less conservative estimates of mean effect sizes (Rosenthal &
+Rubin, 1986) could not be applied because data on intercorrelations between
+measures are not given in the respective studies.)
+Computation and integration of effect sizes
+As a general effect size we used the product-moment or point-biserial correlation r,
+which is a universal measure of the statistical association between an independent
+and a dependent variable. In the common case of two experimental groups (e.g.
+induction of negative versus neutral mood) with equal number of subjects and one
+dependent variable (e.g. self-reported sadness), r is closely related to the standardized
+difference d between the two group means (Cohen, 1977). According to Cohen’s
+conventional classification, d values of 0.2, 0.5, and 0.8 can be considered as small,
+medium, and large effects, respectively. They correspond to r values of 0.10, 0.24,
+and 0.37, i.e. to about 1,6, and 14 per cent of the variance of the dependent variable
+that is accounted for by the independent grouping variable.
+Effect sizes r can be easily computed when t-, F-, or Chi-square-values are reported
+or when means and standard deviations or error terms are available. When only N,
+M,and p-levels are given, conservative effect size estimates can be obtained (Mullen,
+1989; Rosenthal, 1984; Smith et al., 1980). When it is stated only that effects are
+nonsignificant and no exact p-values are given, zero effect sizes were assumed. This
+procedure is also conservative because it leads to lower estimates for the overall
+effect sizes. As the differences between biased and unbiased estimators of the effect
+size r were very small, we dispensed with the correction proposed by Hedges (1981).
+Most of our statistical analyses were camed out using Schwarzer’s (1988) metaanalysis programs. To obtain mean effect sizes r, each individual effect size r was
+transformed by Fisher’s r-z function and weighted by the sample size it is based on
+(Hedges & Olkin, 1985, pp. 230-231). By calculating the confidence interval for each
+r ~it ,can be directly tested whether the effect size is significantly greater than zero.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+566
+
+561
+
+These confidence intervals are relatively narrow because they are based on the
+standard error (l/Ni -3k9)%where Ni is the total number of subjects in all kistudies.
+To test whether the difference between any two mean effect sizes r,,, and r,’ is
+significant, we used pairwise contrasts (Rosenthal, 1991, p.253, 257; Rosenthal &
+Rubin, 1982) with (Ni-3ki) as appropriate weights (cf Hedges & Olkin, 1985,
+p. 23 1). Comparing all possible pairs of effects at a significancelevel of, say, a =0.05
+and picking out the significant differences for further interpretationsclearly leads to
+a relatively high probability of making one or more Type I errors in this family of
+tests (Hays, 1988, p.410; Miller, 1981; Westermann & Hager, 1986). Consequently,
+there would be a considerably increased risk of falsely taking two effects as different.
+In order to control such increased family-wise error rates in the case of T multiple
+tests of significance, we always used the Bonferroni principle and adjusted the
+significance level for each test to a/T.
+
+Variables coded from each study
+Our hypotheses and research questions pertain to associations between the
+magnitude of mood induction effects on the one hand and quality of the induced
+mood, kind of MIP, study characteristics and kind of manipulation check measures
+on the other hand. Thus, we always have EFFECT SIZE as dependent variable (i.e.
+the selected and independent effect sizes r) and various interesting independent
+variables. Each study was coded with respect to these independent variables by one
+of the authors, two times. Coding of the most important variables was checked and
+corrected by a team of two other authors and two graduate students. In the
+following, the potential predictors are defined or characterized by their categories.
+The short names of the variables are printed uppercase.
+(1) Kind of MIP used: Imagination, Velten, Film/Story + Instruction, Music + Instruction, Film/Story without Instruction, Music without Instruction, Feedback, Social Interaction, Gift, Facial Expression, Combined;
+(2) quality of MOOD induced: elation, depression;
+(3) kind of manipulation check MEASURE used: standard mood or depression
+scales, self-constructed scales, other verbal measures, behavioural measures;
+(4) SETTING of induction: in pairs or groups, single;
+(5) number of activities to CONTROL demand effects (exclusion of suspicious
+subjects, deception of subjects, manipulation check in an ostensibly independent experiment, and others);
+(6) INFORMATION about the purpose of the induction procedure: false
+information or deception, true information or explicit instruction;
+(7) SEX of subjects: females only, both males and females;
+(8) PROFESSION of subjects: psychology students, other students or professions;
+(9) SCREENING test to exclude depressive subjects: no, yes;
+(10) main PURPOSE of the study: investigation of the effectiveness of a mood
+induction procedure, investigation of the impact of mood on another variable;
+(1 1) total number N of subjects in the sample;
+(12) DESIGN: comparisons between groups, comparisons within groups (repeated
+measurements);
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+(13) completeness of the provided STATISTICS: approximate effect size must be
+estimated, effect size can be directly computed.
+Besides the two putatively most important variables-kind of MIP and quality of
+induced MOOD -we have the kind of manipulation check MEASURE as well as
+three classes of predictors concerning study characteristics, namely information
+concerning the setting of the mood induction (4-6), subjects’ characteristics (7-9),
+and more general methodological features (10-13). The variables INFORMATION
+and CONTROL are not independent of one another, because deception of subjectsis
+one possible procedure for controlling the effects of demand characteristics.
+For the study characteristics, some original categories were discarded or
+summarized because of few or no entries. For example, there were only a few
+studies pertaining to ‘males only’ as SEX. Nevertheless, an existing sex effect must
+become manifest in the difference between the two categories ‘females only’ and
+‘both males and females’. A variable for the time of manipulation check must be
+excluded completely because more than 90 per cent of the manipulation checks were
+carried out directly following the induction, thus leaving the other categories with
+few or no entries. As there was no information on the SETTING for more than onethird of the studies, results for this variable are based on a reduced set of cases.
+Meta-analytical strategy
+We used a stepwise strategy to study the influence of the 13 specified variables on
+EFFECT SIZE. The total set of mood induction comparisons was divided in
+succession according to the three most interesting variables, i.e. quality of MOOD,
+kind of MIP, and manipulation check MEASURE. For the resulting subgroups,
+meta-analyses were run to get detailed information on the specific mean effects, their
+differences, and their homogeneity. Even where the effects turned out to be
+heterogeneous in these subgroups, we did not adopt the often-used strategy (Hedges
+& O h , 1985, p. 149) of subdividing the effects until an acceptable level of withinclass homogeneity is achieved. This strategy would be adequate only if the research
+were aimed at identifying a definitive model to explain the causes of effect size
+variation. Instead, we are interested in the relationships between the magnitude of
+effects and those study characteristics (4-13) that were specified above. Simple
+correlation and multiple regression analyses (Cohen & Cohen, 1983) are better suited
+to answer these research questions. Hedges and Olkin (1985, pp. 167-177)
+recommend a weighted regression procedure with Chi-square significance tests for
+each predictor and the equation as a whole. They urge that the usual regression
+approach is problematic for meta-analytical effect sizes as the dependent variable
+because the goodness of fit of the regression model is not tested and the different
+‘error’ variances (i.e. the different degrees of precision of the mean effect sizes) are
+not taken into account. Both points are consistent with the authors’ model-testing
+approach to meta-analysis. But Hedges and Ollcin’s procedures give undue weight to
+the mere significance of a statistical test and ignore both the Type I1 error
+probability and the actual magnitude of deviation from the null hypothesis. For
+these reasons we prefer to apply the usual correlations and regression techniques for
+our analysis. These standard methods are known to be very robust with respect to
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+568
+
+569
+
+violations of the assumptions and lead to almost the same results as weighted
+regressions (cf. Hunter & Schmidt, 1990, p. 408).
+
+RESULTS
+As a result of our selection procedures, we have a total of 111 articles, 138 studies,
+and 386 MIP comparisons and effects, from which 250 were selected as independent
+and most appropriatd.
+Frequency analyses of the selected comparisons show that the Velten MIP was by
+far the most widely used technique for the induction of positive and negative mood
+states (in 47.2 per cent of all comparisons), followed by both the Film/Story MIP
+without instruction and the Imagination MIP (11.6 per cent each).
+In 66 of the 138 studies, standard mood or depression scales such as the MAACL
+(Zuckeman & Lubin, 1965) and the DACL (Lubin, 1967) were used to test the
+effectiveness of the mood induction. The other half of the studies did not use any
+standard instrument but only special selfconstructed scales.
+In 79 of the 138 studies, researchers reported efforts to control the effects of
+demand characteristics. In 49 studies a post-experimental questionnaire was given in
+order to identify suspicious subjects for exclusion from data analysis. The main
+purpose of most studies (67 per cent) was not to test the effectiveness of a mood
+induction procedure but to investigate the impact of emotion on other cognitive or
+behavioural variables of interest.
+
+General effectiveness of MIPSfor positive and negative mood
+The 250 selected effect sizes r range from -0.12 to +0.95 and yield an
+approximately symmetric distribution. Transforming each r to a z value and
+weighting them by the sample size yields a mean weighted effect ( r d of 0.481. As this
+value is based on a total of 10760 subjects, the 95 per centconfidence interval is
+extremely small. Its upper boundary is 0.496, its lower boundary is 0.466, i.e. it is far
+from zero.
+A (point-biserial) correlation 0.481 usually corresponds to a d= 1.1, i.e. to a
+difference between the means of treated and untreated groups that is slightly larger
+than the standard deviation of the control group (Cohen, 1977, p. 22). This relatively
+large effect clearly indicates that the induction procedures were generally effective in
+changing the self-report manipulation check variables.
+As shown in the last row of Table 1, we have a mean weighted effect size r, = 0.41
+for the induction of positive mood and a rm=0.53 for negative mood. Both 95 per
+cent-confidence intervals are far from zero. The two mean r, correspond to
+standardized mean differences d= 0.89 and 1.25, i.e. to very large effects according to
+the conventions offered by Cohen (1977). The difference between the two mean
+weighted effects is highly significant (z = 7.5, p < 0.0001, two-tailed). Chi*-tests of
+'A table with coded study features and effect sizes is available on request from the first author.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+3
+4
+104
+
+5
+
+14
+46
+4
+3
+13
+6
+4
+2
+
+N
+
+547
+1843
+144
+70
+740
+136
+218
+77
+171
+136
+197
+4219
+
+0.359
+0.376
+0.726
+0.333
+0.533
+0.317
+0.329
+0.273
+0.378
+0.193
+0.398
+0.407
+
+rm
+
+Positive mood
+
+N = number of subjects.
+r, = mean weighted effect.
+'Not available because negative mood is not induced by gifts.
+CI = 95 per cent confidence interval.
+H = homogeneity of effects (p level, Chi*-test).
+
+Note. k = number of comparisons and effects.
+
+Imagination
+Velten
+Film/Story + Instr.
+Music + Instr.
+Film/Story
+Music
+Feedback
+Social Interaction
+Gift
+Facial Expression
+Combined
+All MIPS
+
+k
+
+Table 1. Effects of the mood induction procedures
+
+H
+
+0.28; 0.43 <0.001
+0.34; 0.42 <0.001
+0.64; 0.80
+0.005
+0.10; 0.54
+0.1 11
+0.48; 0.58 <0.001
+0.15; 0.47
+0.866
+0.20; 0.45
+0.039
+0.05; 0.47 <O.OOl
+0.24; 0.50
+0.026
+0.02; 0.35
+0.051
+0.344
+0.27; 0.51
+0.38; 0.43 <0.001
+
+CI
+
+a
+
+5
+6
+146
+
+239
+282
+648 1
+
+a
+
+8
+8
+
+5
+
+16
+
+4
+
+574
+2968
+303
+106
+1077
+113
+469
+350
+
+N
+
+15
+72
+7
+
+k
+
+0.080
+0.759
+0.526
+
+a
+
+0.522
+0.519
+0.743
+0.503
+0.499
+0.410
+0.560
+0.437
+
+rm
+
+0.70; 0.81
+0.51; 0.54
+
+-0.05; 0.21
+
+a
+
+CI
+0.46; 0.58
+0.49; 0.55
+0.69; 0.79
+0.34; 0.64
+0.45; 0.54
+0.23; 0.56
+0.49; 0.62
+0.35; 0.52
+
+Negative mood
+
+a
+
+0.440
+<0.001
+<0.001
+
+0.002
+<0.001
+0.001
+0.446
+0.001
+0.600
+<0.001
+0.030
+
+H
+
+P
+
+?:
+
+J
+
+I
+
+B
+9
+E
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+571
+
+Table 2. Differences between effects of mood induction procedures
+MPs
+(Mean effects)
+
+1 Film/Story + In.
+(0.738)
+2 Combined
+
+1
+a
+
+a
+
+<<
+
+(0.640)
+
+3 Film/Story
+(0.513)
+4 Feedback
+(0.494)
+5 Velten
+
+(0.467)
+6 Imagination
+(0.446)
+7 Music+Instr.
+(0.440)
+
+8 Social Int.
+(0.409)
+9 Gift
+(0.378)
+10 Music
+
+(0.360)
+11 Facial Expr.
+(0.122)
+
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+<<
+a
+
+2
+
+3
+
+4
+
+MIP number
+5
+6
+7
+
+8
+
+9
+
+1011
+
+>> >> >> >> >> >> >> >> >> >>
+>> >> >> >> >> >> a >> >>
+a
+
+<
+
+a
+
+>> >> >> >> >> >>
+a
+> >> >>
+>
+
+>
+
+<<
+
+<<
+
+>
+
+a
+
+<
+
+>
+a
+
+>> >>
+> >>
+>>
+
+a
+
+>
+
+a
+
+<<
+
+a
+
+>>
+
+a
+
+>>
+
+a
+
+>>
+
+a
+
+>>
+
+a
+
+a
+
+>>
+
+a
+
+a
+
+>
+
+a
+
+<<
+
+<<
+
+a
+
+a
+
+<<
+
+a
+a
+a
+
+<<
+
+a
+
+<
+
+<<
+a
+
+a
+
+<
+<
+a
+
+a
+
+a
+
+a
+
+a
+
+<
+<<
+<< <<
+<
+<< < <<
+<< << << << << << << <<
+
+a
+
+a
+
+a
+a
+
+a
+
+a
+
+<
+
+>
+a
+
+a
+
+Note. MIPS ordered according to overall effectiveness (mean weighted effects r, given in brackets).
++- / - results for positive/negative mood.
+>>/ << row morefless effective at p < O.OOO9 (adjusted, twetailed).
+> / < row morefless effective at p <0.05 (unadjusted, tw-tailed).
+=Notavailable.
+
+homogeneity (Hedges & Olkin, 1985, p. 235) show that both sets of effect sizes are
+significantly heterogeneous. Thus, it is reasonable to look at the different effects of
+our 11 classes of different mood induction procedures.
+According to the results in Table 1, the Film/Story MIP with explicit instruction is
+clearly the most potent manipulator of elated mood states, yielding an extraordinarily
+large effect size of rm=0.73. However, it should be noted that there were only four
+studies using this MIP to induce positive mood. Nevertheless, the results of the
+pairwise contrasts (see Table 2) show that Film/Story + Instruction is significantly
+more effective than all other MIPS, even when we operate very conservatively at the
+adjusted a=O.O009 significance level to compensate for the increased Type I error
+probability in the family of 55 different pairwise contrasts between the mean effects
+of the 11 MIPs. The mean effect size of Film/Story without instruction, the secondbest MIP for elated mood, is also very large (rm=0.53) and significantly more
+effective than most other MIPs. In addition, it is more reliable than the effect with
+instruction, as it is based on 13 comparisons using 740 subjects.
+The average effect sizes of the Imagination, Velten, Music, Feedback, Interaction,
+Gift, and Combined MIPS for the induction of elated mood states are relatively
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysk of mood induction
+
+R. Westermann et al.
+
+equal and lie between rm=0.27 and 0.40. The mean effect of the Facial Expression
+MIP is considerably lower (0.19). Nevertheless, it differs significantly from zero.
+For the induction of depressed mood, the Film/Story+Instruction and the
+Combined MIPs turn out to be the most effective procedures with extraordinarily
+large effect sizes of r, = 0.74 and 0.76. These effects are significantly larger than the
+effectsof all other MIPS(Table 2). The Facial Expression MIP again has the smallest
+effect(rm= 0.08). It does not differ significantlyfrom zero. The other nine MIPSyield
+rather large mean effects between 0.41 (Music without instruction) and 0.56
+(Feedback).
+Comparing the effectivenessfor the induction of positive and negative mood states
+reveals that the Imagination, Velten, Feedback, and Combined MIPS are
+significantly more effective for negative than for positive mood states (223.27;
+p < 0.005, two-tailed, adjusted for 11 tests). The Film/Story MIP with instruction
+attains equally high scores for both inductions (z =0.35, p =0.73). Effectiveness for
+Film/Story without instruction, Social Interaction, Facial Expression, and the Music
+MIPS is also rather similar for positive and negative induction (0.79fzf 1.44,
+0.43 > p >0.15).
+To s u m up, high effectivenessfor inducing both positive and negative mood states
+can be ascribed to the two Film/Story MIPs.For the induction of positive mood
+states all other procedures proved to be considerably less effective. For the induction
+of negative mood, however, all other methods except Facial Expression also yield
+rather large effectiveness scores.
+The homogeneity test results in Table 1 indicate that most MIPS yield clearly
+heterogeneous effect sizes. Only the effects of the two Music MIPs seem to be
+relatively homogeneous. In the following, we investigate whether the kind of
+manipulation measure used and the other interesting factors help to explain
+variability in the observed effects.
+Effectiveness of Velten MIP for different manipulation check measures
+Our hypothesis that mood induction effects depend on the kind of outcome measures
+is tested only for the Velten MIP. First, the clear differences between the various
+kinds of MIPs may conceal possible differences between the different manipulation
+check measures. Second, there is a substantial number of studies with behavioural
+measures only for the most used Velten MIP. Specifically, we compared the
+following kinds of manipulation check measures:
+the depression, anxiety, and hostility subscales of the Multiple Affect Adjective
+Check List, MAACL (Zuckerman & Lubin, 1965), the Depression Adjective
+Check List, DACL (Lubin, 1967), and other standard scales,
+0 self-constructed scales,
+0 other verbal measures, and
+0 behavioural measures.
+0
+
+As shown in Table 3, the three subscales of the MAACL yield quite similar
+medium effect sizes (rmz0.3) for positive mood induction. The effectiveness scores
+for self-constructed scales (r, = 0.38) and the DACL (r, = 0.49) are somewhat
+higher. These effects are not significantly different at the strict significance level
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+572
+
+19
+9
+9
+6
+9
+21
+2
+9
+
+695
+282
+282
+196
+303
+1038
+112
+327
+
+N
+
+Nofe. k = number of comparisons and effects.
+N = number of subjects.
+r,,, = mean weighted effect.
+CI = 95 per cent confidence interval.
+H =homogeneity of effects (p level, Chi2-test).
+
+Standard Scales
+MAACL-Depr.
+MAACL-Anx.
+MAACL-Host.
+DACL
+Other
+Self-Constr. Scales
+Other Verbal Measures
+Behavioural
+
+k
+0.283
+0.301
+0.322
+0.488
+0.319
+0.381
+0.162
+0.231
+
+rm
+
+CI
+0.21; 0.35
+0.19; 0.41
+0.21; 0.43
+0.37; 0.59
+0.21; 0.42
+0.33; 0.43
+-0.03; 0.34
+0.12; 0.34
+
+Positive mood
+
+0.054
+0.237
+0.038
+<0.001
+0.077
+0.021
+0.202
+0.041
+
+H
+
+Table 3. Effects of the Velten MIP for different manipulation check measures
+
+29
+9
+9
+17
+9
+29
+2
+18
+
+k
+1052
+282
+282
+820
+303
+1351
+112
+704
+
+N
+0.493
+0.247
+0.322
+0.647
+0.319
+0.445
+0.188
+0.261
+
+rm
+
+CI
+0.44; 0.54
+0.13; 0.36
+0.21; 0.43
+0.60; 0.69
+0.21; 0.42
+0.40; 0.49
+-0.00; 0.36
+0.19; 0.33
+
+Negative mood
+
+< 0.001
+0.837
+0.038
+0.005
+0.077
+0.001
+0.218
+<0.001
+
+H
+
+%
+
+B
+
+;
+
+8
+
+$
+
+4
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+R. Westermann et al.
+
+Table 4. Correlations between study characteristics and effect size
+~~
+
+Characteristic
+
+All MIPS
+
+Velten
+
+SETTING of induction
+CONTROLS of demand effects
+INFORMATION about purpose
+SEX of subjects
+PROFESSION of subjects
+SCREEMNG for depression
+Main PURPOSE of the study
+Sample SIZE
+Between-/within-group DESIGN
+Completeness of STATISTICS
+All characteristics R
+
+0.13
+-0.12*
+0.13*
+
+-0.24*
+0.15
+
+0.00
+
+-0.08
+
+-0.18
+0.36*
+
+-0.01
+0.06
+0.25**
+0.03
+0.02
+-0.02
+0.30*
+0.09
+
+-0.07
+0.17
+
+0.31**
+0.15
+
+R2
+
+0.20
+
+0.42**
+0.09
+0.03
+
+Film/Story
+
+0.40**
+
+- --
+
+-0.22
+
+0.20**
+
+-0.19
+0.08
+-0.16
+
+0.57*
+
+0.64*
+
+0.32
+
+0.41
+
+Note. For all MIPs: n = 166 comparisons for SETTING, 250 elsewhere.
+For Velten M E n =71 comparisons for SETTING, 118 elsewhere.
+For Film/Story MIPS: n = 25 comparisons for SEl’TING, 40 elsewhere.
+*p < 0.05 one-tailed (tests for directional hypotheses).
+* p < 0.05 two-tailed(tests without directional hypotheses).
+
+resulting from adjustment for 28 tests (a=0.0018, two-tailed). At the conventional
+a=O.O5 level, however, effects are significantly larger for the DACL than for the
+three MAACL scales. Behavioural data clearly receive the smallest mean effect
+(r, = 0.23).
+For the negative Velten MIP, the mean weighted effect size for the DACL
+(rm=0.65)is significantly larger than the effects for all other measures (p<0.0018,
+two-tailed). The depression scale of the MAACL (r,=O.49) yields much larger
+effects than the anxiety- and hostility-subscales (rm=0.25 and 0.32). The effectiveness score for self-constructed scales (r, = 0.45) is similar to that for MAACLDepression. The mean effect for behavioural data (r, =0.26) is significantly lower
+than the effects for the DACL, the MAACL-Depression, and the self-constructed
+scales.
+Thus,results show that effectiveness scores are lower for behavioural data than for
+self-report measures. However, as the confidence intervals do not cover zero, it can
+nevertheless be concluded that positive as well as negative Velten statements also
+influence behavioural indicators of mood.
+Effects of study characteristics
+Table 4 shows the correlations of the coded study characteristics with the selected
+independent effect sizes over all kinds of MIPs. In addition, we looked at
+correlations for the Velten MIP as the most widely used procedure as well as for
+the Film/Story MIPS that proved to be most effective in inducing both positive and
+negative mood states. As expected, the fewer CONTROLS for demand effects that
+were applied the higher the effect sizes tended to be ( r = -0.12, -0.24, and -0.18
+for all MIPs, Velten MIPs, and Film/Story MIPs, respectively). Effect sizes also tend
+to be larger when experimenters are honest in their INFORMATION about the
+intent of the induction procedure, compared to studies in which deception was
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+574
+
+575
+
+employed. When the induction takes place in a single subject and not in a group
+SETTING, especially the Film/Story MIPs lead to considerably larger effects
+(r = 0.40).
+Contrary to our expectations, SCREENING for depression as well as SEX of the
+subjects were generally not related to the effect sizes obtained. A clear correlation of
+PROFESSION and effect size is found only for the subset of Film/Story MIPs; that
+is, there are larger effect sizes for samples without psychology students.
+A relatively good predictor of resulting effect sizes is the main PURPOSE of the
+study. In general, studies primarily testing the effectiveness of a mood induction
+procedure yield smaller effect sizes than studies aimed at investigating the impact of
+mood on some other variable of interest. In addition, for the subset of the Velten
+MIP, effect sizes were larger when the quality of the study was so good that the
+reported STATISTICS were complete enough to compute effect sizes without
+estimation procedures. But there were no significant correlations for such general
+methodological factors as DESIGN and sample SIZE.
+The degree of statistical association between the total set of study characteristics
+and the effect size variable is expressed by squared multiple correlations in the last
+line of Table 4. For the two subsets of studies rather strong associations are found.
+In the case of Velten MIPs 32 per cent of the effect variance is explained by the study
+characteristics; for Film/Story MIPs 41 per cent.
+For the set of studies with all kinds of MIPs, the multiple correlation is R = 0.30.
+This means that even in the heterogeneous set of all studies nearly one-tenth of the
+effect variance is explained by the study characteristics. This magnitude of
+relationship is roughly as large as the associations between effect size on the one
+hand and quality of induced MOOD and kind of MIP on the other. The simple
+correlation of effect size with MOOD is r=0.25 and the multiple correlation with
+MIP (coded by 10 dummy variables) is R = 0.38. When we take all coded Variables as
+predictors in multiple regression, the multiple correlation is R = 0.54; that is, 29 per
+cent of the effect variance can be explained by quality of induced MOOD, kind of
+MIP, and the 10 specified study characteristics taken together. This proportion of
+explained variance is a larger effect according to the criteria given by Cohen (1977,
+p. 414).
+
+DISCUSSION
+Our main findings are based on the results of 250 experimental comparisons
+published in a typical set of 22 reputable academicjournals. As unpublished research
+was not considered there is a certain risk of overestimating the MIPs’ effectiveness.
+However, this publication bias can be supposed to occur in a similar way for all
+kinds of MIPs. Therefore, it does probably not affect differences in effectiveness.
+The results of our meta-analytical integrations indicate that standard procedures
+for the experimental induction of positive and negative mood can be expected to
+yield medium to large effect sizes. There were considerable differences, however,
+between the average effect sizes for the individual MIPs. According to our results,
+the Film/Story + Instruction MIP is clearly the most effective procedure for the
+induction of both elated and depressed mood states. The same MIP without explicit
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+instruction also receives rather high effectiveness scores for both positive and
+negative mood induction. These findings are in agreement with those of Martin
+(1990), who reported in her review that on the average the Film MIP successfully
+induces the required mood in more than 75 per cent of subjects. According to our
+results, the effects of the Film/Story MIPS seem to be especially large when subjects
+not studying psychology are treated individually and are informed about the purpose
+of the experiment.
+For the induction of negativemood, the other MIPSexcept Facial Expressionproved
+to be quite effective in inducing depressed moods, too. Their effectiveness scores were
+similar to that of the Film/Storywithout instruction MIP. Only the CombinationMIPS
+yielded higher mean effects, but their effectivenessis difficult to assess on the basis of
+our results because they are not only rather seldom but are also very diverse.
+For the induction of positive moods, compared to both Film/Story MIPS the
+effectiveness of all the other MIPs lies considerably lower.
+Thus,in contrast to some previous findings (Clark, 1983; Clark & Teasdale, 1985;
+Martin, 1990), in our meta-analysis the Music MIPS are not among the most
+effective MIPs, but only attain moderate effectiveness scores. The mean weighted
+effect r, of the Velten MIP for positive and negative mood inductions taken together
+is 0.47. This result is somewhat higher than the mean effect found by Larsen and
+Sinnett (1991), which corresponds to r=0.35. Considering the fact that the Velten
+MIP attains high effectiveness scores for negative but not for positive mood, the
+frequency with which this procedure is applied is justifiable only for negative mood
+induction. Manipulating the expression of the subjects’ faces in order to change their
+affective states proved to be by far the least effective technique.
+The effectiveness of mood induction proved to be higher for negative than for
+positive mood. This may be due to the fact that subjects usually enter the experiment
+in a rather positive mood and that such a positively biased basic mood is harder to
+enhance than to depress.
+In agreement with findings reported by Izard (1972) and Polivy (1981), our results
+for the Velten procedure show that MIPS give rise to multiple affective states rather
+than producing discrete emotions. Inducing a negative mood state results not only in
+high depression scores, but also in medium-sized rises of related emotions such as
+anxiety and hostility. For positive mood there is not any essential difference between
+the depression, anxiety, and hostility subscales. But of course these findings may be
+also due to a lack of discriminant validity of the MAACL-scales, especially for
+positive mood states. Self-constructed scales often contain items which explicitly
+address positive affective states within the subjects, whereas at the construction of
+many standard mood scales such as the MAACL (Zuckerman & Lubin, 1965) ‘. . .
+no attempt [was] made to measure positive affects’ (p.3, cited in Kuykendall,
+Keating & Wagaman, 1988, p. 282). The differences in the magnitude of effect sizes
+for elated and depressed mood may well be a consequence of this low validity.
+An important objective of this meta-analysis was to identify study characteristics
+that moderate the effectiveness of mood induction procedures. Of course the impact
+of a relatively small set of variables cannot be expected to be very large and a
+considerable proportion of variance in effect sizes must always remain unexplained.
+Nevertheless, some substantial relationships can be identified.
+There is a tendency toward larger effect sizes when subjects, instead of being
+deceived about the purpose of the induction procedure, are honestly informed or
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+576
+
+577
+
+explicitly instructed. Moreover, effect sizes are lower the larger the number of
+controls of demand effects. These results may indicate that the effectiveness of MIPs
+is overestimated due to demand characteristics. This should hold true especially for
+those MIPs that explicitly ask subjects to enter a certain mood state.
+On the other hand, we think it would be premature to conclude that the
+effectiveness of MIPs depends entirely upon demand characteristics and that all
+experiments with induced mood states have low validity in the sense of Cook and
+Campbell (1979).
+First, there is little empirical evidence that subjects are actually eager to guess and
+confirm the experimenter’s hypothesis and thus follow demand characteristics (see
+Berkowitz and Troccoli, 1986; Cook & Campbell, 1979).
+Second, demand characteristics cannot explain why a negative mood induction
+fosters not only depression, but also anxiety and hostility, mood states not
+mentioned by the experimenter.
+Third, our results show that the Velten MIP does also affect behavioural variables,
+although to a clearly lower extent than self-report measures. Since behavioural
+measures are difficult to fake and are thus not particularly susceptible to demand
+characteristics, we agree with Clark (1983) and Larsen and Sinnett (1991) who
+concluded that the Velten MIP has a genuine effect on mood that is independent of
+demand characteristics. It seems plausible to assume that this also holds true for the
+other MIPs that give information about the purpose of the manipulation.
+To sum up it cannot be ruled out that for MIPs that explicitly ask subjects to enter
+a certain mood state demand characteristics lead to an overestimation of their
+effectiveness. On the other hand, there is reason to claim that these MIPs
+nevertheless also produce genuine effects.
+In accordance with the inconclusive findings concerning effects of gender as
+reported by Clark (1983), there is no overall relationship between sex of subjects and
+magnitude of effects in the studies analysed. This may be partly due to the fact that
+the published information only allowed to distinguish female samples on the one
+hand and mixed male and female on the other, leading to a rather small expected
+effect.
+Especially for the Velten MIPs, the main purpose of the studies turned out to be
+the variable with the greatest predictive contribution among the coded study
+characteristics. Those studies whose main purpose was to test the effectiveness of a
+mood induction procedure yielded considerably lower effect sizes than studies which
+aimed at investigating the impact of mood on some theoretical construct. This
+finding can be explained by a special selection process. Negative results (i.e. zero or
+negative effect sizes) in experiments that aim at testing the effectiveness of an
+induction procedure are by all means interesting and likely to be published, and
+hence available for meta-analysis. But when the existence of an intended mood state
+is a necessary precondition for testing another empirical hypothesis, a non-successful
+mood induction is likely to remain locked up in a file drawer (cf- Rosenthal, 1979).
+
+Final recommendations
+According to the results of our meta-analysis, the Film/Story + Instruction MIP is
+clearly the most potent procedure for the induction of both elated and depressed
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westennann et al.
+
+mood. If it is intended to induce positive as well as negative mood states in the same
+study, the Film/Story without instruction MIP also can be recommended.
+For the induction of positive mood, these two procedures should be first choice, as
+all the other MIPS yielded clearly lower effectiveness scores. For the induction of
+negative mood, however, the other MIPS except the Facial Expression MIP also
+proved to be rather effective.
+Some of the recommended procedures explicitly ask subjects to enter a certain
+mood state. For these procedures in particular, demand effects cannot be ruled out.
+Thus, if demand effects are considered to be a serious threat to the validity of an
+experiment, MIPS that do not inform subjects may be preferable.
+\In addition, researchers selecting a particular MIP should also take into account
+the special research problem under study. Specifically, the mood induction material
+used must not foster or conceal the interesting effects of mood on another variable.
+The presentation of a film or story, for example, may prime specific cognitions. This
+may limit the potential value of this MIP in studies of mood effects on cognition.
+
+REFERENCE3
+Albersnagel, F. A. (1988). Velten and musical mood induction procedures: A comparison with
+accessibitity of thought associations. Behaviour Research and Therapy, 26, 79-96.
+Alloy, L. B., Abramson, L. Y.,& Viscusi, D. (1981). Induced mood and the illusion of control.
+Journal of Personality and Social Psychology, 41, 1129-1 140.
+Atkinson, C., & Polivy, J. (1976). Effects of delay, attack, and retaliation on state depression
+and hostility. Journal of Abnormal Psychology, 85, 570-576.
+Bangert-Drowns, R. L. (1986). Review of developments in meta-analytic method.
+Psychological Bulletin, 99, 388-399.
+Beck, A. T., Ward, C. H., Mendelsohn, M., Mock, J., & Erbaugh, J. (1961). An inventory for
+measuring depression. Archives of General Psychiatry, 4, 561-571.
+Berkowitz, L., & Troccoli, B. T. (1986). An examination of the assumptions in the demand
+characteristics thesis: With special reference to the Velten mood induction procedure.
+Motivation and Emotion, 10, 337-349.
+Bower, G. H., & Mayer, J. D. (1985). Failure to replicate mood-dependent retrieval. Bulletin
+of the Psychonomic Society, 23, 39-42.
+Brewer, D., Doughtie, E. B., & Lubin, B. (1980). Induction of mood and mood shift. Journal
+of Clinical Psychology, 36, 215-226.
+Buchwald, A. M., Strack, M., & Coyne, J. C. (1981). Demand characteristics and the Velten
+mood induction procedure. Journal of Consulting and Clinical Psychology, 49, 478-479.
+Carlson, C. R., Gantz, F. P., & Masters, J. C. (1983). Adults’ emotional states and recognition
+of emotion in young children. Motivation and Emotion, 7 , 81-101.
+Clark, D. M. (1983). On the induction of depressed mood in the laboratory: Evaluation and
+comparison of the Velten and musical procedures. Advanced Behavior Research and
+Therapy, 5, 27-49.
+Clark, D. M., & Teasdale, J. D. (1985). Constraints of the effects of mood on memory. Journal
+of Personality and Social Psychology, 48, 1595-1608.
+Cohen, J. (1977). Statisticalpower analysirfor the behaviorsciences.New York Academic Press.
+Cohen, J., & Cohen, P. (1983). Applied multiple regressionlcorrelation analysis for the
+behavioral sciences (2nd ed.). Hillsdale, N J Erlbaum.
+Cook, T. D., & Campbell, D. T. (1979). Quasi-experimentation:Design & analysis issues for
+field settings. Boston: Houghton Mifflin.
+Cooper, H., & Hedges, L. V. (Eds) (1994). Handbook ofresearch synthesis. New York Russell
+Sage.
+Gerrards-Hesse, A., Spies, K., & Hesse, F. W. (1994). Experimental inductions of emotional
+states and their effectiveness: A review. British Journal of Psychology, 85, 55-78.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+578
+
+579
+
+Glass, G. V. (1978). Integrating findings: The meta-analysis of research. Review of Research in
+Education, 5, 351-379.
+Glass, G. V., McGaw, B., & Smith, M. L. (1981). Meta-analysis in social research. Beverly
+Hills: Sage.
+Goodwin, A. M., &Williams,J. M. G. (1982). Mood-induction research-its implications for
+clinical depression. Behaviour Research and Therapy, 20, 373-382.
+Gross, J. J., & Levenson, R. W. (1995). Emotion elicitation using film. Cognition and
+Emotion, 9, 87-105.
+Gouaux, C., & Gouaux, S. M. (1971). The influence of induced affective states on the
+effectiveness of social and non-social reinforcers in an instrumental learning task.
+Psychonomic Science, 22, 341-343.
+Hays, W. L. (1988). Statistics (4th ed.). New York Holt, Rinehart and Winston.
+Hedges, L. V. (1981). Distribution theory for Glass’s estimator of effect size and related
+estimators. Journal of Educational Statistics, 6, 107-128.
+Hedges, L. V., & Olkin, I. (1985). Statistical methods for meta-analysis. New York: Academic
+Press.
+Hunter, J. E., & Schmidt, F. L. (1990). Methods of meta-analysis. London: Sage.
+Iaffaldano, M. T., & Muchinsky, P. M. (1985). Job satisfaction and job performance: A metaanalysis. Psychological Bulletin, 97, 251-273.
+Isen, A. M., Daubman, K. A., & Gorgoglione, J. M. (1987). The influence of positive affect on
+cognition organization: Implications for education. In R. E. Snow & M. J. Farr (Eds),
+Conotative and affective process analysis. Hillsdale, NJ: Lawrence Erlbaum.
+Izard, C. E. (1972). Patterns of emotions: A new analysis of anxiety anddepression. New York
+Academic Press.
+Kenealy, P. M. (1986). The Velten mood induction procedure: A methodological review.
+Motivation and Emotion, 10, 315-335.
+Kulik, J. A., & Kulik, C.-L. C. (1989). Meta-analysis in education. International Journal of
+Educational Research, 13, 221-340.
+Kuykendall, D., Keating, J. P., & Wagaman, J. (1988). Assessing affective states: A new
+methodology for some old problems. Cognitive Therapy and Research, 12, 279-294.
+Laird, J. D., & Crosby, M. (1974). Individual differences in self-attribution of emotion. In H.
+London & R. Nisbett (Eds), Thought and feeling: The cognitive alteration of feeling states.
+Chicago: Aldine.
+Larsen, R. J., & Sinnett, L. M. (1991). Meta-analysis of experimental manipulations: Some
+factors affecting the Velten mood induction procedure. Personality and Social Psychology
+Bulletin, 17, 323-3 34.
+Leventhal, H. (1980). Toward a comprehensive theory of emotion. In L. Berkowitz (Ed.),
+Advances in social psychology (Vol. 13). New York Academic Press.
+Lubin, B. (1967). Manual for the Depression Adjective Checklists. San Diego: Educational and
+Industrial Testing SeMce.
+Marston, A., Hart, J., Hileman, C., & Faunce, W. (1984). Toward the laboratory study of
+sadness and crying. American Journal of Psychology, 97, 127-131.
+Martin, M. (1990). O n the induction of mood. Clinical Psychology Review, 10, 669-697.
+Miller, R. G. (1981). Simultaneous statistical inference (2nd ed.). New York Springer-Verlag.
+Mullen, B. (1989). Advanced BASIC meta-analysis. Hillsdale, NJ: Erlbaum.
+Polivy, J. (1981). On the induction of emotion in the laboratory: Discrete moods or multiple
+affat states? Journal of Personality and Social Psychology, 41, 803-817.
+Polivy,J., & Doyle, C. (1980). Laboratory induction of mood states through the reading of
+self-referent mood statements: Affective changes or demand characteristics? Journal of
+Abnormal Psychology, 89, 286-290.
+Radloff, L. (1975). Sex differencesin depression: The effects of occupation and marital status.
+Sex Roles, 1, 249-265.
+Ranieri, D. J., & Zeiss, A. M. (1984). Induction of depressed mood: A test of opponentprocess theory. Journal of Personality and Social Psychology, 47, 1413-1422.
+Robins, M. (1988). Development of experimental mood induction procedures. Journal of
+Clinical Psychology, 44, 958-963.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Meta-analysis of mood induction
+
+R. Westermann et al.
+
+Rosenthal, R. (1979). The ‘file drawer’ problem and tolerance for null results. Psychological
+Bulletin, 86, 638-641.
+Rosenthal, R. (1984). Meta-analytic proceduresfor social research. Beverly Hills, CA: Sage.
+Rosenthal, R. (1991). Meta-analysis: A review. Psychosomatic Medicine, 53, 247-271.
+Rosenthal, R., & Rubin, D. B. (1982). Comparing effect sizes of independent studies.
+Psychological Bulletin, 92, 500-504.
+Rosenthal, R., 8c Rubin, D. B. (1986). Meta-analytical procedures for combining studies with
+multiple effect sizes. Psychological Bulletin, 99, 400-406.
+Schwarz, N., & Clore, G. L. (1983). Mood, misattribution, and judgements of well-being:
+Informative and directive functions of affective states. Journal of Personality and Social
+Psychology, 45, 513-523.
+Schwaner, R. (1988). Meta-analysis programs. Behavior Research Methoak, Instruments. &
+Computers, 20,388.
+Smith, M.L., Glass, G. V.,& Miller, T. I. (1980). The benefits of psychotherapy. Baltimore:
+Johns Hopkins University Press.
+StIiudel, T., & Paetzold, U. (1984). Emotionsatadruck beim Problemhen. Unpublished
+manuscript, UniversitIit Bamberg.
+Stemmler, G. (1989). The autonomic differentiation of emotions revisited: Convergent and
+discriminant validation. Psychophysiology, 26, 617-632.
+Strickland, B. P.,Hale, W. D., & Anderson, L. K. (1975). Effect of induced mood states on
+activity and self-reported affect. Journal of Consulting and Clinical Psychology, 43, 587.
+Sutherland, G., Newman, B., & Rachman, S. (1982). Experimental investigations of the
+relations between mood and intrusive, unwanted cognitions. British Journal of Medical
+PSyChOlOgy, 55, 127-138.
+Velten, E. (1968). A laboratory task for induction of mood states. Behaviour Research and
+Therapy, 6,473-482.
+Weissman, M. M., & Myers, J. K. (1978). Affective disorders in a U.S.urban community.
+Archives of General Psychiatry, 35, 1304-1310.
+Westermann, R., & Hager, W. (1986). Error probabilities in educational and psychological
+research. Journal of Educational Statistics, 11, 117-146.
+Yinon, Y., & Landau, M. 0.(1987). On the reinforcing value of helping behavior in a positive
+mood. Motivation and Emotion, 11, 83-93.
+Zuckerman, M., & Lubm, B. (1965). Manual for the multipre affect adjective check list. San
+Diego: Educational and Industrial Testing Service.
+
+10990992, 1996, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0992(199607)26:4<557::AID-EJSP769>3.0.CO;2-4 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+580
+
+

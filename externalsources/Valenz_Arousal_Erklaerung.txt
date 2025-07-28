@@ -1,0 +1,200 @@
+VALENZ UND AROUSAL - DIE GRUNDLEGENDEN EMOTIONSDIMENSIONEN
+============================================================
+
+1. WAS SIND VALENZ UND AROUSAL?
+================================
+
+VALENZ (Valence):
+-----------------
+- Beschreibt, ob eine Emotion POSITIV oder NEGATIV ist
+- Skala von "sehr unangenehm" bis "sehr angenehm"
+- Beantwortet die Frage: "Wie gut fühle ich mich dabei?"
+- Auch genannt: "Pleasure-Displeasure" oder "Hedonic Tone"
+
+AROUSAL (Erregung):
+-------------------
+- Beschreibt, ob eine Emotion AKTIVIEREND oder BERUHIGEND ist
+- Skala von "sehr ruhig/entspannt" bis "sehr erregt/aufgeregt"
+- Beantwortet die Frage: "Wie aktiviert/erregt bin ich?"
+- Auch genannt: "Activation" oder "Energy Level"
+
+2. DAS CIRCUMPLEX-MODELL VON RUSSELL
+====================================
+
+Das Circumplex-Modell ordnet alle Emotionen in einem zweidimensionalen Raum an:
+
+Y-Achse: AROUSAL (niedrig → hoch)
+X-Achse: VALENZ (negativ → positiv)
+
+Beispiele für verschiedene Kombinationen:
+----------------------------------------
+- Freude: POSITIV + HOCH AROUSAL
+- Trauer: NEGATIV + NIEDRIG AROUSAL
+- Angst: NEGATIV + HOCH AROUSAL
+- Zufriedenheit: POSITIV + NIEDRIG AROUSAL
+- Wut: NEGATIV + HOCH AROUSAL
+- Entspannung: POSITIV + NIEDRIG AROUSAL
+
+3. PRAKTISCHE BEISPIELE
+========================
+
+VALENZ-BEWERTUNG:
+-----------------
+"Wie angenehm/unangenehm ist diese Emotion?"
+
+- Freude: "Sehr angenehm" (Valenz = 8-9 von 9)
+- Trauer: "Sehr unangenehm" (Valenz = 1-2 von 9)
+- Angst: "Unangenehm" (Valenz = 2-3 von 9)
+- Zufriedenheit: "Angenehm" (Valenz = 7-8 von 9)
+
+AROUSAL-BEWERTUNG:
+------------------
+"Wie erregt/aktiviert bin ich?"
+
+- Freude: "Sehr erregt" (Arousal = 8-9 von 9)
+- Trauer: "Sehr ruhig" (Arousal = 1-2 von 9)
+- Angst: "Sehr erregt" (Arousal = 8-9 von 9)
+- Zufriedenheit: "Ruhig" (Arousal = 3-4 von 9)
+
+4. WARUM SIND VALENZ UND AROUSAL WICHTIG?
+==========================================
+
+WISSENSCHAFTLICHE VORTEILE:
+---------------------------
+1. **Quantifizierbar**: Emotionen können gemessen werden
+2. **Kulturübergreifend**: Funktioniert in verschiedenen Kulturen
+3. **Vergleichbar**: Verschiedene Emotionen können verglichen werden
+4. **Vorhersagbar**: Neuronale Korrelate können identifiziert werden
+
+PRAKTISCHE ANWENDUNGEN:
+-----------------------
+1. **Emotionsforschung**: Standardisierte Messung
+2. **Psychologie**: Therapie und Diagnostik
+3. **Marketing**: Produktbewertungen
+4. **Technologie**: Emotionale Interfaces
+
+5. MESSUNG VON VALENZ UND AROUSAL
+==================================
+
+STANDARDISIERTE SKALEN:
+-----------------------
+1. **Self-Assessment Manikin (SAM)**: Bildhafte Darstellung
+2. **Semantic Differential**: Wortpaare (angenehm-unangenehm)
+3. **Likert-Skalen**: 1-9 Bewertungsskalen
+4. **Visual Analog Scales**: Kontinuierliche Linien
+
+BEISPIEL-BEWERTUNGSSKALA:
+-------------------------
+Valenz: "Wie angenehm/unangenehm fühlen Sie sich?"
+1 = sehr unangenehm
+5 = neutral
+9 = sehr angenehm
+
+Arousal: "Wie erregt/aktiviert fühlen Sie sich?"
+1 = sehr ruhig/entspannt
+5 = neutral
+9 = sehr erregt/aufgeregt
+
+6. VALENZ UND AROUSAL IN IHRER STUDIE
+======================================
+
+IHR EXPERIMENT:
+---------------
+- Sie verwenden IAPS-Bilder mit validierten Valenz/Arousal-Werten
+- Probanden bewerten nach jedem Stimulus Valenz und Arousal
+- Vergleich zwischen visueller und haptischer Stimulation
+
+WARUM WICHTIG FÜR IHRE ARBEIT:
+------------------------------
+1. **Validierung**: Überprüfung, ob Stimuli die gewünschten Emotionen auslösen
+2. **Vergleichbarkeit**: Quantitative Vergleiche zwischen Modalitäten
+3. **Neuronale Korrelate**: Zusammenhang zwischen Bewertungen und fNIRS-Signalen
+4. **Theoretische Grundlage**: Test der dimensionalen Emotionstheorie
+
+7. NEURONALE KORRELATE VON VALENZ UND AROUSAL
+==============================================
+
+VALENZ-KORRELATE:
+-----------------
+- **Ventromedialer präfrontaler Kortex (vmPFC)**: Positive Valenz
+- **Amygdala**: Negative Valenz
+- **Nucleus accumbens**: Belohnungsverarbeitung
+
+AROUSAL-KORRELATE:
+------------------
+- **Anteriorer cingulärer Kortex (ACC)**: Erregung und Aufmerksamkeit
+- **Insula**: Interozeptive Verarbeitung
+- **Locus coeruleus**: Noradrenalin-Ausschüttung
+
+8. PRAKTISCHE IMPLIKATIONEN FÜR IHRE FORSCHUNG
+===============================================
+
+DATENANALYSE:
+-------------
+1. **Korrelationsanalyse**: Valenz/Arousal zwischen visuell und haptisch
+2. **Regression**: fNIRS-Signale ~ Valenz + Arousal
+3. **Vergleich**: Sind die Bewertungen konsistent?
+
+INTERPRETATION:
+---------------
+1. **Stimulus-Validierung**: Lösen die Stimuli die gewünschten Emotionen aus?
+2. **Modalitätsvergleich**: Sind visuelle und haptische Stimuli äquivalent?
+3. **Neuronale Grundlagen**: Welche Gehirnregionen korrelieren mit Valenz/Arousal?
+
+9. BEISPIEL-AUSWERTUNG FÜR IHRE STUDIE
+=======================================
+
+ERWARTETE ERGEBNISSE:
+---------------------
+- **Freude**: Valenz = 8, Arousal = 7
+- **Angst**: Valenz = 2, Arousal = 8
+- **Trauer**: Valenz = 2, Arousal = 3
+- **Zufriedenheit**: Valenz = 7, Arousal = 4
+
+STATISTISCHE ANALYSEN:
+----------------------
+1. **Korrelation**: r > 0.5 zwischen visuell und haptisch
+2. **ANOVA**: Haupteffekte für Valenz und Arousal
+3. **Regression**: fNIRS-Signale vorhersagen durch Valenz/Arousal
+
+10. TIPPS FÜR DIE MESSUNG
+==========================
+
+BEWERTUNGSINSTRUKTIONEN:
+------------------------
+"Bitte bewerten Sie, wie Sie sich während der Stimulation gefühlt haben:
+
+Valenz: Wie angenehm oder unangenehm war die Empfindung?
+1 = sehr unangenehm, 9 = sehr angenehm
+
+Arousal: Wie erregt oder aktiviert haben Sie sich gefühlt?
+1 = sehr ruhig/entspannt, 9 = sehr erregt/aufgeregt"
+
+QUALITÄTSKONTROLLE:
+-------------------
+- Konsistenz zwischen Probanden
+- Korrelation mit IAPS-Normwerten
+- Vollständigkeit der Bewertungen
+- Verständlichkeit der Skalen
+
+11. ZUSAMMENFASSUNG
+===================
+
+VALENZ UND AROUSAL SIND:
+------------------------
+✅ Die beiden wichtigsten Emotionsdimensionen
+✅ Quantifizierbar und vergleichbar
+✅ Kulturübergreifend gültig
+✅ Theoretisch fundiert (Russells Circumplex-Modell)
+✅ Praktisch anwendbar in der Forschung
+
+FÜR IHRE STUDIE BEDEUTET DAS:
+-----------------------------
+✅ Standardisierte Emotionsmessung
+✅ Quantitative Vergleiche zwischen Modalitäten
+✅ Validierung der Stimulus-Effektivität
+✅ Neuronale Korrelate identifizieren
+✅ Theoretische Grundlage für Interpretation
+
+Diese dimensionalen Maße sind essentiell für Ihre crossmodale Emotionsforschung 
+und ermöglichen eine wissenschaftlich fundierte Analyse Ihrer Ergebnisse. 

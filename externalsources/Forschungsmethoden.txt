@@ -1,0 +1,1249 @@
+11
+
+183
+
+11 Emotionspsychologische
+­Forschungsmethoden
+11.1
+
+Methoden der Emotionsinduktion
+im Labor – 184
+
+11.1.1
+11.1.2
+11.1.3
+11.1.4
+11.1.5
+
+Filmausschnitte – 185
+Bilder – 186
+Musik und andere auditive Stimuli – 187
+Velten-Aussagen – 187
+Imagination und Erinnern eigener emotionaler
+Erlebnisse – 188
+11.1.6 Nachstellen des Gesichtsausdrucks – 188
+11.1.7 Experimentell hergestellte emotions­
+auslösende Ereignisse – 189
+
+11.2
+
+Messung von Emotionsreaktionen
+
+– 191
+
+11.2.1 Subjektives Erleben – 191
+11.2.2 Verhaltensmaße: Ausdrucksverhalten
+11.2.3 Physiologische Maße – 197
+
+– 195
+
+Literatur
+
+– 199
+
+© Springer-Verlag GmbH Deutschland, ein Teil von Springer Nature 2018
+V. Brandstätter et al., Motivation und Emotion, Springer-Lehrbuch
+https://doi.org/10.1007/978-3-662-56685-5_11
+
+Lernziele
+44 Einen Überblick über wichtige Induktions- und
+Messverfahren von Emotionen bekommen.
+44 Verschiedene Verfahren entsprechend ihrem
+theoretischen und konzeptuellen Hintergrund
+einordnen können.
+
+44 Verfahren gemäß der Fragestellung aussuchen
+und anwenden können.
+
+ŮŮ Messen, was messbar ist – messbar machen, was nicht messbar ist!
+(Galileo Galilei)
+
+Emotionen sind in unserem Alltag allgegenwärtig. Sie prägen entschei­
+dend die Art und Weise, wie wir die Welt, die Menschen darin und uns
+selbst erleben. Von jeglicher Erfahrung unzertrennlich und Gegenstand
+unzähliger Gedichte, Romane und Filme, verwundert es nicht weiter,
+dass Emotionen auch ein äußerst beliebter Forschungsgegenstand sind
+und eine große Spannweite an Forschungsfragen einschließen.
+Emotionen werden in der Emotionsforschung je nach Fragestellung
+als unabhängige oder abhängige Variablen eingesetzt. Wenn uns inter­
+essiert, wie sich eine Emotion auf andere Bereiche menschlichen Erle­
+bens, wie etwa kognitive Prozesse oder soziale Interaktion, auswirkt,
+dient sie als unabhängige Variable. Wir müssen Emotionen dann im
+Labor hervorrufen (induzieren) und in Art und Intensität gezielt mani­
+pulieren können. Kurzum, es bedarf standardisierter Verfahren zur
+Emotionsinduktion.
+Liegt dagegen das Forschungsinteresse eher darauf, wie die Entste­
+hung und Intensität von Emotionen durch andere Variablen beeinflusst
+
+Emotionspsychologische Forschungsmethoden schließen einerseits Verfahren zur Induktion von
+Emotionen und andererseits Ver­
+fahren zur Erfassung von Emotionen
+ein.
+
+184
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+werden, wird die Emotion zur abhängigen Variable. In diesem Fall
+müssen wir Emotionen zuverlässig messen können, um ihre Variation
+als Funktion anderer unabhängiger Variablen (z. B. Art des Appraisals)
+zu beobachten. Darüber hinaus müssen wir Emotionen auch messen
+können, wenn wir sie manipulieren wollen, denn nur dann können wir
+sicher sein, dass unsere Manipulation auch geglückt ist (sog. »mani­
+pulation check«). Auch wenn in der Forschungspraxis Methoden der
+Induktion und Messung von Emotionen oft kombiniert werden, müs­
+sen sie zunächst einmal getrennt voneinander betrachtet werden. Dies
+wollen wir im Folgenden tun.
+Es werden die gängigsten Methoden zur Emotionsinduktion im La­
+bor und danach die Methoden zur Messung von Emotionsreaktionen
+beschrieben. Einen sehr guten und umfassenden Überblick zum Thema
+bietet das Handbuch »Handbook of Emotion Elicitation and Assess­
+ment« von Coan und Allen (2007).
+11.1
+Einer der Gründe, Emotionen im
+Labor auszulösen, besteht darin,
+eine bestimmte Emotionstheorie
+mit ihren Vorhersagen systematisch
+zu überprüfen.
+
+11
+
+Außerdem können die Auswirkungen, die Emotionen auf andere
+Bereiche menschlichen Erlebens
+und Verhaltens haben, beobachtet
+werden.
+
+Methoden der Emotionsinduktion im Labor
+
+Wir haben in den vorangehenden Kapiteln bereits gesehen, dass es keine
+»endgültige« Theorie der Emotionsentstehung gibt. Folglich kann es
+auch nicht die richtige Methode geben, Emotionen zu induzieren. Allen
+Ansätzen gemeinsam ist aber, dass sich Emotionen auf einen konkreten
+Gegenstand, ein Ereignis beziehen, wie eine Nachricht oder eine Erinne­
+rung. Die Methoden der Emotionsinduktion machen sich diesen Um­
+stand zunutze. Sie setzen Versuchspersonen (Vpn) solchen Ereignissen
+aus, die mit dem Entstehen von Emotionen in Zusammenhang gebracht
+werden, sei es mittels Stimulation durch Bilder oder Videos oder durch
+»gedankliche« Stimulation wie bei der Imagination (7 Abschn. 11.1.5).
+Welche Ziele verfolgen die Forscher, wenn sie Emotionen experimentell
+im Labor auslösen? Sie haben in 7 Kap. 12 die wichtigsten Emotions­
+theorien und ihre differierenden Herangehensweisen an den »Untersu­
+chungsgegenstand« Emotion kennengelernt. Einer der Gründe, Emo­
+tionen im Labor auszulösen, besteht darin, eine bestimmte Emotionstheorie mit ihren Vorhersagen systematisch zu überprüfen. Wenn man
+z. B. davon ausgeht, dass jede Emotion ein spezifisches M
+­ uster an phy­
+siologischen Reaktionen aufweist, sollte diese Vorhersage getestet wer­
+den. Zunächst sollten zwei unterschiedliche Emotionen zuverlässig und
+messbar ausgelöst werden. Diese zwei sollten dann nicht nur unterein­
+ander, sondern auch mit einem affektiv neutralen Zustand bzgl. der Aus­
+prägung verschiedener physiologischer Indizes verglichen werden.
+Wie schon eingangs erwähnt, sind Emotionen manchmal weniger
+im Fokus der Aufmerksamkeit als ihre Auswirkung auf unser Verhalten
+(z. B. soziale Interaktionen) und kognitive Prozesse (z. B. Gedächtnis
+oder Aufmerksamkeit). So werden sie induziert, um beispielsweise zu
+sehen, ob unsere Aufmerksamkeit in einem bestimmten affektiven
+­Zustand verglichen mit einem anderen affektiven und/oder neutralen
+Zustand anders ausgerichtet ist. Positive Emotionen wie Freude erwei­
+tern z. B. unsere Aufmerksamkeit und somit auch unser Handlungsre­
+pertoire (Fredrickson u. Branigan, 2005).
+Welcher Fall auch immer zutreffen mag, Emotionen kann man em­
+pirisch nur dann untersuchen, wenn Vpn mehr oder weniger ausge­
+
+185
+11.1 · Methoden der Emotionsinduktion im Labor
+
+prägte Emotionen zeigen. Zu diesem Zweck müssen Forschende ent­
+weder zu Emotionen Zugang haben, wie sie bei Vpn im Rahmen natür­
+licher Schwankungen auftreten oder sie vorsätzlich im Labor erzeugen.
+Die natürlich vorkommenden Emotionen, wie etwa die Freude der Fans
+im Stadion über einen erzielten Treffer oder der Ärger über das ver­
+lorene Gepäckstück am Flughafen, sind selbstredend im höchsten Maße
+ökologisch valide. Schließlich handelt es sich um den Zustand, den man
+in erster Linie untersuchten möchte und im Labor zu erzeugen sucht:
+die Emotion. Andererseits erlaubt die experimentelle Methode im La­
+bor Kausalitätsaussagen und eine bessere Kontrolle über den Beginn
+oder die Dauer einer Emotionsepisode. Wünschenswert im Hinblick auf
+den Erkenntnisgewinn erscheint eine Kombination aus beiden Zugän­
+gen. Emotionsinduktionsverfahren im Labor sind Gegenstand dieses
+Kapitels. (Für einen Überblick zu »natürlichen« Auslösern von Emo­
+tionen s. Schmidt-Atzert et al., 2014).
+Im Allgemeinen gilt, dass der Einsatz von standardisierten Verfah­
+ren unverzichtbar ist. Ehe ein Induktionsverfahren eingesetzt wird,
+müssen Prätests durchgeführt werden, um empirisch zu überprüfen, ob
+gewünschte Effekte bzw. Emotionszustände mit der eingesetzten Me­
+thode zu erzielen sind. Im Folgenden wird beschrieben, wie Filmaus­
+schnitte, Bilder, Musik, Velten-Aussagen, Imagination und Erinnern
+eigener Emotionserlebnisse, körperliche Veränderungen (Nachstellen
+von Gesichtsausdruck) und experimentelle Settings eingesetzt werden,
+um einen gewünschten affektiven Zustand herbeizuführen.
+
+Aus Forschungssicht ist es ideal,
+wenn sich die Erkenntnisse aus den
+Untersuchungen von ökologisch
+validen, natürlich vorkommenden
+Emotionen mit den Erkenntnissen
+kombinieren lassen, die experimentelle Induktion von Emotionen
+hervorbringt.
+
+Im Labor lassen sich Emotionen
+durch Filmausschnitte, Bilder, Musik,
+Velten-Aussagen, Imagination und
+Erinnern eigener Emotionserleb­
+nisse, körperliche Veränderungen
+(Nachstellen von Gesichtsausdruck)
+und experimentelle Settings
+­induzieren.
+Ethische Vertretbarkeit der experimentellen Induktion von Emotionen
+
+Studie
+Ax (1953)
+Mit dem Ziel, möglichst real Angst im Labor zu erzeugen, ließ Ax (1953) seine komplett verkabelten
+Versuchspersonen (Vpn) glauben, dass das Elek­
+troschockgerät, an das sie u. a. angeschlossen
+­waren, ernsthaft außer Kontrolle geraten sei. Die
+Stromschlagstärke stieg bis zur Schmerzgrenze,
+das Gerät sprühte Funken, der sichtlich aufgeregte
+Versuchsleiter lief nervös durch den Raum, und so
+manche Vpn gab später an, ihre letzte Stunde
+schlagen gehört zu haben. In der anschließenden
+Ärger-Bedingung wurden die Vpn einem garstigen
+»Techniker« ausgesetzt, der sie für den vorigen
+Vorfall verantwortlich machte und sie aufs
+­Wüsteste aufgrund angeblicher mangelnder
+­Kooperation und Unfähigkeit beschimpfte.
+­Derweil wurden diverse Indizes des autonomen
+Nervensystems (ANS) aufgezeichnet. So gelang es
+
+Ax, zu zeigen, dass Angst und Ärger, beides Emo­
+tionen mit negativer Valenz und hoher Erregung,
+sich im Hinblick auf sieben von vierzehn erfassten
+physiologischen Indizes unterschieden.
+Sicherlich bewies Ax eine Menge Kreativität, als er
+Angst und Ärger auf diese Weise experimentell
+auslöste, aber aus heutiger Sicht wäre ein solches
+Experiment nach moralischen und ethischen Gesichtspunkten nicht mehr zu vertreten. Die Emo­
+tionserfahrungen im Labor sollten vergleichbar mit
+den alltäglichen sein und diese in Intensität nicht
+übersteigen. Auch die zur Induktion eingesetzten
+Mittel sollen in der Erfahrungswelt der Vpn verankert sein. Sensibler Umgang ist v. a. im Fall von negativen Emotionen geboten. Diese sollen vor dem
+Verlassen des Labors verflogen sein und die Vpn
+über den Untersuchungszweck aufgeklärt werden.
+
+11.1.1 Filmausschnitte
+
+Die Darbietung von Filmausschnitten stellt das populärste und effek­
+tivste Stimmungs- und Emotionsinduktionsverfahren dar (. Tab. 11.1).
+So können sowohl globale positive und negative Stimmungen, aber
+
+11
+
+186
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+..Tab. 11.1 Übersicht von Filmausschnitten, die zur Induktion von spezifischen Emotionen verwendet werden (adaptiert
+nach Schaefer et al., 2010)
+Film
+
+Emotion
+
+Ausschnittbeschreibung
+
+»Le trois frères«
+
+Heiterkeit
+
+Einer der Charaktere nimmt an einer TV Show teil. (4.55 min)
+
+»Forrest Gump«
+
+Zärtlichkeit
+(»tenderness«)
+
+Vater und Sohn sind wiedervereint. (4.20 min)
+
+»Schindlers Liste«
+
+Ärger
+
+Kommandant des Konzentrationslagers erschießt wahllos Lagerinsassen
+von seinem Balkon aus. (2.19 min)
+
+»Stadt der Engel«
+
+Trauer
+
+Maggie (Meg Ryan) stirbt in Seths (Nicholas Cage) Armen. (2.32 min)
+
+»The Blair Witch Project«
+
+Angst
+
+Schlussszene, in der die Charaktere allem Anschein nach getötet werden.
+(2.93 min)
+
+»Trainspotting«
+
+Ekel
+
+Protagonist taucht in eine verdreckte Toilettenschüssel hinein. (4.07 min)
+
+Einzelne Forschergruppen haben
+Sammlungen von Filmausschnitten
+erstellt, mit denen sich distinkte
+Emotionen auslösen lassen.
+
+11
+
+auch spezifische emotionale Zustände erzeugt werden. Die Arbeits­
+gruppen von Pierre Philippot (1993) und James Gross (z. B. Gross u.
+Levenson, 1995) haben Sammlungen von Filmausschnitten erstellt, die
+rege Anwendung in der Erforschung von spezifischen Emotionen fin­
+den. Woher weiß man nun, dass diese Filme zuverlässig die erwünschte
+Emotion auslösen? Für die Validierung der Sammlungen wurden Prä­
+tests mit einem zunächst großen Pool an Filmsequenzen durchgeführt
+und anhand von subjektiven Selbstberichten der beteiligten Versuchs­
+personen eine Auswahl an Filmen getroffen. Das Augenmerk liegt dabei
+auf Ausschnitten, die zuverlässig und gezielt einzelne Emotionen (z. B.
+Ekel) und gar nicht oder zumindest weniger andere Emotionen (z. B.
+Ärger) auslösen.
+11.1.2 Bilder
+
+Mit dem IAPS ist eine standardisierte
+Bildersammlung gegeben,
+mit Angaben zu mittleren Beur­
+teilungen auf den Dimensionen:
+Valenz, Erregung und Dominanz.
+
+Eine andere Möglichkeit, im Labor Emotionen auszulösen, sieht vor,
+Vpn eine Reihe von emotionsauslösenden Bildern darzubieten, um an­
+schließend erwünschte Urteile (Valenz, Emotionsintensität) abzu­
+fragen. Das »International Affective Picture System« (IAPS; Lang et al.,
+2008) beinhaltet eine umfassende standardisierte Bildersammlung,
+­deren Anwendung in der experimentellen Emotionsforschung eine
+­weite Verbreitung erfährt. Auf mehr als 1000 potenziell emotionsaus­
+lösenden Farbbildern werden unterschiedliche semantische Kategorien
+menschlicher Erfahrungswelt abgebildet (z. B. Naturkatastrophen, Waf­
+fen, Landschaften, spielende Kinder). Jedes Bild wurde von einer gro­
+ßen Population hinsichtlich der Valenz (angenehm - unangenehm),
+Erregung (niedrig aktivierend - hoch aktivierend) und Dominanz (kon­
+trolliert - kontrollierend) eingeschätzt. Diese Normwerte ermöglichen
+den Wissenschaftlern, eine gezielte, an ihren Forschungsvorhaben aus­
+gelegte Bilderauswahl zu treffen. Das IAPS scheint im Besonderen Emo­
+tionen wie Angst und Ekel wirksam auszulösen (. Abb. 11.1).
+
+187
+11.1 · Methoden der Emotionsinduktion im Labor
+
+..Abb. 11.1 Zwei Beispiele für
+emotionsauslösende Bilder (links
+© TATYNAMAKOTRA/Getty Images/
+iStock; rechts © IntergalacticDesignStudio/Getty Images/iStock)
+
+11.1.3 Musik und andere auditive Stimuli
+
+Bei dieser eher seltenen Induktionsmethode werden den Vpn Musik­
+stücke vorgespielt, um erwünschte affektive Zustände hervorzurufen. Je
+nach Beschaffenheit der eingesetzten Tonintervalle können unter­
+schiedliche emotionale Effekte erzielt werden. Hohe Töne werden eher
+mit positiven und tiefe Töne eher mit negativen Emotionen assoziiert.
+Akkordvariation ist ebenfalls möglich. Viele dissonante Akkorde in ei­
+nem Musikstück sind eher angstauslösend. Der Mollakkord wird im
+Vergleich zum Durakkord als trauriger und bedrückender wahrgenom­
+men. Möglich ist auch der Einsatz von einzelnen Musikstücken. Posi­tive
+Stimmung wurde z. B. experimentell mit Stücken von Mozart oder
+­Vivaldi (z. B. Eine kleine Nachtmusik, Concerto in C Major) und nega­
+tive Stimmung mit Stücken von Mahler oder Rachmaninov (z. B. Ada­
+gietto) induziert.
+Darüber hinaus gibt es auch ein auditives Pendant vom IAPS: das
+»International Affective Digitized Sounds« (IADS; Bradley u. Lang,
+1999). Das IADS ist eine standardisierte Sammlung von auditiven emo­
+tionsinduzierenden Stimuli, die 111 Geräusche umfasst (z. B. Kichern,
+Beifall, Schrei).
+
+Musikstücke können mittels der
+Variation von Tonlage und Akkorden
+affektive Zustände auslösen.
+Das IADS, das auditive Pendant vom
+IAPS, umfasst 111 emotionsaus­
+lösende Geräusche.
+
+11.1.4 Velten-Aussagen
+
+Diese von Velten (1968) entwickelte Technik sieht vor, dass Vpn eine
+Reihe von selbstbezogenen Aussagen mehrmals laut lesen. Dabei sollen
+sie die in den Aussagen enthaltene Stimmung nachempfinden. Die Aus­
+sagen dienen zur Induktion einer traurigen (z. B. »Ich fühle mich im
+Moment ziemlich träge.«) und gehobenen Stimmung (z. B. »Ich bin froh
+und voller Übermut!«). Die vorgegebenen Beschreibungen der Gedan­
+keninhalte, der Gefühlslagen und der körperlichen Verfassungen sind
+jeweils typisch für die zu induzierende Emotion.
+
+Bei der Velten-Methode versetzen
+sich die Vpn in die Stimmungslage,
+die in den selbstbezogenen, von
+ihnen laut vorgelesenen Sätzen
+suggeriert wird.
+
+11
+
+188
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+11.1.5 Imagination und Erinnern eigener emotionaler
+
+Erlebnisse
+
+Bei der Imaginationsmethode
+­stellen sich Vpn fiktive emotions­
+auslösende Situationen vor. Bei der
+Erinnerungsmethode stellen sich
+Vpn autobiographische Situationen
+vor, die bei ihnen bestimmte Emo­
+tionen ausgelöst haben.
+
+Bei der Verwendung der Imaginationstechnik werden den Vpn in der
+Regel emotionsauslösende Situationsbeschreibungen in Form von
+S­ zenarien vorgelegt. Sie werden instruiert, sich möglichst anschaulich,
+detailliert und lebhaft vorzustellen, das beschriebene Ereignis per­
+sönlich zu erleben. Dieses Ereignis ist dabei in aller Regel ein fiktives.
+Vergleichbar zur Imaginationstechnik, werden die Vpn bei der Erinne­
+rungstechnik instruiert, sich an autobiographische Situationen zu erin­
+nern, in denen sie eine bestimmte Emotion erlebt haben. Diese Episode
+sollen sie dann möglichst bildhaft schriftlich wiedergeben.
+
+Beispiel
+Am folgenden Beispiel können Sie nachvollziehen,
+wie Ellsworth und Smith (1988, S. 277) Schuldgefühl durch das Erinnern einer autobiographischen
+Episode bei den Vpn induziert haben: »Versuchen
+Sie sich bitte an eine unangenehme emotionale
+Erfahrung aus einer vergangenen Situation zu
+­erinnern, für deren Geschehen Sie sich verantwortlich fühlten. Versuchen Sie, diese vergangene
+Situation so lebhaft wie möglich in Erinnerung zu
+rufen: Gehen Sie gedanklich zurück, und versu-
+
+chen Sie die Emotionen, die Sie erfahren haben,
+wieder zu erleben. Denken Sie daran, was in dieser
+Situation geschah, weshalb Sie sich verantwortlich
+fühlten und wie es sich angefühlt hat, sich in
+­dieser bestimmten Situation zu befinden…
+­Beschreiben Sie bitte kurz diese in der Vergangenheit liegende unangenehme Situation, in der Sie
+sich für das Geschehene verantwortlich fühlten.
+Was ist passiert? Weshalb fühlten Sie sich verantwortlich?«
+
+11
+11.1.6 Nachstellen des Gesichtsausdrucks
+Durch das Nachstellen von emo­
+tionstypischen Gesichtsausdrücken
+soll das damit einhergehende
+­Gefühl erzeugt oder intensiviert
+werden.
+
+Methoden der Emotionsinduktion nehmen naturgemäß Bezug auf
+­Theorien der Emotionsentstehung. Ein prominenter Ansatz ist die sog.
+»facial feedback«-Hypothese, die davon ausgeht, dass Emotionen
+durch die sensorischen Rückmeldung (Feedback) aus der Anspannung
+der entsprechenden Gesichtsmuskeln entstehen. Aufbauend auf der
+»facial feedback«-Hypothese werden hierbei Vpn angeleitet, ihre
+Gesichts­muskeln gezielt entsprechend der Instruktion zu bewegen, um
+einen entsprechenden Emotionsausdruck zu generieren. Im Allgemei­
+nen werden die Instruktionen zur Veränderungen der Mimik sehr un­
+spezifisch gehalten (»Ziehen Sie Ihre Mundwinkeln hoch« für einen
+freudigen Zustand), so dass die Manipulation des Gesichtsausdrucks
+für die Vpn nicht erkennbar ist. Manche Manipulationen sind sogar
+noch l­atenter: Die Vpn halten einen Stift mit den Lippen (Kontroll­
+gruppe) oder mit den Zähnen, ohne dass die Lippen den Stift berühren
+(»Lächeln«; sog »pen-method«; Strack et al., 1988; . Abb. 11.2). Dieses
+Verfahren wirkt sich auf das subjektive Erleben, aber auch auf peripher
+physiologische Kennwerte wie Herzfrequenz oder Hautleitfähigkeit
+aus.
+
+189
+11.1 · Methoden der Emotionsinduktion im Labor
+
+..Abb. 11.2 Die »pen-method«
+von Strack et al. (1988, Copyright
+© 1988 by the American Psychological Association. Reproduced with
+permission. The use of APA information does not imply endorsement
+by APA.)
+
+Exkurs
+Reproduktion empirischer Befunde
+Die Studie von Strack et al. (1988) ist kürzlich in
+die Kritik geraten, weil sich die empirischen Ergebnisse in einem groß angelegten Replikationsversuch nicht bestätigen ließen (Wagenmakers et al.,
+2016). Derartige fehlgeschlagene Replikationen
+sind Auslöser einer gegenwärtig intensiv geführten Diskussion um die Robustheit psychologischer
+Forschungsbefunde geworden (Open Science Collaboration, 2015). Warum schlagen Replikationen
+von »Klassikern« der Psychologie fehl? Dafür gibt
+es vermutlich mehrere Gründe. Zum einen dürfte
+die Publikationskultur in der Vergangenheit dazu
+geführt haben, dass empirische Studien, welche
+die Wirkung interessanter oder sogar aufsehenerregender experimenteller Manipulationen berichten, eher zur Publikation in Fachzeitschriften angenommen worden sind als solche, die weniger
+spektakuläre Wirkungen demonstrieren konnten
+(»publication bias«). Manche Phänomene in der
+Psychologie dürften aber auch von kulturellen
+
+und historischen Kontextfaktoren abhängen. Ein
+Cartoon, der vor 30 Jahren noch als witzig galt,
+wie in der Studie von Strack et al. (1988), ist es
+heute möglicherweise nicht mehr (Strack, 2016).
+Daher ist es unter Umständen nicht sinnvoll, den
+Versuch zu unternehmen, in einer identischen
+­Replikation alle Aspekte der Versuchsdurchführung so unverändert wie möglich zu lassen, anstatt zu versuchen, den konzeptuellen Kern einer
+experimentellen Manipulation zu replizieren (zum
+Vergleich identischer und konzeptueller Replika­
+tionen siehe Stroebe u. Strack, 2014). Ebenso
+­diskussionswürdig ist, inwieweit mit einer fehl­
+geschlagenen Replikation nur die betreffende
+­Studie oder der gesamte theoretische Rahmen, in
+diesem Fall die »facial feedback«-Hypothese, ins
+Wanken geraten. Diese Debatte ist derzeit im
+­vollen Gange und zum Zeitpunkt der Drucklegung
+dieses Buches noch nicht abgeschlossen.
+
+11.1.7 Experimentell hergestellte emotions­
+
+auslösende Ereignisse
+
+Insbesondere in der sozialpsychologischen Forschung werden emo­
+tionsauslösende Ereignisse meistens in Kombination mit einer »Cover
+Story« über den angeblichen Untersuchungszweck inszeniert. Weit ver­
+breitet ist z. B. eine fiktive Leistungsrückmeldung bei Intelligenztests. Je
+nachdem, ob Erfolg oder Misserfolg rückgemeldet wird (z. B. die Vpn
+sei wesentlich schlechter oder besser als der Durchschnitt), werden
+­positive oder negative Emotionen erzeugt. Freude lässt sich auch mit
+kleinen Geschenken (Notizblock, Stifte, Schokolade etc.) auslösen. Und
+die Überzeugung, man wird eine freie Rede vor einem Publikum halten,
+erzeugt zuverlässig Angst (zur Übersicht s. Brandstätter u. Otto, 2009).
+
+Im Labor können in Analogie zum
+Alltag ebenfalls Situationen her­
+gestellt werden, die einzelne
+­konkrete Emotionen auslösen.
+
+11
+
+190
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+Die im Folgenden dargestellte Studie von Neumann (2000) demon­
+striert anschaulich, wie man z. B. Schuld und Ärger im Labor erzeugen
+kann.
+Studie
+Neumann (2000)
+Neumann (2000) untersuchte in seinem Experiment die Rolle von Attributionen bei der Emo­
+tionsentstehung. Die Annahme war: Sollte ein
+­negatives Ereignis internal attribuiert (also auf die
+eigene Person bezogen) werden, entsteht eher
+Schuld. Sollte dagegen das Ereignis external, auf
+äußere Umstände und andere Menschen attribuiert werden, kommt es eher zu Ärger. Unter dem
+Vorwand eines Gedächtnistests sollten die Vpn
+eine Reihe von Sätzen generieren, die entweder
+selbstbezogen (»ICH schaue fern«) oder fremd­
+bezogen (»SIE schaut fern«) waren. Nach diesem
+prozeduralen Priming, das internale bzw. exter­
+nale Zuschreibungen bahnen sollte, wurden Vpn
+energisch aufgefordert, schnellstmöglich zwecks
+der Gedächtnisüberprüfung in ein zweites Labor
+
+11
+
+Velten-Aussagen und Musik sind
+v. a. zur Induktion von Stimmungen
+geeignet. Mit Filmsequenzen und
+Imaginationsverfahren lassen sich
+besonders gut distinkte Emotionen
+herstellen.
+
+zu gehen. Dort angekommen, fanden sie ein Türschild vor: »Stopp! Experiment. Bitte nicht ein­
+treten«. Als sie gemäß der vorigen Aufforderung
+dennoch eintraten, war nur der Lichtstrahl des
+Projektors in der Dunkelheit zu sehen und eine
+verärgerte Stimme zu hören: »Raus hier! Hast Du
+das Schild nicht gelesen? Du störst das Experiment. Warte draußen.« Die unmittelbare Reaktion
+der Vpn wurde beobachtet und die Emotion im
+Selbstbericht erfasst. Vpn aus der »selbstbezogenen« Bedingung attribuierten eher internal, entschuldigten sich mehr und gaben auch mehr
+Schuldgefühle an als Vpn, die einen Fremdbezug
+verfügbarer hatten. Sie attribuierten das Ereignis
+eher external und empfanden vergleichsweise
+mehr Ärger.
+
+Wie Sie sehen, können Sie auf viele Techniken zurückgreifen, wenn Sie
+Emotionen und Stimmungen im Labor erzeugen möchten. Jetzt fragen
+Sie sich sicherlich, welche Technik besonders wirksam ist oder wann
+welche Technik indiziert ist. Vielleicht konnten Sie schon feststellen,
+dass manche Verfahren eher geeignet sind, globale affektive Zustände
+bzw. Stimmungen hervorzurufen (Velten Aussagen, Musik). Filmaus­
+schnitte und Imaginationsverfahren dagegen sind eher nützlich, wenn
+spezifische Emotionen induziert werden sollen. Westermann et al.
+(1996) haben in einer Metaanalyse die Wirkung verschiedener Ver­
+fahren zur Induktion positiver und negativer Stimmungen gegenüber­
+gestellt. Kurz zusammengefasst, stellte man fest, dass negative Stimmung generell effektiver ausgelöst wird als positive Stimmung. Filme
+und die Imaginationsmethode erwiesen sich als besonders effiziente
+Verfahren und zwar insbesondere bei der Induktion positiver Stim­
+mungen. Lench et al. (2011) nahmen ebenfalls eine metaanalytische
+Auswertung von Methoden vor, die in 687 Studien eingesetzt wurden,
+um bei Erwachsenen spezifische Emotionen auszulösen. Insgesamt
+scheinen Bilder, gefolgt von Filmausschnitten, demnach zu den effek­
+tivsten Induktionsmethoden spezifischer Emotionen zu zählen. Gene­
+rell variiert die Effektivität der eingesetzten Methode mit der auszu­
+lösenden Emotion. Vor allem mit Bildern scheint man sehr zuverlässig
+Angst hervorrufen zu können, während Freude mit mehreren Metho­
+den (Filme, Bilder, Velten-Methode, Imagination) vergleichbar gut im
+Labor erzeugt werden kann.
+
+191
+11.2 · Messung von Emotionsreaktionen
+
+11.2
+
+Messung von Emotionsreaktionen
+
+Was glauben Sie: Ist Freude messbar? Oder Angst? Wie misst man über­
+haupt eine Emotion? Wie kann ich bestimmen, wie viel Trauer oder Ekel
+jemand empfindet? Frage ich die Person nach ihrem unmittelbaren Er­
+leben? Und wie zuverlässig ist eine solche subjektive Auskunft? Oder
+verlasse ich mich auf die Angaben einer (objektiven) physiologischen
+Messung: Wie stark wird der Lachmuskel angespannt oder welches
+­Gehirnareal verzeichnet die höchste Aktivität? Ehe ich aber einen Ge­
+genstand messen kann, muss ich ihn definieren in all seinen wichtigen
+Facetten. Aus den vorangehenden Kapiteln dürfte deutlich geworden
+sein, dass auch wenn das Konzept »Emotion« im Wesentlichen erfasst
+worden ist, eine einheitliche, konsensuale Definition noch in der Ferne
+liegt. Die vorhandene empirische Basis erlaubt kein sicheres Urteil dar­
+über, welche Komponenten notwendig und/oder hinreichend für das
+Auftreten einer Emotion sind. Einigkeit herrscht gegenwärtig darüber,
+dass man Emotionen als komplexe, multidimensionale Zustände be­
+trachten kann, die aus drei grundlegenden Komponenten (»Reaktions­
+trias«) bestehen, dem Verhalten, physiologischen Begleitzuständen und
+dem subjektiven Erleben.
+Folglich ist es bei der Darstellung konkreter Emotionsmaße not­
+wendig zu differenzieren, welche Emotionskomponente sie zu erfassen
+suchen. Demnach können Messinstrumente in drei Kategorien einge­
+teilt werden: Instrumente, die sich entweder am Verhalten (v. a. Aus­
+drucksverhalten), physiologischen Kennwerten oder am subjektiven
+Erleben orientieren. Das Wesentliche dabei ist die Gewissheit, dass ei­
+nerseits das gewählte Maß ein etabliertes, psychometrisch überprüftes
+Erfassungsinstrument und andererseits konsistent mit der die Fragestel­
+lung leitenden theoretischen Ausrichtung ist.
+
+Messinstrumente können je nachdem, welche Emotionskomponente
+sie erfassen, drei Ansatzpunkte
+haben: subjektives Erleben, physiologische Reaktionen und Verhalten
+(v. a. Mimik).
+
+11.2.1 Subjektives Erleben
+
+Eine zumindest augenscheinlich nahe liegende Möglichkeit, Emotionen
+zu erfassen, besteht darin, die Menschen nach ihrem emotionalen Erle­
+ben zu fragen. Wer könnte schließlich besser Auskunft über das eigene
+Emotionserleben geben? Leider gestaltet sich auch dieser Ansatz biswei­
+len komplizierter, wenn Fragen nach den Anforderungen an Gütekrite­
+rien oder dem theoretischen Ansatz der Messung aufgeworfen werden.
+Zur Erfassung des subjektiven Erlebens von Emotionen werden in
+aller Regel Fragebogenverfahren in Form von standardisierten Skalen
+verwendet. Den Vpn wird eine Reihe von mehrfach gestuften Items, mit
+welchen die verschiedenen Aspekte einer Emotion erfasst werden sol­
+len, vorgelegt und aus den Antworten der Vpn ein Gesamtwert abgelei­
+tet, der mit existierenden Normwerten verglichen wird.
+Das subjektive Erleben einer Emotion (das Gefühl) kann im Hin­
+blick auf seine Intensität, seine Dauer und die Häufigkeit seines Auf­
+tretens in einem erfragten Zeitraum beschrieben werden. Während die
+Intensität sowohl retrospektiv (»Wie sehr haben Sie sich zum Zeitpunkt
+X geekelt?«) als auch aktuell (»Wie sehr freuen Sie sich in diesem Au­
+genblick?«) erfasst werden kann, werden Dauer und Häufigkeit in aller
+Regel retrospektiv festgestellt.
+
+Das subjektive Erleben wird in aller
+Regel mithilfe von Fragebogen­
+verfahren im Selbstbericht erfasst.
+
+Intensität, Dauer und Häufigkeit des
+subjektiven Erlebens können erfasst
+werden.
+
+11
+
+192
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+Maße, die aktuell erlebte Emotionen
+erfassen, sind valider als retrospek­
+tive und auf hypothetischen Vor­
+stellungen basierende Maße.
+
+Die Tendenz zur sozialen Erwünschtheit und Alexithymie oder Emotional Awareness wirken sich ebenfalls
+negativ auf die Validität der Selbstberichtsmaße aus.
+
+11
+
+Messverfahren können auch danach
+kategorisiert werden, ob sie sich
+nach dem dimensionalen oder dem
+kategorialen Ansatz zur Emotionsstruktur richten.
+
+Es lässt sich festhalten, dass Selbstberichtsmaße, die an unmittelbar
+erlebte, aktuelle Emotionszustände anknüpfen (sog. Online-Maße), va­
+lider sind als solche, die sich auf das eher in der Vergangenheit liegende
+Emotionserleben beziehen (retrospektive Maße). Letztere sind der
+­Gefahr von Gedächtnisverzerrungen und Rekonstruktionsfehlern aus­
+gesetzt (7 Abschn. 15.2.3 und die Studie von Robinson et al., 1998). Auch
+Selbstberichtsmaße, die auf Einschätzungen basieren, wie Personen sich
+in einer hypothetischen Situation oder in Zukunft fühlen würden, sind
+weniger valide als Maße, die unmittelbar erlebte Emotionen erfassen, da
+sie ebenfalls anfällig für konstruktionsbasierte Fehler sind (7 Abschn.
+15.2.3).
+Darüber hinaus können sich interindividuelle Faktoren wie die
+­Tendenz zur sozialen Erwünschtheit und Alexithymie oder Emotional
+Awareness auch bei Online-Maßen negativ auf die Validität der Selbst­
+berichtsmaße auswirken. So kann nicht ausgeschlossen werden, dass
+Personen mit einer starken Tendenz zur sozialen Erwünschtheit über
+negative emotionale Zustände mit großer Wahrscheinlichkeit eher ver­
+zerrt oder erwartungskonform berichten werden. Die Fähigkeit, den
+eigenen emotionalen Zustand wahrnehmen und zuordnen zu können,
+ist ebenfalls eine wichtige Voraussetzung, um eine valide Auskunft über
+die Gefühlslage einer Person zu bekommen. Alexithyme Menschen
+­reagieren zwar auf emotionsauslösende Reize, haben aber Schwierig­
+keiten, ihre Gefühle hinreichend wahrzunehmen und beschreiben zu
+können.
+Sie haben bereits gelernt, dass sich an der Frage der grundlegenden
+Struktur einer Emotionserfahrung in der Emotionsforschung die
+­Geister scheiden. Die Verfechter des kategorialen Ansatzes vertreten die
+Ansicht, dass es eine Anzahl an bestimmten, voneinander trennbaren
+Zuständen gibt, welche nicht in weitere Kategorien unterteilt oder auf
+weitere Kategorien reduziert werden können. Gemeint sind damit ein­
+zelne spezifische Emotionen oder Basisemotionen, wie z. B. Freude,
+Trauer oder Ärger. Dimensionale Ansätze dagegen basieren auf der
+­Annahme, dass allen Emotionen wenige elementare Dimensionen zu­
+grunde liegen. Dabei geht man weitgehend übereinstimmend von den
+Dimensionen angenehm, positiv – unangenehm, negativ (Valenz) und
+niedrig erregend – hoch erregend (Erregung) aus. Auch andere Dimen­
+sionen wie Dominanz (s. u.) werden berichtet.
+Diese theoretische Kontroverse findet sich selbstverständlich auch
+in unterschiedlichen Emotionsmaßen wieder. Im Folgenden werden
+Messverfahren vorgestellt, denen entweder der dimensionale oder der
+kategoriale Ansatz zur Emotionsstruktur zugrunde liegt.
+
+Dimensionaler Ansatz: Erfassung allgemeiner
+affektiver Zustände
+Im Rahmen des dimensionalen Ansatzes kann beispielsweise Angst als
+negativ (Valenz) und hoch aktivierend (Erregung) beschrieben werden.
+Trauer ist ebenfalls negativ auf der Valenz – jedoch niedrig aktivierend
+auf der Erregungsdimension. Freude dagegen wird dimensional als
+­positiv und hoch aktivierend zugeordnet. Die Messinstrumente des
+­dimensionalen Ansatzes zielen im Einklang mit den vorangegangenen
+Ausführungen auf die Erfassung allgemeiner affektiver Zustände ab.
+
+193
+11.2 · Messung von Emotionsreaktionen
+
+Positive and Negative Affective Schedule Als Beispiel dafür sei das »Po­
+sitive and Negative Affective Schedule« (PANAS; Watson et al., 1988)
+erwähnt. Das PANAS erfasst zwei voneinander unabhängige Dimen­
+sionen affektiven Erlebens: positiven (PA) und negativen Affekt (NA).
+Positiver Affekt gibt wieder, wie aktiv, aufmerksam und enthusiastisch
+jemand ist. Hohe PA-Werte sind mit Energie und freudiger Erregung,
+niedrige mit Lethargie und Traurigkeit assoziiert. Negativer Affekt ist
+ein negativer Zustand, gekennzeichnet durch Anspannung und Nervo­
+sität. Hohe NA-Werte deuten auf Angst und Gereiztheit hin, niedrige
+auf Ruhe und Ausgeglichenheit. Das Instrument enthält zehn Adjektive,
+die jeweils negative und positive affektive Zustände (feindselig, nervös,
+bekümmert … vs. interessiert, begeistert, enthusiastisch …) umschrei­
+ben. Die Versuchspersonen können im Hinblick auf diese 20 Adjektive
+angeben, wie intensiv oder wie häufig sie die betreffenden affektiven
+Zustände erleben. Das PANAS kann sowohl den aktuellen affektiven
+Zustand (»state«: »Wie fühlst Du Dich im Moment?) als auch den habi­
+tuellen oder dispositionalen Zustand (»trait«: »Wie fühlst Du Dich im
+Allgemeinen?«) erfassen. Je nach Untersuchungsziel sind weitere zeit­
+liche Vorgaben möglich: »Wie hast Du Dich heute/in den letzten Tagen/
+Wochen/im letzten Jahr … gefühlt?« Die aktuellste deutsche Version des
+PANAS stammt von Breyer und Bluemke (2016).
+
+In PANAS sind die Dimensionen
+positiver und negativer Affekt durch
+je zehn Adjektive dargestellt, die
+von den Vpn hinsichtlich der Inten­
+sität der erlebten Stimmungs­
+zustände eingeschätzt werden.
+
+Semantisches Differential Das »Semantische Differential« (Osgood et
+
+Das Semantische Differential erfasst
+über die Einschätzungen auf den
+Dimensionen Valenz, Erregung
+und Dominanz die konnotative
+­Bedeutung eines Sachverhalts oder
+Begriffs.
+
+Self-Assessment Manikin Mit dem »Self-Assessment Manikin« (s. Brad­
+ley u. Lang, 1994) werden die Dimensionen affektiver Reaktionen erfasst:
+Valenz, Erregung und Dominanz. Ein Vorteil des Verfahrens besteht
+darin, dass es sprachfrei und so unabhängig von kulturellem Hinter­
+grund, Alter oder Bildung ist. Es besteht aus drei Ratingskalen, die j­ eweils
+die drei Dimensionen bildhaft darstellen. Die einzelnen Ratingstufen
+sind durch Figuren repräsentiert. So lassen sich affektive Reaktion auf
+eine Vielzahl von Stimuli dimensional einordnen (. Abb. 11.3).
+
+Das sprachfreie Verfahren SAM
+ordnet anhand bildhaft dargestellter
+Dimensionen Valenz, Erregung und
+Dominanz affektive Reaktionen ein.
+
+al., 1957) erfasst die konnotative Bedeutung von Sachverhalten oder
+Begriffen. Die Vpn werden eher indirekt befragt, indem sie angeben
+sollen, ob und wie sehr sie einen Begriff (z. B. »Krieg«) mit bestimmten
+Eigenschaften assoziieren. Dazu bearbeiten sie eine Reihe von Adjektiv­
+paaren, mit denen die Dimensionen Valenz (angenehm – unangenehm),
+Erregung (erregend – beruhigend) und Dominanz (stark – schwach)
+abgebildet werden. Beispiele für solche Paare sind: langsam-schnell,
+lebhaft-träge, freundlich-boshaft, angenehm-unangenehm. Die drei
+­Dimensionen liefern somit eine erschöpfende Beschreibung der emo­
+tionalen Reaktion auf die vorgegebenen Stimuli.
+
+Kategorialer Ansatz: Erfassung distinkter
+­Emotionskategorien
+Differential Emotions Scale Andere Maße, wie z. B. die »Differential
+Emotions Scale« (DES; Izard et al., 1974; . Tab. 11.2), sind mit dem Ziel
+
+konstruiert worden, spezifische Emotionen bzw. distinkte Emotions­
+kategorien zu erfassen. Als zuverlässig voneinander unterscheidbare
+Kategorien bzw. emotionale Qualitäten haben sich Traurigkeit, Angst,
+Ärger, Abneigung, Freude, Zuneigung, Unruhe, Scham und Überra­
+schung erwiesen. Die DES schließt zehn weitgefasste Emotionskatego­
+
+Mit der DES können zehn distinkte
+Emotionskategorien wie etwa
+Angst, Ärger oder Freude erfasst
+werden.
+
+11
+
+194
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+traurig
+
+fröhlich
+
+ruhig
+
+aktiv
+
+unabhängig
+
+abhängig
+..Abb. 11.3 Sprachfreies Selbstbeurteilungsverfahren zur Erfassung des Emo­
+tionserlebens auf den drei Gefühlsdimensionen »affektive Valenz«, »Erregung« und
+»Dominanz« (aus Schifferstein, Talke u. Oudshoorn, 2011)
+
+11
+
+rien ein. Jede Emotionskategorie ist mit drei Items bzw. repräsentativen
+Adjektiven dargestellt. So wird Zorn z. B. mit Adjektiven »aufgebracht«,
+»zornig«, und »wütend« in der Skala variiert. Die Vpn geben für jedes
+Wort auf einer fünfstufigen Skala (von 1 = »überhaupt nicht« bis 5 =
+»sehr stark«) an, wie stark sie sich so zu einem gegebenen Zeitpunkt
+gefühlt haben. Im Nachhinein werden für jede der zehn distinkten
+Emotionskategorien auf Basis der drei Adjektive Mittelwerte gebildet.
+Der Zeitpunkt, auf den sich das Emotionserleben bezieht, kann je nach
+Untersuchungsabsicht variiert werden: Es kann nach allgemeinem Er­
+leben, nach aktuellem Erleben sowie zur Häufigkeit des Erlebens zu
+einem bestimmten Zeitraum gefragt werden.
+
+..Tab. 11.2 Zehn Emotionskategorien mit jeweils drei repräsentierenden Emotionswörtern der Differential Emotions Scale (adaptiert nach Izard et al., 1974)
+Interesse
+
+aufmerksam, konzentriert, wach
+
+Freude
+
+erfreut, glücklich, froh
+
+Kummer (Leid)
+
+niedergeschlagen, traurig, mutig
+
+Zorn
+
+aufgebracht, zornig, wütend
+
+Furcht
+
+sich fürchtend, bange, ängstlich
+
+Schuldgefühl
+
+reuig, schuldig, tadelnswert
+
+Ekel
+
+angeekelt, Abscheu, Widerwille
+
+Geringschätzung
+
+geringschätzig, spöttisch, verachtungsvoll
+
+Überraschung
+
+überrascht, erstaunt, verblüfft
+
+Scham/Schüchternheit
+
+schüchtern, scheu, zurückhaltend
+
+195
+11.2 · Messung von Emotionsreaktionen
+
+11.2.2 Verhaltensmaße: Ausdrucksverhalten
+
+Ausdruckspsychologische Methoden der Emotionspsychologie schlie­
+ßen Verfahren ein, welche die nonverbalen Anteile der expressiven
+Komponente des Emotionssyndroms erfassen. Zum expressiven bzw.
+Ausdrucksverhalten zählen der mimische und der stimmliche Aus­
+druck sowie Gestik und Körperhaltung. Die letzten zwei Verhaltens­
+maße sind eher selten Gegenstand emotionspsychologischer Unter­
+suchungen. Daher liegt der Schwerpunkt des Unterkapitels auf dem
+intensiv untersuchten mimischen Ausdruck.
+
+Mit stimmlichem und mimischem
+Ausdruck können nonverbale
+­Anteile der expressiven Kompo­
+nente des Emotionssyndroms
+­erfasst werden.
+
+Stimmlicher Ausdruck
+Im Alltag hören wir regelrecht heraus, ob jemand verängstigt, traurig
+oder gar wütend ist. Wissenschaftliche Studien untersuchen die akusti­
+sche Wellenform der Sprache und überprüfen, ob einzelne akustische
+Merkmale des Gesprochenen wie etwa »voice amplitude« (z. B. Laut­
+stärke) oder Tonhöhe/Stimmlage mit dem emotionalen Zustand der
+sprechenden Person einhergehen. Solche Merkmale scheinen v. a. die
+Dimension der emotionalen Erregung zu reflektieren, wobei höhere
+Stimmlage mit höherer Erregung zusammenhängt (Scherer et al., 1991).
+
+Lautstärke oder Tonhöhe des
+­Sprechers erlauben Rückschlüsse
+auf seinen affektiven Zustand.
+
+Mimische Ausdrucksbewegungen
+Es gibt zwei Verfahrensklassen zur objektiven Messung des mimischen
+Ausdrucks, die rege Anwendung in der Forschung finden: standar­
+disierte Auswertung von aufgezeichneten mimischen Ausdrucksver­
+änderungen (»facial action coding system«) und die Registrierung der
+Gesichtsmuskelaktivität (Elektromyographie).
+Das »Facial Action Coding System«
+(FACS; Ekman u. Friesen, 1978) ist ein objektives Kodierungsverfahren
+zur Beschreibung von sichtbaren Gesichtsausdrücken. »Objektiv« be­
+deutet in diesem Zusammenhang, dass trainierte Beurteiler sichtbare
+muskuläre Aktivität lediglich beschreiben, ohne diese in irgendeiner
+Weise als »emotional« zu interpretieren. Das Verfahren unterscheidet
+44 einzelne kleinste, noch erkennbare Muskelbewegungen im Gesicht,
+auch »Aktionseinheiten« genannt (»action units«, AUs). Heben der Au­
+genbrauen, Stirnrunzeln und Zusammenpressen der Lippen sind einige
+Beispiele dieser Beobachtungseinheiten. Erfasst werden die Häufigkeit
+des Auftretens sowie alle Kombinationen der Aktionseinheiten. Darü­
+ber hinaus können auch deren Ausprägungsintensität und zeitlicher
+Verlauf kodiert werden. Als Grundlage hierfür können sowohl Fotos als
+auch Filmaufnahmen von Gesichtern dienen. Die in einer vorgegebe­
+nen Zeit erfassten AUs werden dann mit den für einzelne Emotionen
+typischen Mustern verglichen (. Abb. 11.4).
+
+Facial Action Coding System
+
+Elektromyographie Die Elektromyographie (EMG) ist eine elektro­
+physiologische Methode, bei der mithilfe von auf dem Gesicht gezielt
+platzierten Elektroden die elektrische Aktivität von kontrahierten Ge­
+sichtsmuskeln gemessen werden kann. So kann mimisches Verhalten
+direkt gemessen werden. Sowohl die beobachtbare und die nicht beob­
+achtbare als auch die spontane und willkürliche Mimik kann sehr genau
+in einer EMG-Messung erfasst werden. Elektromyographische Aktivität
+
+Der mimische Ausdruck kann mit­
+hilfe von FACS objektiv erfasst
+werden. FACS erlaubt eine standardisierte Auswertung von aufgezeichneten mimischen Ausdrucksveränderungen.
+
+11
+
+196
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+11
+
+..Abb. 11.4 Darstellung der Gesichtsmuskulatur (aus Zilles u. Tillmann, 2010).
+Die Anatomie der Mimik stellt den Ausgangspunkt für die Definition der Aktionseinheiten des FACS dar
+
+Elektromyographie (EMG) erlaubt
+ebenfalls eine objektive Messung
+des mimischen Ausdrucks, indem
+die Aktivität der am Ausdruck
+­bestimmter Emotionen beteiligten
+Gesichtsmuskeln registriert wird.
+
+kann widerspiegeln, wie intensiv eine affektive mimische Reaktion, die
+mit bloßem Auge nicht sichtbar ist, auf emotionsauslösende Reize aus­
+fällt.
+Die häufigsten EMG-Ableitungen betreffen die Muskelgruppen
+Corrugator supercilii (Stirn runzeln) und Zygomatikus major (anheben
+der Mundwinkel, lächeln), die zwischen positiven und negativen affek­
+tiven Zuständen zu differenzieren scheinen.
+So kann man mit der EMG-Methode u. a. ein echtes Lächeln, das
+auch Duchenne-Lächeln genannt wird und sowohl den Zygomatikus
+major als auch den Orbicularis oculi (Augenringmuskel) involviert, von
+einem unechten, strategisch eingesetzten Lächeln, das nur den Zygoma­
+tikus major involviert, unterscheiden.
+
+Exkurs
+Guillaume-Benjamin de Boulogne
+Guillaume-Benjamin de Boulogne (1806–1875)
+war ein französischer Physiologe, der mit elektrischem Strom Kontraktionen von verschiedenen
+Gesichtsmuskeln hervorrief und die so gewonnenen Gesichtsausdrücke fotografierte, um den
+
+­Mechanismen der menschlichen Physiognomie
+auf die Spur zu kommen. Er zeigte, dass ein echtes
+Lächeln die Kontraktion des Zygomatikus major
+(Lächelmuskel) und des Orbicularis oculi, der die
+Lachfalten produziert, einbezieht.
+
+197
+11.2 · Messung von Emotionsreaktionen
+
+11.2.3 Physiologische Maße
+
+Autonomes Nervensystem (ANS)
+Das autonome Nervensystem (ANS) hat in der Emotionsforschung viel
+Beachtung erfahren. Das System bildet die antagonistischen Aktivitäten
+des Organismus ab: Den mit Aktivierung verbundenen Sympathikus
+und den mit Entspannung einhergehenden Parasympathikus. Auto­
+nome Indizes wie Blutdruck, Herzrate und Hautwiderstand stellen
+­typische und am häufigsten gebrauchte Maße dar. Welche Maße An­
+wendung finden, variiert in Abhängigkeit davon, ob sie in erster Linie
+die sympathische (z. B. Hautwiderstand), parasympathische (z. B. Herz­
+ratenvariabilität) oder beide Aktivitäten (z. B. Herzrate) erfassen kön­
+nen. William James (1884) ging als einer der ersten Psychologen von der
+Annahme aus, dass den unterschiedlichen emotionalen Zuständen
+(z. B. Angst, Freude, Wut) ein eigens auf sie abgestimmtes, spezifisches
+Muster der autonomen Aktivität zugrunde liegt (Wut zeichnet sich so
+z. B. durch erhöhte Muskelanspannung, erhöhten diastolischen Blut­
+druck, vermehrte elektrodermale Aktivität und erhöhte Herzrate aus).
+Bis heute ist diese Annahme vielfach mit unterschiedlichen, sich wider­
+sprechenden Ergebnissen überprüft worden und ist nach wie vor unter
+Forschern umstritten. Die Gegenposition vertritt die Ansicht, dass
+ANS-Muster eher mit einzelnen Emotionsdimensionen, wie Valenz
+oder Erregung, als mit einzelnen Emotionen zusammenhängen (Mauss
+u. Robinson, 2009).
+
+Autonome Indizes wie Blutdruck,
+Herzrate und Hautwiderstand
+­stellen typische und am häufigsten
+gebrauchte Maße der Emotions­
+forschung dar.
+
+Zentrales Nervensystem (ZNS)
+Viele Forscher vertreten den Standpunkt, dass physiologische Korrelate
+von einzelnen Emotionen eher direkt im Gehirn als in peripheren phy­
+siologischen Maßen zu finden sind. Die Methoden der Wahl sind zum
+einen das älteste ZNS-Messverfahren, die Elektroenzephalographie,
+und zum anderen die Neurobildgebung.
+Elektroenzephalographie Mit der Elektroenzephalographie wird die
+elektrische Aktivität des Gehirns gemessen und graphisch in einem
+Elektroenzephalogramm (EEG) abgebildet. Zu diesem Zweck werden
+Elektroden auf der Kopfoberfläche platziert, die die elektrische Aktivität
+der Neurone aus den darunterliegenden Hirnarealen registrieren. Dem
+Verfahren wird ausgezeichnete zeitliche Auflösung, aber eine eher be­
+scheidene räumliche Auflösung bescheinigt. Mit anderen Worten, der
+letzte Aspekt erlaubt Aufschluss über die Aktivität eher größerer Hirn­
+regionen (z. B. frontaler, okzipitaler, parietaler oder temporaler Lappen)
+und weniger über die Reihenfolge der Verarbeitungsschritte. Was den
+Zeitaspekt betrifft, so ist es möglich, die Aktivität dieser Regionen mit
+der Darbietung von Emotionsstimuli zeitlich zu verbinden. Insbeson­
+dere in der Emotionsforschung sind neben der Messung der spontanen
+hirnelektrischen Aktivität die evozierten oder ereignisbezogenen Po­
+tenziale (ERPs) interessant.
+Neurobildgebung Mit dem Einsatz bildgebender Verfahren wie fMRI
+(funktionelle Magnetresonanztomographie) oder PET (PositronenEmissions-Tomographie) kann die Funktion einzelner Hirnareale un­
+tersucht werden. Sie können im Vergleich zum EEG die Aktivität in
+
+Mithilfe von Elektroenzephalographie und Neurobildgebung können
+physiologische Korrelate von
+­Emotionen untersucht werden.
+
+11
+
+198
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+weitaus spezifischeren Hirnregionen verorten. Aus diesem Grund ist
+behauptet worden, dass sie auch deshalb geeignet sind, Emotionsspezi­
+fität im Gehirn zu identifizieren. Beide Verfahren basieren auf der
+­Annahme, dass ein stärkeres Signal eine größere Blutzufuhr zu einer
+bestimmten Hirnregion bedeutet, was wiederum ein Hinweis auf eine
+erhöhte Aktivität in dieser ist.
+
+Schreckreflex
+
+11
+
+Der Schreckreflex steht in einem
+engen Zusammenhang mit der
+Valenzdimension von Emotionen.
+Als Maß zur Erfassung einzelner
+distinkter Emotionen ist er unge­
+eignet.
+
+Der Schreckreflex ist eine unwillkürliche Reaktion auf plötzliche, inten­
+sive Reize (z. B. laute Geräusche oder Lichtblitze). Er tritt mit einer zeit­
+lichen Verzögerung von 30–50 ms (Latenzzeit) ein und manifestiert sich
+mit einer Lidschlussreaktion sowie einer Anspannung des Nackens und
+der Rückenmuskulatur. Da der Lidschluss (blinzeln) die zuverlässigste
+motorische Komponente des Schreckreflexes ist, wird seine Ausprägung
+zur Bestimmung der Schreckreaktionsintensität herangezogen. Zu die­
+sem Zweck werden unter dem unteren Augenlid (am M. orbicularis
+oculi) Elektroden platziert und mit einer elektromyographischen Mes­
+sung (EMG) die Muskelaktivität registriert. Der Schreckreflex erfüllt
+eine Schutzfunktion: Der Körper und insbesondere das Auge sollen vor
+Verletzungen geschützt werden.
+Inwiefern ist der Schreckreflex als Emotionsmaß brauchbar? Emoti­
+onen können die Ausprägung des Schreckreflexes modulieren: Posi­tive
+Emotionen gehen mit einem verminderten Schreckreflex einher, wäh­
+rend negative Emotionen ihn intensivieren. Weshalb? Peter Lang (1995)
+vertritt hier die Ansicht, dass negative Emotionen das Vermeidungssys­
+tem aktivieren und dies seinerseits defensive Verhaltens­tendenzen, wie
+Verteidigung und Flucht (und den Schreckreflex), im Vergleich zu emo­
+tional neutralen Zuständen wahrscheinlicher macht. Das mit positiven
+Emotionen assoziierte Annäherungssystem hemmt solche defensiven
+Tendenzen und sollte im Vergleich zu neutralen Zuständen zu einer ver­
+ringerten Schreckreaktion führen. Die Behauptung konnte in zahlrei­
+chen Untersuchungen untermauert werden (Lang, 1995). So wurde u. a.
+demonstriert, dass Menschen mit Angststörungen auf phobische Reize
+mit einem entsprechend stärker ausgeprägten Schreckreflex als andere
+Menschen reagieren (s. Birbaumer u. Öhman, 1993).
+Mit der Lektüre dieses Kapitels konnten Sie feststellen, dass den
+Emotionsforschern eine Fülle unterschiedlicher Methoden zur Verfü­
+gung steht, wenn sie den Gegenstand Emotion untersuchen. Wenn sie
+Emotionen bei Menschen mithilfe von Filmen, Bildern, Musik, Erinne­
+rungen usw. experimentell auslösen oder die Erfahrung einer Emotion
+in messbare Einheit übersetzen wollen, indem sie Selbstberichte, phy­
+siologische oder Verhaltensmaße anwenden, steht immer die Grund­
+überlegung im Vordergrund: Was genau ist das Untersuchungsziel und
+welche theoretische Tradition leitet die vorliegende Fragestellung?
+
+?? Kontrollfrage
+1. Stellen Sie sich vor, Sie möchten untersuchen,
+wie sich Angehörige einer kollektivistischen
+von den Angehörigen einer individualistischen Kultur im Ausdruck von Stolz und
+Scham voneinander unterscheiden. Greifen
+
+Sie auf vorgestellte Methoden zur Induktion
+und Erfassung von Emotionen bei der Planung
+Ihrer Untersuchung zurück. Begründen Sie
+Ihre Methodenauswahl!
+
+199
+Literatur
+
+Weiterführende Literatu
+
+Coan, J. A., & Allen, J. J. B. (2007). Handbook of Emotion Elicitation and Assessment.
+New York: Oxford University Press.
+
+Literatur
+Ax, A. F. (1953). Physiological differentiation between fear and anger in humans.
+Psychosomatic Medicine, 15, 433–442.
+Birbaumer, N., & Öhman, A. (Eds.). (1993). The Structure of Emotion. Toronto: Hogrefe u.
+Huber.
+Bradley, M. M., & Lang, P. J. (1994). Measuring emotion: The self-assessment manikin
+and the semantic differential. Journal of Behavior Therapy and Experimental
+­Psychiatry, 25, 49–59.
+Bradley, M. M., & Lang, P. J. (1999). International affective digitized sounds (IADS):
+­Stimuli, instruction manual and affective ratings (Tech. Rep. No. B-2). Gainesville:
+University of Florida.
+Brandstätter, V., & Otto, J. (2009). Handbuch der Allgemeinen Psychologie: Motivation
+und Emotion. Göttingen: Hogrefe.
+Breyer, B., & Bluemke, M. (2016). Deutsche Version der Positive and Negative Affect
+Schedule PANAS (GESIS Panel). Zusammenstellung sozialwissenschaftlicher Items
+und Skalen. doi:10.6102/zis242
+Cohn, J. F., Ambadar, Z., & Ekman, P. (2007). Observer-based measurement of facial
+expression with the Facial Action Coding System. In J. A. Coan & J. J. B. Allen
+(Eds.), The handbook of emotion elicitation and assessment (pp. 203-221).
+New York: Oxford University Press.
+Ekman, P., & Friesen, W. V. (1978). Manual for facial action coding system. Palo Alto:
+Consulting Psychologists Press.
+Ellsworth, P. C., & Smith, C. A. (1988). From appraisal to emotion: Differences among
+unpleasant feelings. Motivation and Emotion, 12, 271–302.
+Fredrickson, B. L., & Branigan, C. (2005). Positive emotions broaden the scope of
+attention and thought-action repertoires. Cognition and Emotion, 19, 313–332.
+Gross, J., & Levenson, R. W. (1995). Emotion elicitation using film. Cognition and Emotion, 9, 87–108.
+Izard, C. E., Dougherty, F. E., Bloxom, B. M., & Kotsch, N. E. (1974). The differential emotion scale: A method of measuring the meaning of subjective experience of discrete
+emotions. Nashville, TN: Vanderbilt University.
+James, W. (1884). What is an emotion? Mind, 9, 188–205.
+Lang, P. J. (1980). Behavioral treatment and bio-behavioral assessment: computer
+applications. In J. B. Sidowski, J. H. Johnson, & T. A. Williams (Eds.), Technology in
+mental health care delivery systems (119–137). Norwood, NJ: Ablex.
+Lang, P. J. (1995). The emotion probe: Studies of motivation and attention. American
+Psychologist, 50, 371–385.
+Lang, P. J., Bradley, M. M., & Cuthbert, B. N. (2008). International affective picture system
+(IAPS): Affective ratings of pictures and instruction manual (Tech. Rep. No. A-8).
+Gainesville: University of Florida.
+Lench, H. C., Flores, S. A., & Bench, S. W. (2011). Discrete emotions predict changes in
+cognition, judgment, experience, behavior, and physiology: A meta-analysis of
+experimental emotion elicitations. Psychological Bulletin, 137, 834–855.
+Mauss, I. B., & Robinson, M. D. (2009). Measures of emotion: A review. Cognition and
+Emotion, 23, 209–237.
+Neumann, R. (2000). The causal influences of attributions on emotions: A procedural
+priming approach. Psychological Science, 11, 179–182.
+Open Science Collaboration (2015). Estimating the reproducibility of psychological
+science. Science, 349(6251), aac4716.
+Osgood, C. E., Suci, G. J., & Tannenbaum, P. H. (1957). The measurement of meaning.
+Urbana: University of Illinois Press.
+Philippot, P. (1993). Inducing and assessing differentiated emotion-feeling states in
+the laboratory. Cognition and Emotion, 7, 171–193.
+Robinson, M. D., Johnson, J., & Shields, S. (1998). The gender heuristic and the database: Factors affecting the perception of gender-related differences in the expe­
+rience and display of emotions. Basic and Applied Social Psychology, 20, 206–219.
+
+77Weiterführende Literatur
+
+11
+
+200
+
+11
+
+Kapitel 11 · Emotionspsychologische ­Forschungsmethoden
+
+Schaefer, A., Nils, F., Sanchez, X., & Philippot, P. (2010). Assessing the effectiveness of a
+large database of emotion-eliciting films: A new tool for emotion researchers.
+Cognition and Emotion, 24(7), 1153–1172. Stimuli database: http://nemo.psp.ucl.
+ac.be/FilmStim/
+Scherer, K. R., Bance, R., Wallbott, H. G., & Goldbeck, T. (1991). Vocal cues in emotion
+encoding and decoding. Motivation and Emotion, 15, 123–148.
+Schifferstein, H. N. J., Talke, K. S. S., & Oudshoorn, D.-J. (2011). Can Ambient Scent
+Enhance the Nightlife Experience? Chemosensory Perception, 4(1), 55–64.
+Schmidt-Atzert, L., Peper, M., & Stemmler, G. (2014). Emotionspsychologie (2. Aufl.).
+Stuttgart: Kohlhammer.
+Strack, F. (2016). Reflection on the Smiling Registered Replication Report. Perspectives
+on Psychological Sciences, 11(6), 929–930.
+Strack, F., Martin, L. L., & Stepper, S. (1988). Inhibiting and facilitating conditions of the
+human smile: A nonobtrusive test of the facial feedback hypothesis. Journal of
+Personality and Social Psychology, 54, 768–777.
+Stroebe, W., & Strack, F. (2014). The alleged crisis and the illusion of exact replication.
+Perspectives on Psychological Sciences, 9(1), 59–71.
+Velten, E. (1968). A laboratory task for induction of mood states. Behavior, Research
+and Therapy, 6, 473–482.
+Wagenmakers, E. J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., &
+Bulnes, L. C. (2016). Registered Replication Report: Strack, Martin, & Stepper
+(1988). Perspectives on Psychological Science, 1, 12.
+Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and validation of brief
+measures of positive and negative affect: The PANAS scales. Journal of Personality
+and Social Psychology, 54, 1063–1070.
+Westermann, R., Spies, K., Stahl, G., & Hesse, A. (1996). Relative effectiveness and
+validity of mood induction procedures: A meta-analysis. European Journal of
+Social Psychology, 26(4), 557–580.
+Zilles, K., & Tillmann, B. (2010). Anatomie. Heidelberg: Springer.
+
+

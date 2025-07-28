@@ -1,0 +1,1922 @@
+Multisensory Design:
+Reaching Out to Touch
+the Consumer
+Charles Spence
+University of Oxford, UK
+
+Alberto Gallace
+University of Milano-Bicocca, Italy
+
+ABSTRACT
+Touch plays an important, if often underacknowledged, role in our
+evaluation/appreciation of many different products. It is unsurprising, therefore, that there has been such a recent growth of interest in
+“tactile branding” and tactile marketing. This article reviews the evidence from the fields of marketing, psychology, and cognitive neuroscience, demonstrating just how important the feel of a product, not
+to mention the feel of its packaging, can be in determining people’s
+overall product evaluation. Problems for tactile design associated
+with the growth of the aging population, and the growth of Internetbased shopping, are highlighted. The critical role that touch can play
+in multisensory product design, appreciation, and marketing is also
+discussed, as is the increasingly frequent use by marketers of synesthetic correspondences to evoke tactile sensations via the visual and
+auditory modalities. We put forward the argument that tactile stimulation may influence multisensory product evaluation by means of
+affective ventriloquism: Our suggestion is that the hedonic attributes
+of a product perceived via one modality (such as touch) can “pull” (or
+bias) a person’s estimates of the quality and pleasantness of the product derived from other sensory modalities into alignment, and by so
+doing, modulate a person’s overall (multisensory) product experience.
+What is more, powerful mathematical modeling approaches now exist
+to predict the magnitude of this kind of intersensory (or crossmodal)
+
+Psychology & Marketing, Vol. 28(3): 267–308 (March 2011)
+View this article online at wileyonlinelibrary.com
+© 2011 Wiley Periodicals, Inc. DOI: 10.1002/mar.20392
+267
+
+After the eye, the hand is the first censor to pass on acceptance, and if the hand’s judgment is unfavorable, the most attractive object will not gain the popularity it deserves.
+On the other hand, merchandise designed to be pleasing to the hand wins an approval
+that may never register in the mind, but which will determine additional purchases. . . . Make it snuggle in the palm. (Sheldon & Arens, 1932)
+
+As the quote above suggests, people have argued for many years that what a product feels like can influence whether or not people will end up buying it. Think,
+for example, of an expensive piece of jewelry or a watch; we can appreciate its
+beauty visually, but our final purchase decision often comes only after we have
+handled it. Indeed, most likely, we will not purchase a particular product if it
+doesn’t fit with our idea of how it should feel when held in the hand (e.g., an
+expensive piece of jewelry should be heavy and have a solid feel that provides
+information about the stone or metal that the item has been made from; cf.
+Lindstrom, 2005, 2008). This is especially true for products that will come into
+close contact with our skin (such as clothing, bed linen, pillows, shoes, etc.; see
+McCabe & Nowlis, 2003). Indeed, people often rub the materials/clothing that
+they are considering purchasing against their cheek, a part of the body with
+high tactile sensitivity (e.g., Weinstein, 1968), in order to evaluate their warmth,
+softness, and/or quality (Underhill, 1999). Marketing research conducted by
+Millward Brown has confirmed the importance of touch when evaluating certain
+hand-held items by showing that 35% of consumers reported that the feel of a
+mobile phone was actually more important than its look (see Does It Make
+Sense?, p. 44). Results such as these seem, at least in part, to reflect the fact that
+the tactile attributes of a product constitute an important part of our expectation
+(and therefore also of possible judgments of novelty) regarding the objects that
+we use on a daily basis (see Schifferstein & Spence, 2008). The above considerations have led to the suggestion that a more intelligent exploitation of the
+sense of touch by marketers might have a profound impact on consumer behavior (Underhill, 1999). Indeed, research by McCabe and Nowlis (2003) has shown
+that consumers prefer to select products from retailers who specifically allow their
+products to be touched!
+Touch is the first sense to develop in infants (e.g., Atkinson & Braddick, 1982;
+Miodownik, 2005). Touch is also a sense that can convey meaning and content that
+cannot easily be transmitted through more formal language (e.g., Montagu, 1971).
+As a consequence, the possibility of using touch more effectively with marketing purposes in mind has started to become ever more appealing. The growing
+use of images and product/brand labels to evoke (or at least to remind people of)
+tactile sensations in many advertising campaigns in recent years would seem
+to suggest an increasing awareness of the potential of touch in marketing (for
+one nice example, see the sensory special issue of Harrods magazine, February
+2008). Or take the recent marketing campaign by Unilever for their Surf fabric
+conditioner: Here visual images (involving people touching soft materials) are
+used to “evoke” the softness of the results that can be obtained by using the
+product. Similarly, Cadbury Trebor Basset used a number of images to suggest
+
+268
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+interaction effect, hence offering the promise of a more scientific
+approach to tactile design/marketing in the coming years. © 2011
+Wiley Periodicals, Inc.
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+269
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+the fresh sensations elicited by cold water falling on the skin in order to promote
+their Trident Soft chewing gum. In other cases, even the name of the product has
+seemingly been chosen to remind one of certain specific tactile sensations: This
+is the case with Feu d’Orange Soft Skin Oil by L’Occitane, Soft Cashmere Tea
+by Lipton, and Dualit Soft Touch by Dualit Limited, to name a few.
+Recent technological developments mean that it is now much cheaper and
+quicker to prototype novel packaging designs, and to deliver novel product coatings, than ever before (e.g., Touch Looms Large, 1999; Raine, 2007). As a consequence, over the last decade or so, a growing number of companies have started
+diversifying the kinds of tactile experiences that they are delivering to those
+consumers who choose to interact haptically with their products. For example,
+plastic containers for household beauty products have recently started to incorporate “soft touch” resins that provide a particularly soft and pleasurable feeling when held in the hand. The members of one focus group who tried such
+packaging for Clairol’s Daily Defence shampoo described the experience as being
+“almost sexy”; and, hard though it is to believe, they were apparently reluctant
+to let go of the packages after having been introduced to them (see Touch Looms
+Large, 1999). Or take the example of Alli, the fat-blocking pill recently released
+in the United States; this pill is presented in a pillbox that can be opened with
+only one hand (cf. McDaniel & Baker, 1977), and which has been made with soft
+rubber and careful texturing that is especially pleasing to touch (see Johnson,
+2007). What is more, lacquers can also now be printed onto standard packs in
+order to give a textured (i.e., rough or smooth) feel (Raine, 2007). Innovation
+in consumer electronics are also increasingly being linked with the “feel” of the
+product. Take, for example, the Apple iPod: According to Johnson (2007),
+the innovative feel of the case of this product has now created a new standard
+for portable electronic equipment. As Howes (2005) notes, playing with a product’s feel provides an additional means of differentiating one’s product from
+that of the competition.
+It is important to point out here that a customer’s tactile experience of a product can be manipulated by changing its shape and/or by changing its surface feel.
+These macrogeometric and microgeometric stimulus properties (see Gallace &
+Spence, 2009; Spence & Gallace, 2008) are both likely to be important in terms
+of their potential influence on a customer’s final (multisensory) product evaluation. The focus in this review, however, will primarily be on the surface properties of stimuli, given that less is currently known about the effects of changing the
+shape of products on people’s hedonic appreciation of them (see Gallace & Spence,
+in preparation; though see Bloch, 1995; Lindauer, 1986; Lindauer, Stergiou, &
+Penn, 1986).
+The last few years have seen a number of exciting (and very successful) developments in the tactile aspects of product design. For example, the development
+of ever-cheaper coating technologies has meant that it is no longer as expensive
+as it once was for companies (and hence, brand managers) to give their product
+or product packaging a surface feel that is multisensorially congruent with the
+overall brand image. In fact, prices have now dropped so much that it is almost
+as easy to change the feel of a product as it is to change the color and/or other visual
+aspects of packaging design. For example, a few years ago the makers of Velvet
+toilet tissue packaged their product in a protective plastic wrapping that had been
+specially treated to give it something of the feel of real velvet, thus ensuring that
+the tactile feel of the product’s packaging was semantically congruent with the
+
+Figure 1. Juice Skin by the product designer Naoto Fukusawa. The photographs show a
+range of prototype drink containers that illustrate the possibilities associated by incorporating the texture of the fruit that dominates the flavor of the drink into the packaging.
+
+overall brand image. Similarly, Hovis recently treated the packaging of its crustless bread with a soft-touch lacquer in order to suggest the softness of the bread
+within (see also Brown, 1958). Some companies are even going so far as to consider the practicalities associated with trademarking the signature feel of their
+brands in order to help distinguish them from the competition at a more emotional and/or affective level (see Howes, 2005; Lindstrom, 2005; Schifferstein &
+Spence, 2008). The fruit juice container designed by Naoto Fukusawa, a Japanese
+product designer, gives some sense of just what is possible these days in terms
+of hyper-realistic packaging (see Figure 1). Compare this with the more traditional Jif lemon juice container that captures the macrostructural shape of a
+lemon, but which fails to deliver on the microstructural features regarding fine
+surface texture (see Figure 2). Considering that, in the last few years, more than
+30% of the world’s largest brands have been working on “sensory branding”
+strategies (Johnson, 2007), touch is likely to offer numerous opportunities for
+innovative branding and marketing in the years to come.
+How then can companies deal with the challenges and opportunities of this
+new century? In this review, some of the key ways in which innovative companies are now beginning to harness the latest insights from the burgeoning field
+of cognitive neuroscience in order to design the tactile attributes of their products are highlighted. Over the last decade, research has led to a rapidly growing
+understanding of the mind of the customer. This review will look at what marketers
+can do in order to try and alleviate, or circumvent, the problems associated with
+270
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Source: Reprinted from Hara (2004, p. 53).
+
+Figure 2. The Jif lemon juice container. While this traditional pack captures the macrogeometric attributes of a lemon, it is less successful at capturing the microgeometric
+surface texture.
+
+the likely ongoing lack of tactile experience resulting from the increase in Internetbased purchasing and from the growth of the aging population. We put forward
+a novel cognitive neuroscience–inspired explanation for how (and why) tactile
+stimulation may have such a dramatic effect on multisensory product evaluation in terms of the notion of affective ventriloquism. Finally, we critically evaluate what advertisers and marketers can do, and in some cases already are
+doing, in order to “stimulate” (or, at the very least, appeal to) the consumer’s
+sense of touch, given the audiovisual nature on most (electronic) communication
+media (see Johnson, 2007; Lucas & Britt, 1950). Note that the present review
+will not deal with the literature that has investigated the role played by the
+more interpersonal aspects of touch on marketing and product evaluation and
+sales (and that has shown that touch can strongly affect people’s compliance
+with specific requests); this topic has been thoroughly discussed elsewhere (e.g.,
+Guéguen & Jacob, 2006; Hornik, 1992; see Gallace & Spence, 2010, for a recent
+review).
+
+CURRENT CHALLENGES FOR TACTILE MARKETING
+Tactile Marketing for the Graying Population
+An important challenge for many companies comes from the ongoing changes
+in population demographics—in particular, how to deal with the rapidly aging
+population. It has been estimated that by the year 2025 there will be more that
+a billion people over 60 years of age (U.S. Senate Special Committee on Aging,
+1985–1986). The problem here is that as people age, their senses will start their
+inevitable decline (both centrally, i.e., in the brain itself, and at the periphery,
+i.e., at the skin surface; e.g., Lin et al., 2005; Nusbaum, 1999). While the decline
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+271
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Source: Photograph courtesy of the first author.
+
+Tactile Marketing in the Era of Virtual Shopping
+Another important challenge for companies at the present time relates to the
+rapid expansion of home and virtual shopping. Over the last few years, people
+have started to make an increasing proportion of their purchases via the Internet and/or via home shopping channels on television (see Robinson, 1998)—that
+is, under conditions where they are isolated from the full multisensory product
+experience (see Spence, 2008a; Underhill, 1999). Companies are therefore increasingly finding themselves in a situation where their potential customers are no
+longer able to touch, feel, smell, or even hear their products when weighing up
+whether or not to purchase them. As a consequence, potential customers are
+increasingly making their purchase decisions on the basis of nothing more than
+the visual attributes of the product and/or on the basis of other (less reliable; cf.
+
+272
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+of visual and auditory sensitivity in the elderly has, to a large extent, been ameliorated by the provision of sensory prostheses, such as glasses and hearing
+aids, there is little that can be done to overcome the loss of tactile, olfactory, and
+gustatory sensitivity that is now adversely affecting the functioning of a growing section of the population. It is worth noting at this point that “tactile acuity” (i.e., a measure of a person’s ability to discriminate as separate two stimuli
+presented close together) declines linearly with increasing age (i.e., the older
+the person, the larger the separation needed between two stimuli on the skin
+in order for them to be perceived as distinct; e.g., Stevens, 1992). This kind of sensory decline is especially likely to affect people’s perception of the microgeometric properties of tactile stimuli (such as their awareness of the particular
+texture of a product surface or of its packaging). Given that touch provides an
+important means of developing an emotional, or affective, connection with a
+product (e.g., Schifferstein & Hekkert, in press; Sonneveld & Schifferstein, 2008),
+many companies are currently struggling with the question of how exactly to
+ensure that their products remain usable by, as well as appealing to, the touch
+of the elderly customer. Interestingly, emerging neuroscience evidence suggests
+that the elderly may actually rely more on multisensory integration than younger
+people in order to make up for the loss of sensitivity in each of the individual
+senses (see Laurienti et al., 2006).
+According to the Mature Marketing Group, the over-fifties own 75% of America’s financial assets; meanwhile, Age Concern’s LifeForce estimates that only
+25% of the over-fifties in the UK prefer saving to spending! This raises a number of challenges for companies as they struggle to ensure that their products
+are haptically appropriate, and easy to use, for this cash-rich “graying” section
+of the population (see also Silver Dollar, 2008). It is important to note that the
+elderly population is not only affected by sensory decline; higher-order cognitive
+capacities such as memory, problem solving, and attention decline too. Given
+that tactile information has been shown to have strong effects on people’s behavior regardless of their awareness of the tactile sensations presented (e.g., Crusco &
+Wetzel, 1984; see also Gallace & Spence, 2010), using tactile signature feels in
+order to help elderly people choose a given product might result in important
+advantages for the marketing industry. The ongoing change in population demographics has actually led to a growing movement calling for a more “inclusive”
+approach to design (e.g., Pirkl, 1994).
+
+TACTILE PRODUCT DESIGN
+Designing products that feel good in a potential customer’s hands, or on whichever
+part of a customer’s body they are likely to come into contact with, actually has
+a surprisingly long history. Back in 1932 (i.e., just after the last stock market
+crash), the importance of making products feel good was stressed by Sheldon and
+Arens (1932); Egmont Arens, director of the Industrial Styling Division of Calkins
+and Holden, and his colleague Roy Sheldon championed an approach to product design known as consumer engineering (or humaneering, after John Dewey,
+who first coined this term; see Sheldon & Arens, 1932). This was defined in
+terms of a business tool for designing products that more closely addressed the
+tastes and/or needs of the typical consumer (Calkins, 1932). Thirty-five years
+later, Donald Cox (1967) highlighted the importance of lining the pockets of fur
+coats in materials that were pleasing to touch in order to promote sales. More
+recently, Helander (2003) has noted that a consciously built-in “good feeling” to
+a product can be sufficient to trigger the final purchasing decision. However,
+although the importance of tactile stimulation in shopping behavior has been
+mentioned periodically over the intervening years (e.g., Cox, 1967; Fiore, 1993;
+Holbrook, 1983; Spence, 2002), the majority of product design efforts have, at least
+until recently, been directed toward customers’ other senses—that is, toward
+the visual, olfactory, and, where appropriate, gustatory aspects of product
+design/marketing (e.g., Ellison & White, 2000; Neff, 2000; Trivedi, 2006; though
+see Barnes & Lillford, 2006; Nagamachi, 1995; Schütte et al., 2008).
+Nevertheless, recent research by Schifferstein and Desmet (2007) has started
+to quantitatively assess the importance of each sensory modality to people’s
+evaluation of a variety of products while in use. The participants in their study
+had to interact with products when a given sensory modality was “blocked”:
+Vision was blocked by blindfolding the participant; touch was blocked (at least
+partially) by making the participant wear thick, inflexible oven gloves, and so
+on. The results showed that if the feel of a product was blocked, participants
+tended to report stronger feelings of “alienation” than if sight of the product
+was denied. That is, the lack of touch (more than the lack of vision) resulted in
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+273
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Szybillo & Jacoby, 1974) product-extrinsic features such as price, brand, and
+the reliability of the Web site concerned. The absence of tactile stimulation in
+online sales might even help to explain the relatively slow growth of Internet
+firms catering to retail consumers (see Zuckerman, 2000). Research suggests
+that one of the most important reasons why consumers don’t use the Internet
+to make their product purchases relates to the lack of multisensory experiences
+associated with the medium (see Phillips et al., 1997). Figuring out how to get
+“in touch” with the “Web-savvy” consumer therefore constitutes one of the most
+significant challenges for many companies in the marketplace today (and for the
+foreseeable future). Two possible directions that researchers could take in order
+to address these important problems are: (1) to study the effectiveness of sending product samples “on demand” to online costumers before the actual purchase; (2) investigating the possibilities associated with the use of virtual reality
+technologies for delivering stimulations that can effectively mimic those elicited
+by the actual contact with the product (see below).
+
+Modelling Multisensory Product Perception
+What is particularly exciting here is that mathematical models have recently
+been developed that allow researchers to predict how the cues provided by each
+of the senses will be combined in order to give rise to the perception of the specific multisensory attributes of an object/product (see Ernst & Bülthoff, 2004, for
+a review). While, to date, the majority of this research has been focused on the
+perception of the sensory-discriminative attributes of objects, such as their shape
+and size (Ernst & Banks, 2002), there seems to be no reason why such an approach
+could not be extended to model (and hence predict) people’s more affective/
+hedonic product responses as well. Indeed, there may be a useful analogy here
+in terms of the ventriloquism effect, originally used to describe vision’s influence
+over auditory localization (i.e., as is observed when we mislocalize the source
+of the ventriloquist’s voice toward the articulating lip movements of his/her
+dummy; Radeau, 1994). Of particular relevance here are recent findings showing that affective (or hedonic) ventriloquism occurs in the emotional domain as
+274
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+participants perceiving familiar products as being foreign! Schifferstein and
+Desmet’s results might therefore be taken to suggest that a person’s familiarity with a given product is heavily based on its tactile attributes. Note, though,
+that one limitation of this research is that the procedures used for blocking
+the sense of touch actually also (perhaps necessarily) affected the “usability” of the
+items as well. Therefore, the results of Schifferstein and Desmet’s research (as
+far as the sense of touch is concerned) could, at least in part, simply reflect the
+fact that participants were not able to use the products properly while wearing
+the inflexible gloves. Given this observation, it will be important in future
+research to investigate the possibility of evaluating the contribution of the tactile modality, independent of (although likely in interaction with) the usability
+of a product. Furthermore, given the results of earlier laboratory research identifying the many different kinds of exploratory strategies that people use when
+they are trying to evaluate the specific tactual properties of objects (Klatzky,
+Lederman, & Metzger, 1985), it would be interesting to see whether or not wearing the oven gloves had the same effect on all of these different kinds of
+exploratory behavior.
+The studies reported in this section constitute isolated examples in the extant
+literature on marketing psychology and product evaluation (see Solomon,
+Zaichkowsky, & Polegato, 1999). By contrast, a much larger body of research
+has addressed the visual, and more recently auditory, aspects of product design
+and marketing (see Hekkert & Schifferstein, 2008; Spence, 2002; Treasure,
+2007). In the years to come, it seems probable that researchers will need to
+investigate how to manipulate the tactile aspects of a given product together with
+its visual, and where relevant auditory, olfactory, and gustatory properties, in
+order to obtain objects that have as much multisensory appeal as possible to as
+many customers as possible. The importance of engaging several of a customer’s
+senses and of doing so in a multisensorially congruent manner to develop product appreciation/loyalty is increasingly being recognized (see de Chernatony &
+McDonald, 1992; Lindstrom, 2005; Neff, 2000; Spence, 2002; Springer, 2008).
+The drive toward congruent multisensory stimulation is becoming all the more
+important given recent findings showing that it leads to better memory recall
+than does unimodal stimulation (e.g., Lehmann & Murray, 2005; see Gallace &
+Spence, 2009, for a review).
+
+THE CUSTOMER’S NEED FOR TACTILE INPUT
+Touch Hunger
+Several years ago, Dr. Tiffany Field, director of the Touch Research Institute in
+Miami, Florida, coined the phrase touch hunger to describe the absence of tactile stimulation being reported by many people in society today (e.g., Field, 1998,
+2001). Since then, the true extent of the marketing opportunity offered by means
+of appealing to a consumer’s skin, and the promise of delivering to that need, has
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+275
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+well (see; Tanaka et al., 2009), as when people are asked to rate how happy or
+sad a person that they can both see and hear speaking seems to be. By independently manipulating the emotion of the seen face and the emotional content of the heard voice that are presented simultaneously, researchers have
+been able to assess the relative contribution of each sensory modality to people’s
+affective judgments (e.g., de Gelder & Vroomen, 2000; Dolan, Morris, & de Gelder,
+2001). It turns out that people’s perception of facial expression can be modulated
+by the emotional tone of the associated voice. It is our contention that such affective (or hedonic) ventriloquism effects can also be extended to the area of tactile (multisensory) design—in particular, to explain why it is that changing the
+feel of a product, or of its packaging, should influence people’s overall multisensory product evaluation.
+As far as the laboratory-based research is concerned, it has been suggested
+that under conditions of multisensory stimulation the sensory modality that
+carries the lowest variance (i.e., noise) in a person’s estimate regarding certain
+qualities of a given stimulus is the one that will likely “dominate” or “drive” perception over the inputs provided by the other sensory modalities; this is known
+as the maximum likelihood estimation (MLE) account of multisensory integration (first put forward by Ernst & Banks, 2002). Note here that the skin seems
+to be specialized for the coding of affective responses (Field, 1998; Spence, 2002);
+As such, it could be argued that touch is likely to provide a less noisy estimate
+of a product’s hedonic value than, say, audition or vision. Consequently, according to the MLE account of multisensory integration, it would be expected that
+tactile cues would dominate the overall multisensory product affective response.
+As such, changing the pleasantness of the feel of a product or package could
+have a more profound effect on the affective (or hedonic) response than changing any of the other sensory cues associated with the product. What is more,
+while many other product-related sensory cues (i.e., visual) have already been
+optimized over the years, less attention has thus far typically been given to
+modifying the tactile attributes of products. This means that there may be
+greater room for improvement in terms of tactile innovation in product design.
+While such a proposition is clearly speculative at present, the key point to note
+is that the mathematical models that have been put forward to account for the
+spatial ventriloquism data (e.g., see Alais & Burr, 2004) have been shown to do
+an excellent job of accounting for the integration of the macrogeometric visual
+and tactile cues contributing to an object’s shape as well (see Ernst, 2006). There
+is, at present, no obvious reason, then, why these mathematical models could not
+also be successfully applied to the more hedonic qualities of the stimuli (although
+further empirical investigation on this topic will certainly be required).
+
+Touch as a Useful Tool in Retailing
+Although the available evidence suggests that tactile information is relevant to
+people’s evaluation of products, it is important to point out that even within a particular product category, there are likely to be significant differences in the relative importance of the tactile attributes of the product as a function of the brand
+concerned. For example, Martin Lindstrom (2005) has pointed to the distinctive tactile branding of the traditional glass bottle of Coca-Cola, registered as a trademark
+by the U.S. Patent and Trademark Office in 1977,1 and to the satisfying weight of
+a Bang & Olufsen remote control when held in the hand (see also Lindstrom, 2008).
+That is, the consumer’s need to touch objects that he/she might want to buy varies
+markedly as a function of both the specific class of product and the particular
+brand. One example of the importance of the tactile aspects of packaging design
+comes from the effect of the reintroduction of the traditional Coke bottle: Reports
+in the consumer target market suggested that sales increased by 12%, attributable in part to the reintroduction of Coke’s signature contour bottle.
+In another study, McCabe and Nowlis (2003) reported that consumers preferred to select those products from retailers who allowed their products to be
+touched, especially products for which tactile input is important for evaluation
+(e.g., clothing, or portable electronics; cf. Gentile, Spiller, & Noci, 2007). The
+clothing store The Gap has been very successful in making the most of such
+opportunities for tactile appraisal by their customers. Walk into any Gap store
+and you will see tables piled high with clothes, all positioned at an easy-to-touch
+height. What’s more, you will see many of the store’s clientele, happily touching
+the merchandise (Robinson, 1998, pp. 203–204; Underhill, 1999). That said, one
+also needs to be aware that there is a flip side to allowing tactile exploration,
+namely the possibility of “tactile contamination.” That is, while people like to
+1
+
+Note that the Coca-Cola bottle was designed approximately 90 years ago with the specific aim
+of satisfying the request of Benjamin Thomas—an American bottler—for a soft-drink container
+that could be identified by touch even in the dark! See http://www.martinlindstrom.com/pdf/
+articles/Smashing%20your%20brand.pdf; see also Prince, 1994.
+
+276
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+become ever more apparent. Importantly, researchers have shown that consumers experience a greater need to touch certain classes of product prior to
+purchase than others (Citrin et al., 2003; see also Lindstrom, 2005). For example, a survey study of more than 270 undergraduates on a university campus in
+the U.S. conducted by Citrin and colleagues revealed that the only product that
+students reported a significant need to touch (prior to making an Internet-based
+purchase) was clothes (see also Underhill, 1999). By contrast, participants
+claimed that they would be happy to make Internet purchases of books, videos,
+compact disks, electronics, and/or flowers without having the opportunity to
+touch them first. There are, in fact, many other categories of products that customers never need to touch—when, for example, was the last time you touched
+a light bulb before you bought it (see Underhill, 1999, pp. 162–163)? As Gleckman
+(2000) puts it: “The lesson here is simple: I still want to see and touch a product before I buy it. Web sites are pretty good for selling books and airplane tickets. But they don’t do feel.” On the basis such considerations, one might predict
+that novel and innovative products that need frequent tactile interactions in
+order to be used are those where the tactile attributes are likely to play the
+most important role in purchase behavior.
+
+Tactile Properties and Product Evaluation
+A recent study by Grohmann, Spangenberg, and Sprott (2007) addressed the
+question of whether, and under what conditions, the presence of tactile input
+would positively affect consumers’ evaluation of retail products. Their results
+demonstrated that tactile input (consisting of the active manipulation of products) did indeed influence people’s product evaluations. As one might have
+expected, they showed that tactile input had a positive effect on the evaluation
+of products with characteristics that were best explored by touch (e.g., softness
+and texture for the evaluation of a pillowcase; Underhill, 1999). More interestingly, they also found that the effect of touch was particularly positive for highquality products; by contrast, tactile input generally had a negative effect on
+participants’ evaluations of lower-quality products. In terms of their marketing
+implications, these results therefore suggest that providing an opportunity to
+touch various products does not necessarily have an absolute effect on people’s
+liking for them (i.e., touching poor-quality linen might actually lead to a more
+negative evaluation of the product compared to a condition in which people are
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+277
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+touch certain products, that doesn’t mean that they like to purchase products
+they believe to have already been fingered by another customer (why else, after
+all, do so many of us take a newspaper or magazine on the stand from anywhere
+but from the top of the pile; see Argo, Dahl, & Morales, 2006)? Perhaps such
+behavior is not so irrational when seen in light of Underhill’s (1999, p. 162)
+observation that store towels are touched by an average of six shoppers before
+being purchased! Elsewhere, Robinson (1998, p. 179) has estimated that people
+actually buy less than 25% of the items that they touch in-store.
+It is important to point out that the majority of studies mentioned thus far
+have made use of questionnaire-based procedures in order to evaluate people’s
+attitudes toward specific products. That is, they have measured the opinion of
+potential buyers with regard to the importance of touch in the purchase of a
+particular item. Given that many psychological mechanisms act at an implicit
+or even automatic level of information processing (e.g., Fitzsimons et al., 2002;
+Roediger, 1990; Schneider & Shiffrin, 1977; Sherwood, 1999), one might wonder
+whether such responses are necessarily representative of customers’ actual
+behaviors. To the best of our knowledge, no field study has as yet investigated
+people’s buying behavior in a real shopping situation under conditions where they
+either were (or were not) allowed to touch the items that were for sale. However,
+although there is virtually no publicly available published field research that can
+be used to confirm the importance of touch in an actual retail context, a number of observations from the marketing sector do at least provide tentative support for the claim. For example, when the supermarket group Asda (UK) removed
+the wrapping from several brands of toilet tissue in its stores so that shoppers
+could feel and compare the textures, the sale of the in-store brand apparently
+soared, resulting in a 50% increase in shelf space for the line (Ellison & White,
+2000). At present, very little is known about the psychophysiological correlates
+of people’s reactions when interacting with specific products (such as a possible
+change in heart rate and/or pupil dilation to the sight/touch of a particularly
+appealing product; though see Nagamachi, 1989). However, the recent development of easily portable Wi-Fi biosignal recording devices for ecological research
+should surely help to fill this gap.
+
+The Role of Packaging in Product Evaluation
+As noted in the Introduction, the last few years have seen a rapid expansion in
+the development of novel packaging designs. For example, many of the most
+successful innovations in the beverage sector during the 1990s were associated
+with bottle design (e.g., think Snapple, Perrier, etc.; see Johnson, 2007; Miller,
+1994). This has led to the possibility (although still largely underexploited) of
+varying the tactile, together with the visual, attributes of certain containers, say,
+in order to make them more appealing to the customer (e.g., Jansson-Boyd &
+Marlow, 2007). Following on from this observation, one might wonder if a change
+in the feel of a container would also affect people’s evaluation of the product
+within. Everyday experience certainly suggests that this might be the case:
+Think of how different it feels to drink wine from a plastic cup as opposed to from
+a wine glass (see McCarthy, 2006; see also Hummel et al., 2003; Wansink &
+van Ittersum, 2005). Looking again at the innovative conceptual drinks packaging highlighted in Figure 1, one might ask whether fruit drinks might not
+taste “fruitier” when served in containers whose texture matched the identity
+of the drink within. Indeed, Cardello (1994, pp. 270–271) has already shown
+that the packaging that a food is served in can affect people’s expectantions
+regarding what it is likely to taste like. It can even affect how much food a person will consume (see Cardello et al., 1985; Kramer et al., 1989). There is also
+some evidence to suggest that changing the color of a product’s packaging can
+change people’s perception of the smell/flavor of the product within (Cheskin,
+1957; Gladwell, 2005; Guéguen, 2003; Spence, 2007).
+In terms of the macrostructural attributes of a product’s packaging, Cheskin
+(1957) long ago noted that people would pay more for ice cream in cylindrical
+containers than when the same product was sold in rectangular containers, presumably because they expected that the ice cream would taste better in the former case.2 Such effects are likely driven by the crossmodal associations that
+2
+
+Here there is a nice contrast with Ben & Jerry’s recent ice cream advertisements, where
+the claim is that the product is “99% pleasure. The rest is the carton.” We would argue that the
+empirical evidence suggests otherwise.
+
+278
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+only allowed to see the product)! This might suggest that, for a number of items,
+“tactile quality” should even come before “visual quality” in the mind of the
+product designer.
+According to Grohmann, Spangenberg, and Sprott (2007), the effects of tactile input are best explained by an information-processing mechanism rather
+than in terms of a process based on affect. That is, the effect of touch should be
+related to the amount of information that this sensory modality provides to the
+cognitive processes leading up to the evaluation of the stimulus, rather than to
+the affective value that touch carries. This claim deserves further investigation.
+Physiological measures of people’s emotional state, such as their heart rate,
+electrodermic response, pupil dilation, and respiration, may be particularly helpful here (see also Nagamachi, 1989). However, it should also be noted that recent
+evidence has highlighted the affective contribution of tactile input to people’s evaluative responses as well. In a very nice study published in Science, Williams
+and Bargh (2008) recently provided evidence that the warmth of a briefly held
+cup of hot, versus iced, coffee affected people’s judgments of a target person
+without their being aware of this influence.
+
+customers build up between product quality and packaging/container shape.
+A similar explanation can also be put forward to explain the observation that Del
+Monte peaches purportedly taste better in a glass container rather than a can.
+People apparently say, “Ahh, this is something like my grandma used to make”
+(Gladwell, 2005). For one current example of using the associations that people
+have between particular product attributes and packaging/container shape, one
+only need look at Covent Garden brand soup cartons (see Figure 3), which convey the notion of freshness by switching from the traditional can format for
+soup and “hijacking” the associations in the typical UK consumer’s mind with
+the Tetrapak format (in which one normally associates fresh milk being sold).
+Here the opportunity exists for marketers to look for strong correlations that
+already exist in the marketplace between specific (identifiable) product shapes
+and high-quality product offerings. By hijacking the packaging or package shape
+that is normally used for a high-quality product, designers may be able to capitalize on these associations and hence improve the perceived product offering.
+As a cautionary note, though, one example of what not to do in this area
+comes from the decision by one major food company to pack its salsa in the
+packaging it already used for dog food. While such an approach certainly capitalized on the preexisting availability of in-house packaging solutions (thus saving money when considered next to the alternative of introducing a new form/shape
+of packaging), it unfortunately captured all the wrong haptic/visual associations
+(at least among all of the salsa-eating dog owners out there). Unsurprisingly, this
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+279
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Figure 3. The Covent Garden Food Co. soup container. This Tetrapak package captures
+the associations with milk (which is sold in a similar container in the UK) of freshness.
+
+280
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+product was not a great success, and was soon withdrawn from the shelves.
+Thus, if one is going to change the design of one’s packaging, it should always
+be for a form of packaging that has the right connotations in the mind of the target consumers. Such considerations may also help to explain why it has proved
+so difficult for marketers to shift wine consumers from the traditional wine bottle to the more practical cartons (while cartons may have associations with
+freshness, they do not have associations with a high-quality product). Screw-top
+bottles and plastic corks, while in many ways better (or at least more practical
+and/or easier to open) than the traditional cork, have also taken a surprisingly
+long time to gain the acceptance of consumers.
+Marketing research on behalf of Coca-Cola reported that “consumers overwhelmingly prefer the contour package over straight-walled generic bottles by
+a margin of 5-to-1” (Prince, 1994). This preference translated into a 25–66% volume growth in their contour market tests. Finally, while we are on the topic of the
+macrogeometric property of packaging shape, it is worth noting that Raghubir
+and Greenleaf (2006) have recently suggested that the shape of the packaging
+(in particular, with regard to the ratio of the sides of rectangular packages, and
+how closely they approximate the golden ratio; Green, 1995) can also influence
+purchasing decisions (see also Yang & Raghubir, 2005).
+Marketers have now begun to realize that changing the tactile attributes of
+a package can make them appeal to a specific gender or category of buyers more
+than to others. For example, Kraftpak, an unbleached brown craft board, is often
+used by marketers for its different, more rugged look—an additional value for
+many men’s cosmetic products (http://www.brandpackaging.com/Archives
+_Davinci?article⫽622). Matthew Unger, purchasing group manager at Procter &
+Gamble, suggests that a good design, in term of material, craftsmanship, and
+visual quality, is important in a successful package. Critically, however, he goes
+on to say that the way a package feels to the consumer, how “it speaks” through
+touch as well as vision, is the “moment of truth, the moment of choice”
+(http://www.brandpackaging.com/Archives_Davinci?article⫽622). Along similar lines, Nipun Marwah, marketing manager for MeadWestvaco’s Packaging
+Resources Group, suggests that “when you create a tactile feel, the consumer is
+more likely to pick it [the product] up. And once it is in the consumer’s hand, the
+sale is that much closer” (see also Underhill, 1999).
+Clearly, then, certain classes of products might benefit more from a change
+in the tactile sensations delivered by the containers/packaging in which they are
+stored than others. One might ask why it is that perfume bottles (now considered a luxury item) are mostly made of glass. This is not only related to the fact
+that glass seems to be better suited for retaining subtle essences, but also because
+of the way it feels when held in the hand. In fact, handling an elegant sculpted
+glass container provides the consumer with a sense of luxury that other materials, such as plastic (even if cheaper to produce), simply cannot provide (see
+Frost, 2006). There is a clear association between weight and quality in many
+product categories (see Lindstrom, 2005). The results of recent well-controlled
+laboratory studies support the idea that changing the feel of a package can give
+rise to a change in people’s attitude/experience of a given product. For example,
+Schifferstein (2009) recently presented the participants in one of his studies
+with several cups made of different materials (glass, ceramics, opaque plastic,
+translucent plastic, and melamine) that were either empty or filled with different drinks (hot tea or soda). The participants were asked to rate their drinking
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+281
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+experience on the basis of a number of scales (such as good–bad, beautiful–ugly,
+etc.). The results highlighted the fact that the experience of drinking from a cup
+was affected by how people experienced the cup (e.g., people reported enjoying
+drinking soda from a ceramic cup less than when drinking the soda from a plastic cup; see also Krishna & Morrin, 2008, described below).
+In fact, even those companies that provide products/services that would at first
+glance seem to be “intangible” (and certainly do not usually come in a package)
+have started to experiment with the feel of their packaging. Financial products,
+for example, might seem to be something that cannot be touched. However, the
+Danish Jyske Bank came up with an innovative “tactile” solution to overcome
+this limitation. They made their financial products (e.g., loans, mortgages, etc.)
+more physical and tangible by putting them into boxes such as software boxes
+and DVD cases, so that customers could pick them up and read the brochures
+inside (see Stephens, 2008). More and more companies are now engaging in
+innovative direct marketing designed to try and stimulate their potential customers’ sense of touch (Street & Lewis, 2001).
+It is important to note that the ease of opening packaging can also influence
+people’s evaluation of a product. For example, a classic study on this phenomenon by McDaniel and Baker (1977) was conducted on 400 (primarily female)
+shoppers at two large supermarkets in the United States. The shoppers were
+given two bags of potato chips to try, one after the other (with the order of presentation counterbalanced across consumers). Half of the potato chips were packaged in wax-coated paper bags, the rest in polyvinyl bags (an increasingly popular
+form of packaging at the time the study was carried out). Despite the fact that
+the majority of the participants (87%) found the wax bags easier to open, the shoppers nevertheless rated the potato chips in the polyvinyl packs as being both significantly crisper and significantly tastier. What is more, subsequent blind
+tasting of the chips from these two packs revealed there to be absolutely no difference in taste between them, thus showing that the effect of product packaging (and perhaps of ease of opening) was psychological rather than physical
+(i.e., in terms of the potato chips actually tasting different) in nature. Here it
+should also be noted that the shoppers in McDaniel and Baker’s study rated
+the “taste” as being the most important product attribute for potato chips. Their
+results show, however, that despite what people say, other product and packaging cues can also play an important role in what customers would argue to be
+a primarily gustatory experience (at least when the actual differences in taste
+are minimal). Once again, the take-home message from this classic study is that
+one cannot rely on what a consumer says is the sensory cue driving their purchasing decisions. By contrast, more accurate and controlled studies (where the
+actual behavior rather than responses to a questionnaire are used), perhaps
+based on the affective ventriloquism effect suggested earlier, should provide
+more reliable data for marketers and product designers.
+The research reviewed in this section has highlighted the importance of both
+the macrogeometric and microgeometric attributes of packaging in people’s
+product evaluations and purchase behaviors. Future research will need to concentrate on studying the tactile (e.g., texture, shape) as well as the visual aspects
+of packaging design that can affect the perception of the product that is contained
+within—that is, how the color and feel of a package interact in making a product
+more appealing to the customer or even in enhancing the qualities of the
+product it contains (e.g., the taste of a particular food; see Krishna & Morrin,
+
+Individual Differences in the Need for Touch
+Recent research suggests that there might also be important individual differences in the need for touch and in the extent to which tactile cues affect a customer’s evaluation of particular products (e.g., Citrin et al., 2003; Peck & Childers,
+2003a). For example, Citrin et al. reported research apparently showing that
+women need tactile input significantly more than men when evaluating products. Even within a given gender, however, individual differences can also be
+found. Of course, age-related changes in sensitivity (as discussed elsewhere in
+this paper) are also likely to give rise to substantial individual differences in the
+need for touch. Peck and Childers have demonstrated that people differ in terms
+of their “need for touch,” defined as “a preference for the extraction and utilization of information obtained through the haptic system” (2003a, p. 431). The
+12-item questionnaire that Peck and Childers developed to assess an individual’s need for touch is shown in Table 1. Six of the questionnaire items were
+designed to capture an individual’s general liking for haptic input from products
+(what they call the autotelic dimension, i.e., those who touch products for the
+sheer sensory pleasure of the experience; think only of the pleasure of rubbing
+a cashmere sweater between the fingertips and thumb) by getting people to
+rate the extent to which they agree with statements such as “touching products
+can be fun” and “when browsing in stores, I like to touch lots of products.” The
+other six items in the questionnaire were chosen to be more relevant to specific
+product purchases (Peck and Childers labeled this the instrumental dimension),
+and include participants rating the extent to which they agree with statements
+such as “the only way to make sure a product is worth buying is to actually
+touch it” (i.e., those who gather information about a product in order to help
+them come to a decision about the product). Peck and Childers (2003a, 2003b)
+reported on research showing that people with a greater need for touch are
+more confident in their product judgments (regarding a sweater) when allowed
+to evaluate it by touch, but they are more frustrated when not permitted to
+touch them. Here, referring back to our earlier discussion of Internet shopping
+behavior, one might think that individuals scoring higher on their need for touch
+would therefore be less likely to make Internet purchases of items having experience attributes such as clothes than individuals scoring lower on the need for
+touch scale.
+The latest research by Krishna and Morrin (2008) has even shown that individual differences in the need for touch picked up by the autotelic dimension of
+Peck and Childers’ (2003a) questionnaire can affect people’s evaluation of a
+drink served in a plastic cup. In their between-subjects study, conducted in a university cafeteria, 180 participants were asked to evaluate a single sample of a
+282
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+2008; Schifferstein, 2009). One obvious possibility here for the future would
+be to have textures that reproduce the feel of the fruit or vegetable within (see
+Figure 1). Given the research that has been conducted so far on this topic, we
+would expect that the use of packages having a feeling that is congruent with
+the taste, or more generally with the characteristics, of the product stored within
+should result in significantly more positive judgments regarding the product
+itself by customers. For example, coating the container (i.e., bottle or can) in
+which a peach iced tea drink was presented might help to enhance the fruit flavor for those who consumed the product from the container.
+
+The Two Dimensions of Need for Touch and the Scale Items
+1. When walking through stores, I can’t help touching all kinds of products. (A)
+2. Touching products can be fun. (A)
+3. I place more trust in products that can be touched before purchase. (I)
+4. I feel more comfortable purchasing a product after physically examining it. (I)
+5. When browsing in stores, it is important for me to handle all kinds of products. (A)
+6. If I can’t touch a product in the store, I am reluctant to purchase the product. (I)
+7. I like to touch products even if I have no intention of buying them. (A)
+8. I feel more confident making a purchase after touching a product. (I)
+9. When browsing in stores, I like to touch lots of products. (A)
+10. The only way to make sure a product is worth buying is to actually touch it. (I)
+11. There are many products that I would only buy if I could handle them before purchase. (I)
+12. I find myself touching all kinds of products in stores. (A)
+Note: Scale descriptors ranged from ⫺3 (strongly disagree) to ⫹ 3 (strongly agree).
+A ⫽ autotelic scale item; I ⫽ instrumental scale item.
+
+Very high
+
+Product quality
+
+5.8
+
+n.s.
+
+*p ⫽ 0.02
+
+5.6
+5.4
+5.2
+
+No touch condition
+Touch condition
+
+5
+4.8
+4.6
+4.4
+Low autotelic
+
+Very low
+
+High autotelic
+
+Need for touch
+
+Data redrawn from Krishna and Morrin (2008, Table 1).
+
+Figure 4. Results of Krishna and Morrin’s (2008, Experiment 1) study of the effect of
+individual differences in the need for touch, as assessed by Peck and Childers’s (2003a,
+2003b) Need for Touch scale, on people’s evaluation of a beverage (product quality ratings were given on a 9-point scale with 1 anchored as “Very low” and 9 as “Very high”)
+as a function of whether or not the were allowed to touch the flimsy plastic cup in which
+it was served.
+
+drink (water mixed with Sprite) that they tasted through a straw. Half of the participants touched the flimsy cup with their hand before evaluating the drink; the
+others did not. The results showed that those participants who scored higher in
+their need for touch (based on a median split) were less affected in their evaluation of the drink by irrelevant haptic cues (related to the feeling of the firmness of the cup in which the water was served) than were participants who
+scored lower on the need for touch (see Figure 4). These data clearly suggest
+that changes in the haptic qualities of a product’s packaging might have different effects on different customers as a function of their general liking for
+haptic input. In terms of the marketing implications for targeting the sensory
+(or sensual) shopper, we would expect that an increase of tactile content in a given
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+283
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Table 1. The “Need for Touch” Scale Developed by Peck and Childers (2003a).
+
+TACTILE BRANDS THAT AREN’T (OR AT LEAST MIGHT
+NOT BE) AND OTHERS THAT MIGHT BE (EVEN IF WE
+DON’T REALIZE IT)
+One thing that is it crucial to realize, but which is frequently overlooked when
+talking about tactile branding, is that just because a brand or product has a
+distinctive feel or shape, it doesn’t mean that that feel or shape will necessarily be distinctive, or dominant, in the mind of the consumer. Take, for example,
+the iconic Coca-Cola bottle: In his influential book Brand Sense, Lindstrom
+(2005) argues that Coca-Cola provides an excellent example of just how successful tactile branding can be. Even though the limited research suggests that
+people are surprisingly good at recognizing everyday objects on the basis of
+touch/haptic cues alone (i.e., in the absence of vision; see Bader & Phillips, 1999;
+Klatzky, Lederman, & Metzger, 1985), other laboratory research has demonstrated that things are not quite so simple. So, for example, given that people
+nearly always look at products before picking them up, and given that vision has
+been shown to dominate over touch in the majority of situations of intersensory
+conflict, especially when people have to evaluate the shape of an object (Rock &
+Victor, 1964; see Spence & Gallace, 2008, for a recent review), one might reasonably assume that it is the “sight” of the uniquely shaped bottle that is key
+to the brand image, rather than its unique shape. Perhaps in recognition of this
+fact, Coke printed an image of the bottle on its cans (see Prince, 1994).
+Of course, this is not to say that tactile brands cannot exist. In fact, tactile cues
+often dominate over visual cues when judging attributes such as an object’s temperature (e.g., Bushnell, Shaw, & Strauss, 1985; see also Schifferstein, 2009) or its
+fine surface texture (Guest et al., 2002; Spence & Gallace, 2008).3 As a general rule
+of thumb, it should be noted that visual cues tend to dominate over touch/haptics
+when people judge the macrostructural properties of an object/product (such as
+its size/shape), whereas tactile cues more often dominate people’s perception of
+microstructural features of a product, such as its texture (Guest & Spence, 2003;
+Spence & Gallace, 2008). It should also be pointed out here that visual research
+has shown that previous exposure (even when subliminal) to stimuli can increase
+people’s subsequent preference for those stimuli (a phenomenon known as the
+
+3
+
+It would therefore be an interesting question for future research to determine whether, in the
+absence of vision, the haptic feel of a Coke bottle would be judged as any more familiar than
+the feel of any other branded product. While it has often been asserted that it would, it seems
+at present to represent an empirical question, one that is in need of experimental investigation.
+Note here that just because one feels, intuitively, that an object is familiar does not mean that
+it will necessarily be judged as such be people (see, for example, Wuillemin & Richardson, 1982,
+for one particularly dramatic demonstration that people can sometimes even fail to recognize something as seemingly familiar as the back of their own hand).
+
+284
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+product or in its packaging should be more effective in affecting the purchase
+behavior of higher need for touch individuals than for lower need for touch individuals. Moreover, one might also expect this effect to be larger when the tactile content added to the product is “relevant and informative” regarding the
+product itself. By contrast, the addition of irrelevant cues should only affect people with a lower need for touch.
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+285
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+“mere exposure effect”; e.g., Bornstein & d’Agostino, 1992; Harrison, 1977;
+Kunst-Wilson & Zajonc, 1980; Monahan, Murphy, & Zajonc, 2000; Shevrin,
+Smith, & Fritzler, 1971; Zajonc, 1968; see also Zajonc, 1980). A similar phenomenon has recently been reported in the tactile modality as well, and also
+cross-modally between vision and touch (see Suzuki & Gyoba, 2008).
+In particular, the results of Suzuki and Gyoba’s (2008) research showed that
+the previewing of objects increased people’s preference for those objects
+when they later evaluated them in their hands. Somewhat surprisingly, however,
+pre-touching the objects did not modulate subsequent visual-only preference
+judgments. In order to interpret this asymmetrical cross-modal transfer effect,
+the authors suggested that their results were likely caused by the fact that the
+participants in their study were blindfolded while exploring the stimuli. That
+is, when people cannot see anything they might become more vigilant for any
+possible signs of danger and careful about what they touch. This reaction could
+have affected the participants’ motivational states in terms of their attempting
+to avoid negative events. Given that the objects used by Suzuki and Gyoba were
+all novel and meaningless, one might expect that somewhat different results
+would emerge should actual products (where a positive emotion can be elicited by
+the recognition of a well-known tactile feel) be used. Nevertheless, Suzuki and
+Gyoba’s results do at least provide preliminary evidence that people may like a
+product more if they happen to have held it in their hand(s) previously. Results
+such as these provide support for Heslin and Alper’s (1983, p. 63) claim that touching causes liking. The challenge for sensory marketers, then, is to find ways to
+increase the probability that a potential customer picks up specific products.
+One recommendation that falls out of this research is that anything that can
+be done to increase a consumer’s exposure to the tactile attributes of a product
+may ultimately have beneficial consequences on product evaluation and purchase behavior. That said, it should be noted that all of Suzuki and Gyoba’s
+(2008) stimuli had the same surface texture, and consequently, their results can
+only speak to the existence of a mere exposure effect for the macrostructural property of object shape. Further empirical research will be needed in order to determine whether the tactile mere exposure effect also extends to other haptically
+perceived product attributes, such as, for example, surface texture, pliability,
+and so on (i.e., to microstructural object attributes). It is also worth noting here
+that, just as for visual stimuli (e.g., Schacter, 1987), the tactile qualities of a given
+product might be implicitly associated with a given brand (cf. Ballesteros &
+Reales, 2004). This latter claim, together with the existence of a mere exposure
+effect for previously touched stimuli, might lead to the suggestion that tactile
+brands might exist regardless of our explicit association of a certain brand with
+a particular tactile feeling (attribute).
+Changing the tactile attributes of a product might also help to differentiate
+one’s brand from the rest of the field. For example, a recent study reported in
+Digital Photo magazine showed that people found most cameras to look pretty
+much the same; that is, the people tested in the study were unable to differentiate the brands based on visual cues alone (see Concorso Coolproject, 2009).
+Thus, changing the macrogeometric and/or geometric tactile attributes of a camera could provide an effective means of product/brand differentiation. As the
+results of the studies described in this section show, scientific endeavor doesn’t
+always confirm marketers’ intuitions about products and why they are successful. In fact, the majority of product design innovations, be they related to the
+
+286
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+tactile, visual, olfactory, or auditory attributes of a product, have typically been
+based on the intuition of the product designer/engineering or on the demands
+of the marketing executive (though see Nagamachi, 1995; Schütte et al., 2008).
+While many such decisions have led to hugely successful products and marketing campaigns, it is important to note that the majority of all new products
+fail (estimated at around 70–80% by a market research performed in 1997 by
+Linton, Matysiak, & Wilkes Inc.; Underhill, 1999, p. 163; see also Robinson,
+1998, p. 134; Zaltman, 2003, p. 3). This has led many companies to wonder
+whether there might not be a better way to go about product design, development, and marketing. It is with this backdrop in mind that more and more companies have started turning to the rapidly growing field of cognitive neuroscience
+in order to search for inspiration regarding the principles that should govern their
+future product development and marketing decisions.
+The problem in terms of relying on one’s intuitions can be seen with reference
+to an article by Gentile, Spiller, and Noci (2007) published recently in the European Management Journal. They asked several hundred people to rate the sensory modality that was most important for a range of different products. Using
+this data, they produced a table listing the most important modality for various
+products. So, for example, they suggest that Snapple soft drinks and Pringles
+potato chips are all about the taste (here agreeing with the customers questioned by McDaniel & Baker, 1977, discussed earlier), that Harley-Davidson
+motorcycles are all about the sight, while the iPod is all about the sound. We
+would, however, argue that many of their claims are simply wrong. For there is
+evidence to suggest that our perception of Pringles may have as much to do
+with the sound that they make when we bite into them (see Zampini & Spence,
+2004), while a key component of the sensory appeal of owning a Harley-Davidson
+comes from the distinctive sound that its exhaust makes (see Sapherstein, 1998;
+Spence & Zampini, 2006). Similarly, much of the success of Snapple in recent
+years can perhaps be put down to the unique sound that is elicited by opening
+one of their soft drinks bottles, and much of the appeal of iPod comes from the
+way it feels in the hand (see above; Johnson, 2007). In fact, the sound quality of
+the iPod may well be indistinguishable to the average ear from that of other
+portable music players (e.g., see http://reviews.cnet.com/4520-11297_7-65101332.html, downloaded July 20, 2009). Therefore, the data summarized in this section would appear to suggest (once again) that marketers should not base their
+decision regarding how to enhance the sensory attributes of a product successfully solely on people’s “explicit” opinions regarding a product, but also on the
+results of the laboratory-based cognitive and neuroscientific research related to
+the way in which our senses interact in eliciting a response to a given stimulus.
+The rapid development of studies investigating the cognitive and neural
+mechanisms underlying the integration of information from different sensory
+modalities (i.e., what is known as the study of multisensory processing; see
+Spence, 2002, 2008a, 2008b) is starting to reveal some of the rules governing the
+multisensory perception of objects. This research is helping to demonstrate just
+how much what one feels when one interacts with a product or surface is determined not only by what is going on at the skin surface, but also by what a consumer happens to be smelling (e.g., Churchill et al., 2009; Demattè et al., 2006;
+Laird, 1932), hearing (Gomez-Ramirez et al., 2009; Zampini, Guest, & Spence,
+2003; Spence & Zampini, 2006; see Spence, 2008b; Spence & Zampini, 2006, for
+reviews), and seeing (see Gallace & Spence, 2008b, for a review). We believe that
+
+THE COGNITIVE NEUROSCIENTIFIC APPROACH
+TO TACTILE PERCEPTION
+The rapid growth of awareness regarding the importance of the tactile (and multisensory) aspects of product design has come about not only because of recent
+developments in technology, but also because of our growing understanding of the
+mechanisms underlying tactile perception in humans (see Gallace & Spence,
+2008a, 2008b, 2010, for recent reviews). Indeed, producers are now learning
+how to develop a product’s tactile attributes so that the design optimally delivers a specific kind of perceptual experience. There has been a lot of interest
+recently, for example, in the feeling of naturalness (e.g., Overvliet & Soto-Faraco,
+2008; Spence, 2007; Whitaker, Simões-Franklin, & Newell, 2008; see also Figure 1).
+That is, advances in our neuroscientific knowledge of, as well as the cognitive
+foundations that underpin, tactile perception may soon allow designers to create products that maximize the stimulation of specific classes of sensory receptors in the skin (such as the recently discovered pleasure receptors found in
+hairy skin; Löken et al., 2009; Olausson et al., 2008), and hence elicit specific sensations, such as the feeling of naturalness, in the mind of the customer.
+Preliminary work illustrating this approach comes from Zampini, Mawhinney,
+and Spence (2006), who looked at the design of the applicator of stick deodorants.
+Participants were given a number of different stick deodorants to rub across
+their skin (see Figure 5), and they had to rate the roughness/smoothness of the
+tip of the deodorant while trying to ignore the feel of the handle of the deodorant stick. Their results showed that the roughness of the deodorant stick’s applicator handle modulated participants’ roughness judgments concerning the cap
+of the tool. These results highlight the fact that people cannot always completely
+ignore tactile sensations at one location (the hand) when simultaneously trying
+to attend/respond to stimuli presented at another body site. Cognitive neuroscience research has further revealed that hand-held tools and objects are rapidly incorporated into the body schema (see Holmes & Spence, 2006, for a review),
+and can even lead to temporary changes in body schema after the tool or object
+has been put down (Cardinali et al., 2009); That is, the deodorant stick may
+briefly be integrated into a person’s body image when he/she uses it. Results such
+as those reported by Zampini and his colleagues may therefore have important
+consequences for the development of packages and containers for those products
+that are predicted to come into contact with the skin. Indeed, given Zampini,
+Mawhinney, and Spence’s findings, one might reasonably think that the wrong
+choice of a lipstick container by a make-up company might negatively affect the
+sensation of the product on a customer’s lips (especially since the lips are the part
+of the skin surface that has the highest tactile sensitivity in humans; e.g.,
+Weinstein, 1968), and consequently also its success in the marketplace. One
+might also think about introducing temperature contrasts between the body of
+a drink container (held in the hand) and the opening that comes directly into
+contact with a customer’s lips.
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+287
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+the cognitive neuroscience approach holds the promise of delivering on design
+principles for stimulating a consumer’s senses (all of them) more effectively,
+using knowledge and understandings that stretches across product categories
+(Spence, 2002).
+
+Figure 5. A number of different deodorant sticks used in Zampini et al.’s (2006) study
+of the feel of deodorant sticks.
+
+While cognitive neuroscience researchers have distinguished between the
+contributions of several different relatively independent submodalities to the perception of touch (such as pressure, temperature, vibration, pleasure, and pain;
+Sonneveld & Schifferstein, 2008), what is remarkable is how these various sensations are always subjectively grouped into a single Gestalt percept of an individual object (albeit an object with multiple distinguishable features)
+manipulated in the hand (Gallace & Spence, in preparation). That is, the final
+perception of a product is not necessarily determined by the mere sum of its
+individual sensory attributes. Indeed, it is important to realize that many of
+the most salient attributes of our tactile experience represent not the activity
+of a single class of receptors in the skin, but instead the synergistic activation of
+different combinations of receptors in what are known as “touch blends” (see
+Katz, 1925/1989). So, for example, it has been shown that what we think of as
+the perception of wetness arises not out of the activation of receptors specialized
+for detecting the presence of wetness, but instead through the combination of
+receptors coding for temperature and pressure. Similarly, the feeling of naturalness also reflects a touch blend.
+Psychophysicists have spent a lot of time trying to determine what exactly are
+the fundamental dimensions underlying our tactile perception of surface texture.
+So, for example, Hollins et al. (1993) suggested three dimensions, namely
+rough/smooth, soft/hard, and a third dimension related to elasticity (or springiness of a surface). Meanwhile, more recently, Picard et al. (2003) came up with
+four distinct dimensions; however, it should be noted that the number and identity of the dimensions one comes up with is to some extent determined by the
+nature of the materials/surfaces that participants in these studies are given to
+evaluate (see also Giboreau et al., 2001). However, the lack of a widely accepted
+language of touch may, in the end, not matter so much, for as Randall Frost,
+author of The Globalization of Trade, has argued, “touch is a form of communication that doesn’t use words and therefore isn’t limited by the language barrier” (see Johnson, 2007).
+There is currently a great deal of research interest in trying to understand
+what drives the feeling of naturalness, given current trends for natural and/or
+288
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Source: Photograph courtesy of the first author.
+
+Cracking the Brain’s Code for Marketing Purposes
+Over the last few years, neuroscience research has begun to address questions
+related to the patterns of brain activation that might correspond to a positive/
+negative evaluation of a given product [e.g., by using brain-imaging techniques
+in the laboratory or by means of portable electroencephalography (EEG) recorders
+worn by people while shopping; e.g., Lewis & Brigder, 2005]! This kind of research
+comes under the heading of “neuromarketing” (see Lewis & Brigder, 2005). This
+strategy promises to enable researchers to understand which product attributes are more attractive for a potential costumer by bypassing his/her explicit
+evaluation of it (as obtained with classic questionnaire procedures; see also
+Lindstrom, 2008; McClure et al., 2004; Miles, 2009).
+One frequently cited example of research in this field regards a Coca-Cola versus Pepsi-Cola blind test performed in a functional magnetic resonance imaging (fMRI) scanner (see McClure et al., 2004). When asked which of two
+anonymous beverages they preferred, most participants reported a preference
+for the drink that actually happened to be Pepsi-Cola. Measures of brain activation during the tasting showed the activation of an area responsible for coding the reward value of stimuli, namely the ventrolateral prefrontal cortex (see
+the section on touch and pleasure below). By contrast, when they were aware of
+which brand was presented, they preferred Coca-Cola and their brain scans
+revealed increased activation of the hippocampus, midbrain, and dorsolateral prefrontal cortex; these areas of the brain are involved in memory, and emotional
+information processing. On the basis of their results, McClure et al. concluded
+that their participants’ preference for Coca-Cola was driven more by the brand
+image than by the taste of the product itself. Similarly, Braeutigam et al. (2001)
+have used magnetoencephalography (MEG) to demonstrate that high salience
+choices (i.e., the decision to buy items that were highly familiar to the participants) activated the right parietal cortex more than other areas of the brain.
+These results clearly suggest an important involvement of areas of
+the brain responsible for the processing, storage, and control of attention regarding the specific attributes of products/brands that are important in driving shopping behavior.
+Although progress has been made toward understanding the neural correlates
+of tactile perception and tactile object recognition/representation (see Gallace &
+Spence, 2008a, 2008b, in preparation), we would argue that the neuroimaging
+approach to the design of products that appeal to the sense of touch (as well as
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+289
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+ecologically friendly products. Understanding the way in which our brain combines information regarding different aspects of tactile perception (and from
+different sensory modalities) in order to give rise to the perception of a particular quality of a stimulus might offer important opportunities for product designers. Marketers also need to be aware of which characteristics of a product (at the
+macro- and/or microgeometric level) need to be modulated (and in what proportion) in order for it to be perceived as desirable. Another important contribution of the cognitive neuroscience approach has come from the mathematical
+modeling of multisensory contributions to hedonic judgments (discussed earlier). One might even wonder whether the MLE approach to multisensory integration could be brought to bear on the question of which combination of sensory
+cues can best convey the feeling of naturalness in a product and its packaging.
+
+Touch and Pleasure
+Certainly, if one wants to understand the mechanisms underlying the effect of
+touch on people’s shopping behaviors, cognitive and neuroscientific studies
+addressing the relationship between touch and pleasure are going to prove particularly relevant (see Bonapace, 2002; Hekkert, 2006; Hofmeester, Kemp, &
+Blankendaal, 1996, for a discussion of the importance of pleasure and sensuality in product design). Over the last few years, researchers have started to
+address questions such as: Why do tactile sensations sometimes have such a
+strong effect on people’s behavior? How is pleasant touch coded in the brain? And
+290
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+to the other senses) is still not practical. Further research on this topic will be
+necessary in the years to come in order to improve our understanding of people’s
+use of tactile information in product evaluation. Indeed, the constraints currently associated with neuroimaging need to be borne in mind. For example,
+the currently popular technique of fMRI requires participants to lie in a narrow
+(some would say claustrophobic) tube and keep their head absolutely still. Such
+constraints obviously make it more difficult to engage in any kind of naturalistic haptic manipulation of a product/package. The development of the new range
+of vertical bore scanners (which allow the participant to sit upright) will no
+doubt help. At the moment, though, the use of portable electrophysiological
+recording devices (such as offered by measuring event-related brain potentials;
+ERPs) seems the more viable solution. We believe that the use of brain-imaging
+technologies will certainly constitute an important basis for the design of more
+appealing product in the future. For example, if marketers expect that a given
+product is bought on the basis of more emotional than rational factors, they
+should understand which characteristics of the surface of their product have
+the strongest effect in eliciting the activation of those areas of the brain responsible for the emotional processing of the stimuli. In the future, the use of brainimaging techniques might also help to unravel the neural basis of the affective
+ventriloquism effect that we argued earlier may play an important role in product appreciation. (Note that laboratory-based research has recently uncovered
+the neural substrates of the audiovisual spatial ventriloquism effect; see Bonath
+et al., 2007; Macaluso et al., 2004.) We believe that understanding the neural basis
+of the affective ventriloquism effect might be just a step away from trying to
+enhance and exploit it, with the ultimate aim of designing a new breed of “human
+cognition–centered” products.
+As far as market segmentation is concerned, it is worth noting that elderly
+people use different functional brain networks than younger people when carrying out the same cognitive task, presumably reflecting a compensation for
+reduced efficiency of certain of the brain areas typically used by young adults
+in these tasks (e.g., Cabeza, 2001). Marketers should therefore not only consider the importance that different brain areas have in driving particular behaviors (such as, for example, remembering the name or feel of a given product)
+but also that different mechanisms (and different brain networks) can be activated when performing the same task in different groups of people. Gaining a
+better understanding of the neural circuits activated in a given population when
+performing a given task might provide important cues for designing products
+(or marketing campaigns) that are better suited for certain people rather than
+others.
+
+ADVERTISING A PRODUCT’S TACTILE QUALITIES
+An important problem for those companies whose products have desirable tactile/
+haptic properties is that the typical forms of advertising (print media, radio,
+television, and lately Internet campaigns) can only deliver information to the eyes
+and/or ears of the potential customer (e.g., Johnson, 2007; Lucas & Britt, 1950;
+Robinson, 1998, p. 179). The question to be answered then becomes one of how
+a company can appeal to/stimulate a potential customer’s sense of touch. It
+turns out that there are actually a number of solutions here. One possibility
+involves the use of touch-related adjectives in advertising or naming a given
+product (or putting the emphasis on the tactile attributes of the products on
+the packaging itself). This is the case for many products, from fabric conditioners to beauty products and accessories, comprising even everyday household
+items and beverages: Take Nivea’s new Irresistibly Smooth and Light Touch
+body lotions, for example.
+A second and somewhat more subtle approach may be to use synesthetic4
+advertising in order to stimulate a sense that cannot be stimulated directly,
+using more indirect means (see Nelson & Hitchon, 1995, 1999; Vickers & Spence,
+2007). So, for example, take the following examples: The Lou Lou perfume brand
+used the synesthetic copy “When the perfume becomes a caress . . . ”; Purex Toss
+’n Soft fabric softener claimed “Softness you can smell”; and for Skin Musk
+cologne, the strap line was “If warmth had a scent, it would be Skin.” In all these
+cases, the advertising tries to stimulate tactile sensations by means of synesthetic
+associations. If anything, this trend toward sensory blending is predicted to
+increase in the coming years (Meehan, Samuel, & Abrahamson, 1998).
+Many designers have also made frequent attempts to evoke the sense of touch
+by means of visual content, whenever relevant to the product to be advertised. Different kinds of products, including foods, drinks, fabric conditioners, furniture,
+moisturizing creams, and clothing, all seem to be well suited to being accompanied
+4
+
+From the word “synesthesia,” describing a phenomenon in which stimulation in a given sensory
+modality automatically/involuntarily leads to an additional sensory experience (which is frequently, but not always, experienced in a different sensory modality; e.g., Baron-Cohen &
+Harrison, 1997). Note that synesthetic correspondences have also been demonstrated in neurologically normal individuals (e.g., Gallace & Spence, 2006).
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+291
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+under what conditions can tactile stimuli activate the neural networks responsible for the perception of pleasure in the brain? Much of the excitement over
+the last few years has come from the discovery that a class of receptors in the
+human skin seems to code for pleasant touch (Francis et al., 1999). Specifically,
+these receptors (C afferents) respond vigorously to the slow stroking of the skin
+but respond relatively poorly to rapid deformations of the skin surface (e.g.,
+Bessou et al., 1971; Iggo, 1960; see also Löken et al., 2009; Olausson et al., 2008).
+Interestingly, it turns out that these receptors are only located in the hairy, but
+not in the glabrous, skin. Clearly, from the point of view of the possible application of such findings, this represents something of a challenge given that so
+much of our product interactions take place with the non-hairy or glabrous skin
+of the hands, and the fact that tactile stimulation at the hand can dominate
+that at other body sites (e.g., von Békésy, 1963; cf. Zampini, Mawhinney, &
+Spence, 2006).
+
+CONCLUSIONS
+This review has highlighted just how important tactile content can be to customers’ evaluation of many products (e.g., Fiore, 1993; Fiore & Kimle, 1997;
+Holbrook, 1983; cf. Heslin & Alper, 1983). Even more important is the observation that people, and costumers in particular, seem to report a “need for touch”
+regarding certain classes of products that they might be considering buying (e.g.,
+Citrin et al., 2003; Heslin & Alper, 1983; McCabe & Nowlis, 2003; Peck & Childers,
+2003a, 2003b). The research reviewed here has shown that touch can have a profound effect both on people’s product evaluation responses and also on sales.
+Although an unequivocal answer as to why touch has such a profound effect is still
+lacking (primarily due to the scarcity of empirical research in this field), there are
+a number of different possibilities that need to be considered: First, touch has been
+shown to have a highly emotional value (see Gallace & Spence, 2008c; Haans &
+IJsselsteijn, 2006, for recent reviews; see also Sonneveld & Schifferstein, 2008).
+Indeed, it has been demonstrated that our skin contains receptors that directly
+elicit emotional responses (Löken et al., 2009; Winkelmann, 1959; see also
+292
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+by images that are specifically selected to evoke tactile sensations in the mind of
+the potential buyers. So, for example, Procter & Gamble, for their Fairy Liquid fabric conditioner advertising campaign, made use of images reminding of soft sensations (such a fluffy teddy bear, a baby falling on his backside, green grass, etc.).
+Another successful approach that has increasingly been used by marketing campaigns in the last few years is to send potential purchasers of high-end products
+direct mailings incorporating the innovative uses of tactile graphics and tactile
+design second (see Street & Lewis, 2003, for a number of excellent examples; see
+also Stephens, 2008). Note here also the potential benefits in terms of the mere
+exposure effect (see above).
+A final successful approach to the advertising of the tactile attributes of products has come from the modification of the auditory cues of a product in an advertisement. This technique can be used to suggest to the customer what the tactile
+qualities of the product will be like. For instance, the sound of the crack of the
+chocolate on a Magnum ice cream tells the person who is eating it (and anyone
+else who can hear the sound) about the tactile attributes of the chocolate coating.
+Boosting the sound of the chocolate cracking in a radio or TV advertisement can
+then be used to enhance a viewer’s perception of the texture of the chocolate coating (see Spence & Zampini, 2006). Similarly, many years ago, Gillette used the
+sound of the edge of a credit card being drawn across a person’s cheek to highlight
+the smoothness of the feel of the skin resulting from the use of their shaving products (see Lederman, 1979). Interestingly, neuroimaging research by Kitagawa and
+colleagues (see Kitagawa & Spence, 2006) has recently shown that replaying the
+realistic sound of a brush being drawn across the ears can elicit activity in the tactile parts of the brain (despite the fact that no tactile stimulation was provided).
+Thus, when thinking about advertising the tactile attributes of one’s products, it
+is important to consider how best to get them across using the available auditory
+and visual modes of communication. The key point here is that the inability to
+directly stimulate the consumer’s skin does not mean that advertising cannot
+reach out to touch the consumer using their other senses. The strategies highlighted in this section can be used by companies to help appeal to the sense of
+touch by means of the standard visual and audiovisual media.
+
+Internet Shopping in the Age of Virtual Touch
+Over the last few years, people have been making an increasing proportion of
+their purchases via the Internet; Gartner Inc. (2007) argues that this trend is
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+293
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Francis et al., 1999). Although evidence regarding the emotional valence of tactile stimulation has primarily been provided by studies of human-to-human
+interactions (i.e., interpersonal touch), common sense suggests that this could
+also be true for human-to-object interactions (see, for example, the emotional
+valence of the transitional objects to infants, as described by Winnicot, 1964; see
+also Peck & Wiggins, 2006; Sonneveld & Schifferstein, 2008, for a discussion of
+this point). As a consequence, information regarding a given product (e.g., the
+name or brand) that has been explored haptically can be linked neurally with
+the pleasant emotions elicited by the touch of the product itself. That said, it
+should be noted that there may also be important differences between the patterns
+of brain activation seen following intrapersonal (i.e., touching the self), interpersonal (being touched by another), and touching of an inanimate object (see also
+Sonneveld & Schifferstein, 2008). As far as the role of emotional content is concerned, the suggestion that has been outlined here is that affective ventriloquism
+might affect a person’s estimate regarding the qualities and pleasantness of a
+given product. That is, under those conditions where touch is important for product choice, the emotional sensations elicited by this sensory modality might be
+more effective in modulating people’s overall (multisensory) product experience
+and modulating the sensations perceived by other sensory modalities. The mathematical modeling of such affective multisensory interactions using the MLE
+procedure was outlined as a potentially very fruitful area for future research.
+An alternative interpretation of the effect of touch in product evaluation concerns the fact that touch seems to provide a direct and more intimate connection with the product. Indeed, in order to touch a given product, a potential
+costumer needs to reach out and explore it actively. Therefore, the perception of
+acting on an object, deciding when, where, and how to explore it by establishing a direct connection with it (and not merely being a passive spectator), might
+provide an important dimension to the hedonic experience of those products
+that can be explored haptically (see Gallace & Spence, in preparation). It is also
+worth noting that touch has often been considered as the sensory modality that
+cannot be fooled (i.e., as being, in some sense, the most reliable of the human
+senses; see Rock & Victor, 1964; Spence & Gallace, 2008); therefore, people might
+feel more confident about buying something that they have touched before rather
+than something that they have only seen (cf. Grohmann, Spangenberg, & Sprott,
+2007). It may well be that touch provides the most reliable estimate regarding
+a product’s hedonic value. As such, touch might appeal to more basic needs and
+perhaps automatically generate liking/disliking responses at both an explicit
+and implicit level (Grohmann, Spangenberg, & Sprott, 2007; Williams & Bargh,
+2008). Unfortunately, however, as far as this point is concerned, research has only
+dealt with the more social aspects of touch (where it has been shown that tactile sensations affect physiological parameters; e.g., Edens, Larkin, & Abel,
+1992). Whether or not the interaction with more or less pleasant products (rather
+than social interactions) leads to changes in people’s physiological state (e.g., their
+heart rate, skin conductance, etc.) is a research question that cognitive neuroscientists will need to address in the coming years.
+
+DIRECTIONS FOR FUTURE RESEARCH
+One area that seems bound to grow is the development of “signature feels”
+associated with the packaging of a brand. There has been a long history of companies developing and trademarking signature colors or looks (see Howes,
+2005; Solomon, Zaichkowsky, & Polegato, 1999), and, more recently, trademarking product sound (Lindstrom, 2005; Spence & Zampini, 2006; Treasure,
+2007). It would seem only natural, then, as packaging and coating technologies
+develop, for companies to consider the possibility of trademarking a brand’s
+signature feel, and beyond that, of trying to protect the multisensory Gestalt
+294
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+likely to continue. Given this prediction, no company can afford to leave the possibilities offered by Internet shopping unexploited. These observations, together
+with the results of the research described earlier (highlighting the importance
+of tactile interaction to the whole multisensory product experience, at least for
+certain categories and brands of products), raise the key question of what a
+company can (and should) do in the Internet age to try and deliver at least some
+of the tactile aspects of product experience to the increasing number of shoppers
+who make their purchases over the Internet (see Phillips et al., 1997). It is worth
+noting here that the intrinsic qualities of a product, such as its color, smell, or
+tactility, can often be more important in determining its perceived quality than
+the product-extrinsic cues, such as brand name, price, and store image (e.g.,
+Syzbillo & Jacoby, 1974; Underhill, 1999). One oft-touted solution to the dilemma
+comes from the suggestion that virtual haptic reality devices might soon be
+used to deliver realistic haptic (and tactile) experiences to the potential consumer sitting in their own home (e.g., Magnenat-Thalmann et al., 2007).
+Virtual haptic devices have certainly come a long way in the last few years
+(see Alper, 1999, for a review). For example, there has been progress in the development of tactile computer mice that provide vibrotactile feedback that varies
+as a function of the texture that is presented under the cursor on the computer
+screen (e.g., Kyung, Kim, & Kwon, 2007). Despite this recent progress, however,
+we are still a long way from commercially viable (and realistic) haptic interfaces that can bring the tactile attributes of the retail shopping experience into
+the average home. This is not to say that there are not very promising devices
+that allow a person to haptically explore three-dimensional virtual objects (see,
+for example, the Phantom by SensAble Technologies, Inc. or the Falcon by Novint
+Technologies, Inc.), but at the moment such devices are rarely found in the home.
+Moreover, it is unclear whether these devices will ever be able to deliver the
+subtle differences in product feel/texture that increasingly distinguish many of
+the different products/brands in the marketplace. Given these limitations, it
+seems unlikely that companies will be able to provide the shopper with an appropriately realistic and nuanced haptic/tactile experience by means of the home
+computer anytime soon (though see the progress that have recently been made
+to the simulation of textiles by means of force feedback devices; e.g., MagnenatThalmann et al., 2007; Volino et al., 2007). For the moment, though, it would
+therefore seem that for those brands that have tactile brand capital, in-store shopping remains the only solution. Alternatively, given the recognition of the importance of, but the inability to provide, tactile product experience over the Internet,
+the alternative solution for companies would appear to be for them to simply facilitate the return of unwanted products (cf. Citrin et al., 2003; Quick, 1999).
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+295
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+of sensory attributes, given the multisensory nature of our overall product
+experience (see Bloch, 1995; Schifferstein & Spence, 2008). Indeed, as Howes
+(2005) notes, pack feel and shape constitute crucial aspects of experiential
+branding.
+One of the most important challenges for innovative companies will therefore
+be to answer the following question: What does our brand feel like to the consumer’s touch? What are the emotional and cognitive contents that our
+brand/product wants to communicate via the sense of touch? Once the message
+to be communicated by touch has been defined, the challenge becomes one of
+choosing those tactile sensations that are best suited to deliver that message (e.g.,
+Smets & Overbeeke, 1995). Unfortunately, this step is further complicated by the
+fact that a proper “lexicon of touch” is still lacking (e.g., Philippe et al., 2003;
+Spence & Gallace, 2008; though see also Johnson, 2007; Stadtlander &
+Murdoch, 2000). That is, tactile sensations are not as easily labeled as visual sensations (see Sonneveldt & Schifferstein, 2008). Moreover, not as much is currently known about the way in which our brain analyzes, recognizes, and stores
+tactile information (as, for example, is known about the mechanisms of visual
+information processing). Further research in the fields of experimental psychology and cognitive neuroscience may certainly be of great help here. Finally,
+once a particular tactile feeling has proven to be effective in terms of representing the brand or message, it needs to be translated into a suitable physical
+form (i.e., a tactile texture and/or shape). This latter step can certainly benefit from
+the advances that the last few years have witnessed in the development of new
+materials and coating technologies (e.g., Lindstrom, 2005). More research is also
+urgently needed in more realistic consumer settings.
+Another area of possible development to further the use of touch in marketing is related to the question of whether the tactile attributes of a particular product and/or its packaging can be engineered to enhance the purchasing impulse
+(Robinson, 1998, p. 204; Rook, 1987; see also Schoormans & Robben, 1997). This
+might be achieved by one of two different means: (1) the design of a particular
+shape that, when on display, “invites” potential buyers to pick it up and hold it
+in their hands (note indeed that it is common knowledge among marketers that
+people are more likely to buy something if they can be induced to pick it up off
+the shelves); (2) the design of a packaging that when touched elicits a pleasurable experience, or at least an experience that is compatible with the characteristics that a potential buyer would like to find in a given product (e.g., softness
+for a beauty care product or firmness for a tool). There may also be scope to
+develop products/packaging that capture a customer’s attention because the
+feel of the product is noticeably different from what is expected on the basis of
+the product’s visual features (Schifferstein & Spence, 2008). The first author
+still remembers the time, several years ago now, that he first picked up the
+envelope in which the tasting menu at the Fat Duck restaurant had been placed.
+It looked to have the texture of a regular vellum envelope rather than a traditional envelope. However, there was surprise (shock even) when actually touched;
+the texture of the envelope actually felt more like animal skin. Using multisensory incongruence to capture customer attention should, however, be used with
+caution in the area of multisensory product design (see Ludden, Schifferstein, &
+Hekkert, in press; Ludden & Schifferstein, 2007; Schifferstein & Spence, 2008).
+In particular, it may only be appropriate for products/packaging where the norm
+is clear (otherwise, what was intended to elicit surprise/attentional capture
+might instead end up looking simply like a case of poor design).
+
+296
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+An alternative approach to the engineering of specific product qualities/attributes that deserves a mention here comes from the Kansei engineering approach
+(e.g., Nagamachi, 1989, 1995), introduced at the start of the 1970s. This is a
+methodology for product development that translates the feelings, impressions,
+and emotions of users and customers into concrete design parameters (see Schütte
+et al., 2008; Barnes & Lillford, 2006). One aspect of the Kansei approach that,
+on the surface at least, would seem very similar to some of the research outlined/
+proposed here comes from the stress it places on the importance of the impression a person gets from each of their senses. However, the Kansei approach differs from the cognitive neuroscience approach in that it doesn’t say much about
+how the senses interact (i.e., the topic of multisensory integration that has been
+such a central part of this article). What is more, the Kansei approach tends to
+emphasize the subjective evaluation of products by people; that is, extensive use
+is made of semantic differential scales (Osgood, Suci, & Tannenbaum, 1957) involving people self-reporting against pairs of bipolar adjectives (such as attractive–not
+attractive, traditional–not traditional) on Likert-like scales. By contrast, the
+cognitive neuroscience approach outlined here tends to be very skeptical of subjective reporting, given the many occasions on which it has been shown to lead
+to misleading outcomes.
+It is important, though, to note the important multisensory challenge that is
+lurking here, especially in the context of supermarket shopping. For, according
+to Sacharow (1970), the average shopper spends (or at least they did in the
+1970s) just under half an hour shopping on a typical trip to the supermarket.
+In that time, they will select approximately 14 items from a range of 6300 on
+display (according to Robinson, 1998, p. 172, the range of available items has
+jumped to 17,000–20,000, though the duration of the typical shopping trip hasn’t
+changed). Clearly, by itself, pleasant touch isn’t going to be enough to guarantee capturing the attention of the consumer, especially when as many as
+60–75% of purchases are made on impulse (see Miodownik, 2005; Robinson,
+1998, p. 204; Sacharow, 1970; Schoormans & Robben, 1997; see also Dickson &
+Sawyer, 1990), although, that said, supermarkets set up displays at the end of
+aisle with just this objective in mind (see Robinson, 1998, pp. 179–180). What
+one also needs are visually attention-capturing product/packaging attributes
+as well (e.g., Barnes & Lillford, 2006; Garber, Hyatt, & Boya, 2008; Schindler,
+Berbaum, & Weinzimer, 1987). In the context of the present chapter, such
+attention-capturing visuals clearly need to be carefully coordinated with the
+tactile product attributes in order to ensure a final impression that is as multisensorially congruent (or, on occasion, incongruent) as possible.
+One of the most important challenges currently facing marketers and product designers concerns how to use tactile design in order to reach out to the rapidly growing aging population. Given the current paucity of research in this
+area, it will be critical to develop our understanding of how this heterogenous
+group (see Silver Dollar, 2008) responds to the tactile aspects of product
+design/marketing interventions. For example, one might expect that age differences might determine/interact with changes in older people’s need for touch.
+Indeed, it is now well known that aging leads to reduced tactile sensitivity (e.g.,
+Deshpande et al., 2008; Lin et al., 2005; Nusbaum, 1999). This means that products need to be designed in order to meet the specific needs and desires of different
+sections of the population. In fact, one thing elderly people often complain about
+(perhaps more than other sections of the population) is that no one wants to
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+297
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+touch them (see Field, 2001). Thus, products that promise to fill this need for tactile stimulation are likely to represent a successful marketing proposition. It is
+interesting to note, however, that at the present time, most of the marketing
+seems to be directed at the younger and middle aged rather than to the older
+section of the population (Underhill, 1999), although the trend seems about to
+change (see Kohlbacher & Herstatt, 2008, for a discussion on this point). Here
+it may be particularly worthwhile investigating whether there are any changes
+in the need for touch (as assessed, for example, by Peck & Childers’s, 2003a,
+2003b, Need for Touch questionnaire; see Table 1) for people at different stages
+of the lifespan. We would predict that older people should score higher on their
+need for touch (see Field, 2001). Should such a result be obtained, this would provide information as to how and when this change occurs (i.e., at which age), and
+just how physiological decline relates to psychological needs. However, one simple to implement suggestion is that packages should be made smaller for older
+adults, since they are likely to be part of a smaller household (Silver Dollar,
+2008).
+A further important issue for future research relates to the development of
+online sales. Intuitively, it has been suggested that goods requiring multisensory
+input in reaching product choice decisions will be less likely to be purchased
+over the Internet. Yet, on the other hand, the more senses a brand engages with,
+the closer the bond with the customer is likely to be (Lindstrom, 2005; Neff,
+2000; Vickers & Spence, 2007). Not surprisingly, then, the products that consumers are most willing to purchase via electronic means are those they are
+most familiar with. Products such as music CDs, videos of favorite movies, previously purchased apparel items, and basic computer equipment lend themselves to purchase via the Internet. Those shopping situations in which the
+consumer feels the need to acquire product information through tactile experience, where the consumer is uncertain as to the specific product being sought,
+or where the consumer pursues non–product-related shopping benefits (e.g.,
+social benefits) will be slower to successfully adapt to an electronic (or home
+television sales) format.
+How, then, can Internet-sales companies deal with the lack of tactile input that
+their customers experience when buying online? The challenge here is related
+on the one hand to the development of technologies capable of delivering credible and reliable tactile sensations over distance, and on the other to the use marketing strategies that somehow allow people to “touch before buying.” Until such
+time as home virtual haptic reality has improved dramatically (and the cost
+has dropped substantially), we may see customers increasingly going to the
+store in order to experience the tactile attributes of the products that they are
+considering buying, only then, once they have made their product selections, to
+return home empty-handed to make their purchases over the Internet and so
+save money, rather than moving to the checkout (see Underhill, 1999).
+A final important topic requiring further research in the years to come relates
+to the question of what is (and what is not) pleasurable to touch (see Gallace &
+Spence, in preparation, for a review of the cognitive and neural basis of tactile
+aesthetics). That is, if a given product is designed to appeal to the customer’s sense
+of touch, it is critical to know under what specific forms of stimulation people
+report pleasant tactile experiences. This will require a better understanding of
+touch blends, such as the feel of “natural,” or whatever tactile attribute/sensation
+happens to come into fashion next. A thorough investigation of the more hedonic
+
+REFERENCES
+Alais, D., & Burr, D. (2004). The ventriloquist effect results from near-optimal bimodal
+integration. Current Biology, 14, 257–262.
+Alper, J. (1999). New interfaces make virtual world tangible. Science, 283, 1097–1099.
+Argo, J., Dahl, D. W., & Morales, A. C. (2006). Consumer contamination: How consumers
+react to products touched by others. Journal of Marketing, 70, 81–94.
+Atkinson, J., & Braddick, O. (1982). Sensory and perceptual capacities of the neonate.
+In P. Stratton (Ed.), Psychobiology of the human newborn (pp. 191–220). London: John
+Wiley.
+Bader, A. P., & Phillips, R. D. (1999). Fathers’ proficiency at recognizing their newborns
+by tactile cues. Infant Behavior and Development, 22, 405–409.
+Ballesteros, S., & Reales, J. M. (2004). Intact haptic priming in normal aging and
+Alzheimer’s disease: Evidence for dissociable memory systems. Neuropsychologia, 42,
+1063–1070.
+Barnes, C., & Lillford, S. (2006). The affective design evaluation toolkit. Paper presented
+at the 15th IAPRI World Conference on Packaging (pp. 395–400).
+Baron-Cohen, S., & Harrison, J. (Eds.). (1997). Synaesthesia: Classic and contemporary
+readings. Oxford: Blackwell Publishers.
+Bessou, P., Burgess, P. R., Perl, E. R., & Taylor, C. B. (1971). Dynamic properties of
+mechanoreceptors with unmyelinated (C) fibers. Journal of Neurophysiology, 34,
+116–131.
+Bloch, P. H. (1995). Seeking the ideal form: Product design and consumer response.
+Journal of Marketing, 59, 16–29.
+Bolanowski, S. J., Verrillo, R. T., & McGlone, F. (1999). Passive, active and intra-active (self)
+touch. Somatosensory & Motor Research, 16, 304–311.
+Bonapace, L. (2002). Linking product properties to pleasure: The sensorial quality assessment method. In W. S. Green & P. W. Jordan (Eds.), Pleasure with products: Beyond
+usability (pp. 189–217). London: Taylor & Francis.
+Bonath, B., Noesselt, T., Martinez, A., Mishra, J., Schwiecker, K., Heinze, H.-J., &
+Hillyard, S. A. (2007). Neural basis of the ventriloquist illusion. Current Biology, 17,
+1697–1703.
+Bornstein, R. F., & d’Agostino, P. R. (1992). Stimulus recognition and the mere exposure
+effect. Journal of Personality and Social Psychology, 63, 545–552.
+Brown, R. L. (1958). Wrapper influence on the perception of freshness in bread. Journal
+of Applied Psychology, 42, 257–260.
+Burke, R. R. (1997). Retail shopping in a virtual store. In R. A. Peterson (Ed.), Electronic
+marketing and the consumer (pp. 81–88). Thousand Oaks, CA: Sage Publications.
+Bushnell, E. W., Shaw, L., & Strauss, D. (1985). Relationship between visual and tactual
+exploration by 6-month-olds. Developmental Psychology, 21, 591–600.
+Cabeza, R. (2001). Cognitive neuroscience of aging: Contributions of functional neuroimaging. Scandinavian Journal of Psychology, 42, 277–286.
+Calkins, E. E. (1932). What consumer engineering really is. In R. Sheldon & E. Arens (Eds.),
+Consumer engineering: A new technique for prosperity (pp. 1–14). New York: Harper &
+Brothers.
+Cardello, A. V. (1994). Consumer expectations and their role in food acceptance.
+In H. J. H. MacFie & D. M. H. Thomson (Eds.), Measurement of food preferences
+(pp. 253–297). London: Blackie Academic & Professional.
+
+298
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+aspects of touch would seem a necessary step in order to help companies to design
+new and more pleasurable products for their market.
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+299
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Cardello, A. V., Maller, O., Bloom-Masor, H., Dubose, C., & Edelman, B. (1985). Role of consumer expectancies in the acceptance of novel foods. Journal of Food Science, 50,
+1707–1714, 1718.
+Cardinali, L., Frassinetti, F., Brozzoli, C., Urquizar, C., Roy, A. C., & Farnè, A. (2009).
+Tool-use induces morphological updating of the body schema. Current Biology, 19,
+R478–R479.
+Castiello, U., Zucco, G. M., Parma, V., Ansuini, C., & Tirindelli, R. (2006). Cross-modal interactions between olfaction and vision when grasping. Chemical Senses, 31, 665–671.
+Cheskin, L. (1957). How to predict what people will buy. New York: Liveright.
+Churchill, A., Meyners, M., Griffiths, L., & Bailey, P. (2009). The cross-modal effect of fragrance in shampoo: Modifying the perceived feel of both product and hair during and
+after washing. Food Quality and Preference, 20, 320–328.
+Citrin, A. V., Stem, D. E., Jr., Spangenberg, E. R., & Clark, M. J. (2003). Consumer need
+for tactile input: An Internet retailing challenge. Journal of Business Research, 56,
+915–922.
+Concorso Coolproject [Coolproject competition]. (2009). Digital Camera Magazine (Italian Edition), 78, 99.
+Cox, D. F. (1967). Risk taking and information handling in consumer behavior. Boston,
+MA: Graduate School of Business Administration, Harvard University.
+Crusco, A. H., & Wetzel, C. G. (1984). The Midas touch: The effects of interpersonal touch
+on restaurant tipping. Personality and Social Psychology Bulletin, 10, 512–517.
+de Chernatony, L., & McDonald, M. H. B. (1992). Creating powerful brands. Oxford: Butterworth Heinemann.
+de Gelder, B., & Vroomen, J. (2000). The perception of emotions by ear and eye. Cognition and Emotion, 14, 289–311.
+Demattè, M. L., Sanabria, D., Sugarman, R., & Spence, C. (2006). Cross-modal interactions between olfaction and touch. Chemical Senses, 31, 291–300.
+Deshpande, N., Metter, E. J., Ling, S., Conwit, R., & Ferrucci, L. (2008). Physiological correlates of age-related decline in vibrotactile sensitivity. Neurobiology of Aging, 29,
+765–773.
+Dickson, P. R., & Sawyer, A. G. (1990). The price knowledge and search of supermarket
+shoppers. Journal of Marketing, 54, 42–53.
+Does It Make Sense? (2007). Contact: Royal Mail’s Magazine for Marketers (Sensory
+Marketing Special Edition). London: Redwood.
+Edens, J. L., Larkin, K. T., & Abel, J. L. (1992). The effect of social support and physical
+touch on cardiovascular reactions to mental stress. Journal of Psychosomatic Research,
+36, 371–381.
+Eitzinger, C. (2005). Measuring feelings and expectations associated with texture. Unpublished manuscript.
+Ellison, S., & White, E. (2000, November 24). “Sensory” marketers say the way to reach
+shoppers is the nose. Wall Street Journal. http://www.financialexpress.com/
+old/fe/daily/20001127/fst27007.html.
+Ernst, M. O. (2006). A Bayesian view on multimodal cue integration. In G. Knoblich,
+I. M. Thornton, M. Grosjean, & M. Shiffrar, (Eds.), Human body perception from the
+inside out (pp. 105–131). Oxford: Oxford University Press.
+Ernst, M. O., & Banks, M. S. (2002). Humans integrate visual and haptic information in
+a statistically optimal fashion. Nature, 415, 429–433.
+Ernst, M. O., & Bülthoff, H. H. (2004). Merging the senses into a robust percept. Trends
+in Cognitive Sciences, 8, 162–169.
+Field, T. (1998). Massage therapy effects. American Psychologist, 53, 1270–1281.
+Field, T. (2001). Touch. Cambridge, MA: MIT Press.
+Fiore, A. M. (1993). Multisensory integration of visual, tactile, and olfactory aesthetic
+cues of appearance. Clothing and Textile Research Journal, 11, 45–52.
+Fiore, A. M., & Kimle, P. A. (1997). Understanding aesthetics for the merchandising &
+design professional. New York: Fairchild Publications.
+
+300
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Fitzsimons, G., Hutchinson, J. W., Williams, P., Alba, J. W., Chartrand, T., Huber, J., et al.
+(2002). Non-conscious influences on consumer choice. Marketing Letters, 13, 269–279.
+Francis, S., Rolls, E. T., Bowtell, R., McGlone, F., O’Doherty, J., Browning, A., Clare, S., &
+Smith, E. (1999). The representation of pleasant touch in the brain and its relationship with taste and olfactory areas. Neuroreport, 25, 453–459.
+Freedberg, D., & Gallese, V. (2007). Motion, emotion and empathy in esthetic experience.
+Trends in Cognitive Sciences, 11, 197–203.
+Frost, R. (2006). Feeling your way in a global marketplace. http://www.brandchannel.com/
+features_effect.asp?pf_id⫽302.
+Gallace, A., & Spence, C. (2006). Multisensory synaesthetic interactions in the speeded
+classification of visual size. Perception & Psychophysics, 68, 1191–1203.
+Gallace, A., & Spence, C. (2008a). A memory for touch: The cognitive science of tactile memory. In E. Chatterjee (Ed.), Touch in museums: Policy and practice in object handling
+(pp. 163–186). Oxford: Berg Publications.
+Gallace, A., & Spence, C. (2008b). The cognitive and neural correlates of “tactile consciousness”: A multisensory perspective. Consciousness and Cognition, 17, 370–407.
+Gallace, A., & Spence, C. (2010). The science of interpersonal touch: An overview. Neuroscience & Biobehavioral Reviews, 34, 246–259.
+Gallace, A., & Spence, C. (2009). The cognitive limitations and neural correlates of tactile memory. Psychological Bulletin, 135, 380–406.
+Gallace, A., & Spence, C. (in preparation). The cognitive and neural foundations of tactile aesthetics.
+Garber, L. L., Jr., Hyatt, E. M., & Boya, Ü. Ö. (2008). The mediating effects of the appearance of nondurable consumer goods and their packaging on consumer behavior. In
+H. N. J. Schifferstein & P. Hekkert (Eds.), Product experience (pp. 581–602). London:
+Elsevier.
+Gartner Inc. (2007, April 24). Gartner says 80 percent of active Internet users will have
+a “Second Life” in the virtual world by the end of 2011. http://www.gartner.com/
+it/page.jsp?id⫽503861. Downloaded July 7, 2008.
+Gentile, C., Spiller, N., & Noci, G. (2007). How to sustain the customer experience: An
+overview of experience components that co-create value with the customer. European
+Management Journal, 25, 395–410.
+Giboreau, A., Navarra, S., Faye, P., & Dumorteir, J. (2001). Sensory evaluation of automotive fabrics: The contribution of categorization tasks and non-verbal information to
+set-up a descriptive method of tactile properties. Food Quality and Preference, 12,
+311–322.
+Gladwell, M. (2005). Blink: The power of thinking without thinking. New York: Little,
+Brown, & Company.
+Gleckman, H. (2000). Buying clothes online: Color me jaded. BusinessWeek Online, May 1.
+Gomez-Ramirez, M., Lee, C., Dammann, J. F., III, Craig, J. C., Hsaio, S. S., & Yoshioka, T.
+(2009). Interactions between tactile and auditory signals in roughness perception:
+A human psychophysical study. Poster presented at the 10th Annual Meeting of the
+International Multisensory Research Forum, New York City, June 29–July 2.
+Green, C. D. (1995). All that glitters: A review of psychological research on the aesthetics of the golden section. Perception, 24, 937–968.
+Grohmann, B., Spangenberg, E. R., & Sprott, D. (2007). The influence of tactile input on
+the evaluation of retail product offerings. Journal of Retailing, 83, 237–245.
+Guéguen, N. (2003). The effect of glass colour on the evaluation of a beverage’s thirstquenching quality. Current Psychology Letters Brain Behaviour and Cognition, 11, 1–6.
+Guéguen, N., & Jacob, C. (2006). The effect of tactile stimulation on the purchasing behaviour of consumers: An experimental study in a natural setting. International Journal
+of Management, 23, 24–33.
+Guest, S., Catmur, C., Lloyd, D., & Spence, C. (2002). Audiotactile interactions in roughness perception. Experimental Brain Research, 146, 161–171.
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+301
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Guest, S., & Spence, C. (2003). Tactile dominance in speeded discrimination of pilled fabric samples. Experimental Brain Research, 150, 201–207.
+Haans, A., & IJsselsteijn, W. (2006). Mediated social touch: A review of current research
+and future directions. Virtual Reality, 9, 149–159.
+Hara, K. (2004). Haptic: Awakening the senses: Exhibition catalogue. Opendoors Books.
+Harrison, A. A. (1977). Mere exposure. In L. Berkowitz (Ed.), Advances in experimental
+social psychology, Vol. 10 (pp. 39–83). New York: Academic.
+Harrods Magazine. (2008, February). Spring dreams: Special issue on the senses.
+Hekkert, P. (2006). Design aesthetics: Principles of pleasure in product design. Psychology Science, 48, 157–172.
+Hekkert, P., & Schifferstein, H. N. J. (Eds.). (2008). Product experience. Amsterdam: Elsevier.
+Helander, M. G. (2003). Hedonics: Affective human factors design. Ergonomics, 46,
+1269–1272.
+Henson, B., Choo, K. W., Barnes, C. J., & Childs, T. H. C. (2006). A semantic differential
+study of combined visual and tactile stimuli for package design. In P. D. Bust (Ed.), Contemporary ergonomics 2006 (pp. 174–178). London: Taylor & Francis.
+Hertenstein, M. J., Verkamp, J. M., Kerestes, A. M., & Holmes, R. M. (2006). The communicative functions of touch in humans, nonhuman primates, and rats: A review
+and synthesis of the empirical research. Genetic, Social, and General Psychology Monographs, 132, 5–94.
+Heslin, R., & Alper, T. (1983). Touch: A bonding gesture. In J. Weimann & R. Harrison (Eds.),
+Sage 11th annual review of communication research: Nonverbal interaction (pp. 47–75).
+Beverly Hills, CA: Sage.
+Hirschman, E. C. (1983). Aesthetics, ideologies and limits of the marketing concept. Journal of Marketing, 47, 45–55.
+Hoffman, H. G., Hollander, A., Schroder, K., Rousseau, S., & Furness, T. I. (1998). Physically touching and tasting virtual objects enhances the realism of virtual experiences.
+Journal of Virtual Reality, 3, 226–234.
+Hofmeester, G. H., Kemp, J. A. M., & Blankendaal, A. C. M. (1996). Sensuality in product design: A structured approach. CHI 96, Electronic Proceedings. http://www.acm.org/
+sigchi/chi96/proceedings/desbrief/Hofmeester/ghh_txt.htm.
+Holbrook, M. B. (1983). On the importance of using real products in research on merchandising strategy. Journal of Retailing, 59, 4–20.
+Hollins, M., Faldowski, R., Rao, S., & Young, F. (1993). Perceptual dimensions of tactile
+surface texture: A multidimensional scaling analysis. Perception & Psychophysics,
+54, 697–705.
+Holmes, N. P., & Spence, C. (2006). Beyond the body schema: Visual, prosthetic, and technological contributions to bodily perception and awareness. In G. Knoblich, I. M. Thornton,
+M. Grosjean, & M. Shiffrar (Eds.), Human body perception from the inside out
+(pp. 15–64). Oxford: Oxford University Press.
+Hornik, J. (1992). Tactile stimulation and consumer response. Journal of Consumer
+Research, 19, 449–458.
+Howes, D. (2005). Hyperesthesia, or, the sensual logic of late capitalism. In D. Howes
+(Ed.), Empire of the senses: The sensual culture reader (pp. 281–303). Oxford: Berg.
+Hummel, T., Delwiche, J. F., Schmidt, C., & Hüttenbrink, K.-B. (2003). Effects of the form
+of glasses on the perception of wine flavors: A study in untrained subjects. Appetite,
+41, 197–202.
+Hutchings, J. B. (1977). The importance of visual appearance of foods to the food processor and the consumer. In G. G. Birch, J. G. Brennan, & K. J. Parker (Eds.), Sensory properties of foods (pp. 45–57). London: Applied Science Publishers.
+Iggo, A. (1960). Cutaneous mechanoreceptors with afferent C fibres. Journal of Physiology, 152, 337–353.
+Jansson-Boyd, C., & Marlow, N. (2007). Not only in the eye of the beholder: Tactile information can affect aesthetic evaluation. Psychology of Aesthetics, Creativity, and the
+Arts, 1, 170–173.
+
+302
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Johnson, A. (2007). Tactile branding leads us by our fingertips. CTV News, Shows and
+Sports. http://www.ctv.ca/servlet/ArticleNews/print/CTVNews/20070803/tactile_brand
+ing_070803/20070804/?hub⫽MSNHome&subhub⫽PrintStory.
+Katz, D. (1925/1989). The world of touch (L. E. Krueger, Trans.). Hillsdale, NJ: Erlbaum.
+Kesler, L. (1986, October 13). Grocery marketing: Successful packages turn medium into
+message. Advertising Age, 57, S2–S3.
+Kitagawa, N., & Spence, C. (2006). Audiotactile multisensory interactions in information processing. Japanese Psychological Research, 48, 158–173.
+Klanten, R., Ehmann, S., & Hübner, M. (2007). Tactile: High touch visuals. Berlin: Gestalten Verlag.
+Klatzky, R. L., Lederman, S. J., & Metzger, V. A. (1985). Identifying objects by touch: An
+“expert system.” Perception & Psychophysics, 37, 299–302.
+Kohlbacher, F., & Herstatt, C. (2008). The silver market phenomenon: Business opportunities in an era of demographic change. Berlin: Springer.
+Kramer, F. M., Edinberg, J., Luther, S., & Engell, D. (1989). The impact of food packaging on food consumption and palatability. Paper presented at the Association for
+Advancement of Behavior Therapy, Washington, DC, November 1989.
+Krishna, A., & Morrin, M. (2008). Does touch affect taste? The perceptual transfer of
+product container haptic cues. Journal of Consumer Research, 34, 807–818.
+Kunst-Wilson, M. R., & Zajonc, B. (1980). Affective discrimination of stimuli that cannot
+be recognized. Science, 207, 557–558.
+Kyung, K. U., Kim, S. C., & Kwon, D. S. (2007). Texture display mouse: Vibrotactile pattern and roughness display. Mechatronics, IEEE/ASME Transactions, 12, 356–360.
+Laird, D. A. (1932). How the consumer estimates quality by subconscious sensory impressions: With special reference to the role of smell. Journal of Applied Psychology, 16,
+241–246.
+Laurienti, P. J., Burdette, J. H., Maldjian, J. A., & Wallace, M. T. (2006). Enhanced multisensory integration in older adults. Neurobiology of Aging, 27, 1155–1163.
+Lederman, S. J. (1979). Auditory texture perception. Perception, 8, 93–103.
+Lehmann, S., & Murray, M. M. (2005). The role of multisensory memories in unisensory
+object discrimination. Cognitive Brain Research, 24, 326–334.
+Lewis, D., & Brigder, D. (2005). Market researchers make increasing use of brain imaging. Advances in Clinical Neuroscience and Rehabilitation, 5, 35.
+Lin, Y. H., Hsieh, S. C., Chao, C. C., Chang, Y. C., & Hsieh, S. T. (2005). Influence of aging
+on thermal and vibratory thresholds of quantitative sensory testing. Journal of the
+Peripheral Nervous System, 10, 269–281.
+Lindauer, M. S. (1986). Seeing and touching aesthetic objects, II: Descriptions. Bulletin
+of the Psychonomic Society, 24, 125–126.
+Lindauer, M. S., Stergiou, E. A., & Penn, D. L. (1986). Seeing and touching aesthetic
+objects, I: Judgments. Bulletin of the Psychonomic Society, 24, 121–124.
+Lindstrom, M. (2005). Brand sense: How to build brands through touch, taste, smell,
+sight and sound. London: Kogan Page.
+Lindstrom, M. (2008). Buy-ology: How everything we believe about why we buy is wrong.
+London: Random House Business Books.
+Löken, L. S., Wessberg, J., Morrison, I., McGlone, F., & Olausson, H. (2009). Coding of
+pleasant touch by unmyelinated afferents in humans. Nature Neuroscience, 12,
+547–548.
+Lucas, D. B., & Britt, S. H. (1950). Advertising psychology and research: An introductory
+book. New York: McGraw-Hill.
+Ludden, G. D. S., & Schifferstein, H. N. J. (2007). Effects of visual–auditory incongruity
+on product expression and surprise. International Journal of Design, 1, 29–39.
+Ludden, G. D. S., Schifferstein, H. N. J., & Hekkert, P. (in press). Visual-tactual incongruities in products as sources of surprise. Empirical Studies of the Arts.
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+303
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Macaluso, E., George, N., Dolan, R., Spence, C., & Driver, J. (2004). Spatial and temporal factors during processing of audiovisual speech perception: A PET study. Neuroimage, 21, 725–732.
+Magnenat-Thalmann, N., Volino, P., Bonanni, U., Summers, I. R., Bergamasco, M.,
+Salsedo, F., & Wolter, F.-E. (2007). From physics-based simulation to the touching of textiles: The HAPTEX project. International Journal of Virtual Reality, 6, 35–44.
+McCabe, D. B., & Nowlis, S. M. (2003). The effect of examining actual products or product descriptions on consumer preference. Journal of Consumer Psychology, 13, 431–439.
+McCarthy, E. (2006). The incredible importance of the wine glass. Winereviewonline.com.
+May 30, 2006. http://www.winereviewonline.com/mccarthy_on_glasses.cfm.
+McClure, S. M., Li, J., Tomlin, D., Cypert, K. S., Montague, L. M., & Montague, P. R. (2004).
+Neural correlates of behavioral reference for culturally familiar drinks. Neuron, 44,
+379–387.
+McDaniel, C., & Baker, R. C. (1977). Convenience food packaging and the perception of
+product quality: What does “hard-to-open” mean to consumers? Journal of Marketing, 41, 57–58.
+McGlone, F., Vallbo, A. B., Loken, L., & Wessberg, J. (2007). Discriminative touch and
+emotional touch. Canadian Journal of Experimental Psychology, 61, 173–183.
+McLoone, H. E. (2003). Touchable objects: Attributes applied to the design of computer
+input devices. Ergonomics, 46, 1320–1331.
+Meehan, M., Samuel, L., & Abrahamson, V. (1998). The future ain’t what it used to be:
+The 40 cultural trends transforming your job, your life, your world. New York: Riverhead Books.
+Miles, L. (2009). Charles Spence is the mind reader. Contact: Royal Mail’s Magazine for
+Marketers, Spring, 15.
+Miller, C. (1994). The shape of things: Beverages sport new packaging to stand out from
+the crowd. Marketing News, 28, 1–2.
+Miodownik, M. (2005). A touchy subject. Materials Today, June, 6.
+Monahan, J. L., Murphy, S. T., & Zajonc, R. B. (2000). Subliminal mere exposure: Specific,
+general, and diffuse effects. Psychological Science, 11, 462–466.
+Montagu, A. (1971). Touching: The human significance of the skin. New York: Columbia
+University Press.
+Montagu, A. (1995). Animadversions on the development of a theory of touch. In T. M. Field
+(Ed.), Touch in early development (pp. 1–10). Hove, UK: Lawrence Erlbaum Associates.
+Moody, W., Baber, C., Wing, A., Morgan, R., & Dillon, P. (2001). Factors underlying fabric
+perception. Eurohaptics 2001 Conference Proceedings, Educational Technology
+Research Paper.
+Nagamachi, M. (1989). Kansei engineering. Tokyo: Kaibundo Publishing.
+Nagamachi, M. (1995). Kansei engineering: A new ergonomic consumer-oriented technology for product development. International Journal of Industrial Ergonomics, 15,
+3–11.
+Neff, J. (2000). Product scents hide absence of true innovation. Advertising Age, February 21, 22.
+Nelson, M. R., & Hitchon, J. C. (1995). Theory of synesthesia applied to persuasion in
+print advertising headlines. Journalism & Mass Communication Quarterly, 72, 346–360.
+Nelson, M. R., & Hitchon, J. C. (1999). Loud tastes, colored fragrances, and scented sounds:
+How and when to mix the senses in persuasive communications. Journalism & Mass
+Communication Quarterly, 76, 354–372.
+Nusbaum, N. J. (1999). Aging and sensory senescence. Southern Medical Journal, 92,
+267–275.
+Olausson, H., Cole, J., Rylander, K., McGlone, F., Lamarre, Y., Wallin, B. G., Krämer, H.,
+Wessberg, J., Elam, M., Bushnell, M. C., & Vallbo, A. (2008). Functional role of unmyelinated
+tactile afferents in human hairy skin: Sympathetic response and perceptual localization. Experimental Brain Research, 184, 135–140.
+
+304
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Overvliet, K., & Soto-Faraco, S. (2008). Tactile and visual contributions to the perception
+of naturalness. Poster presented at the 9th Annual Meeting of the International Multisensory Research Forum (IMRF), Hamburg, Germany, July 16–19.
+Parise, C., & Spence, C. (2009). Assessing the associations between brand packaging and
+brand attributes using an indirect performance measure. Manuscript submitted for
+publication.
+Peck, J., & Childers, T. L. (2003a). Individual differences in haptic information processing: The “Need for Touch” scale. Journal of Consumer Research, 30, 430–442.
+Peck, J., & Childers, T. L. (2003b). To have and to hold: The influence of haptic information on product judgments. Journal of Marketing, 67, 35–48.
+Peck, J., & Wiggins, J. (2006). It just feels good: Consumers’ affective response to touch
+and its influence on attitudes and behavior. Journal of Marketing, 70, 56–69.
+Philippe, F., Schacher, L., Adolphe, D., & Dacremont, C. (2003). The sensory panel applied
+to textile goods: A new marketing tool. Journal of Fashion Marketing and Management,
+7, 235–248.
+Phillips, F., Donoho, A., Keep, W. W., Mayberry, W., McCann, J. M., Shapiro, K., & Smith,
+D. (1997). Electronically connecting retailers and customers: Interim summary of an
+expert roundtable. In R. A. Peterson (Ed.), Electronic marketing and the consumer
+(pp. 101–122). Thousand Oaks, CA: Sage Publications.
+Picard, D., Dacremont, C., Valentin, D., & Giboreau, A. (2003). Perceptual dimensions of
+tactile textures. Acta Psychologica, 114, 165–184.
+Pirkl, J. J. (1994). Transgenerational design: Products for an aging population. New York:
+Van Nostrand Reinhold.
+Prince, G. W. (1994). The contour: A packaging vision seen through Coke-bottle lenses.
+Beverage World, 113, 1–2.
+Quick, R. (1999, December 31). Web shopping brings many unhappy returns. Wall Street
+Journal, B5–B6.
+Radeau, M. (1994). Auditory-visual spatial interaction and modularity. Current Psychology of Cognition, 13, 3–51.
+Raghubir, P., & Greenleaf, E. (2006). Ratios in proportion: What should the shape of the
+package be? Journal of Marketing, 70, 95–107.
+Raine, T. (2007). Multisensory appeal. Packaging News, May, 36–37.
+Raudenbush, B., Meyer, B., Eppich, W., Corley, N., & Petterson, S. (2002). Ratings of pleasantness and intensity for beverages served in containers congruent and incongruent
+with expectancy. Perceptual and Motor Skills, 94, 671–674.
+Robinson, J. (1998). The manipulators: A conspiracy to make us buy. London: Simon &
+Schuster Ltd.
+Rock, I., & Victor, J. (1964). Vision and touch: An experimentally created conflict between
+the two senses. Science, 143, 594–596.
+Roediger, H. L. (1990). Implicit memory: Retention without remembering. American Psychologist, 45, 1043–1056.
+Rook, D. W. (1987). The buying impulse. Journal of Consumer Research, 14, 189–199.
+Sacharow, S. (1970). Selling a package through the use of color. Color Engineering, 9,
+25–27.
+Sapherstein, M. B. (1998). The trademark registrability of the Harley-Davidson roar:
+A multimedia analysis. http://www.bc.edu/bc_org/avp/law/st_org/iptf/articles/content/
+1998101101.html#fnB24.
+Schacter, D. L. (1987). Implicit memory: History and current status. Journal of Experimental Psychology: Memory Learning and Cognition, 13, 501–518.
+Schifferstein, H. N. J. (2009). The drinking experience: Cup or content? Food Quality and
+Preference, 20, 268–276.
+Schifferstein, H. N. J., & Desmet, P. M. A. (2007). The effect of sensory impairments on
+product experience and personal well-being. Ergonomics, 50, 2026–2048.
+Schifferstein, H. N. J., & Hekkert, P. (2011). Sensory aesthetics in product design.
+In F. Bacci & D. Melcher (Eds.), Art and the senses. Oxford: Oxford University Press.
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+305
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Schifferstein, H. N. J., & Spence, C. (2008). Multisensory product experience.
+In H. N. J. Schifferstein & P. Hekkert (Eds.), Product experience (pp. 133–161). Amsterdam: Elsevier.
+Schindler, R. M., Berbaum, M., & Weinzimer, D. (1987). How an attention-getting device
+can affect quick choice among similar alternatives. Advances in Consumer Research,
+14, 505–509.
+Schneider, W., & Shiffrin, R. M. (1977). Controlled and automatic human information
+processing, 1: Detection, search, and attention. Psychological Review, 84, 1–66.
+Schoormans, J. P. L., & Robben, H. S. J. (1997). The effect of new package design on product attention, categorization and evaluation. Journal of Economic Psychology, 18,
+271–287.
+Schütte, S., Eklund, J., Ishihara, S., & Nagamachi, M. (2008). Affective meaning: The
+Kansei engineering approach. In H. N. J. Schifferstein & P. Hekkert (Eds.), Product experience (pp. 477–496). London: Elsevier.
+Sheldon, R., & Arens, E. (1932/1976). Consumer engineering: A new technique for prosperity. New York: Arno Press.
+Sherwood, M. (1999). Winning the shelf wars. Global Cosmetics Industry, 164, 64–67.
+Shevrin, H., Smith, W. H., & Fritzler, D. E. (1971). Average evoked response and verbal
+correlates of unconscious mental processes. Psychophysiology, 8, 149–162.
+Silver Dollar, The. (2008). The Economist, June 27–July 3, 8.
+Silverthorne, C., Noreen, C., Hunt, T., & Rota, L. (1972). The effects of tactile stimulation
+on visual experience. Journal of Social Psychology, 88, 153–154.
+Smets, G. J. F., & Overbeeke, C. J. (1995). Expressing tastes in packages. Design Studies, 16, 349–365.
+Solomon, M. R., Zaichkowsky, J., & Polegato, R. (1999). Consumer behaviour: Buying,
+having and being. Scarborough, ON: Prentice-Hall Canada.
+Sonneveld, M. H., & Schifferstein, H. N. J. (2008). The tactual experience of objects.
+In H. N. J. Schifferstein & P. Hekkert (Eds.), Product experience (pp. 41–67). Amsterdam: Elsevier.
+Spence, C. (2002). The ICI report on the secret of the senses. London: Communication
+Group.
+Spence, C. (2007). Creating innovative packaging that appeals to all the senses. Invited
+presentation given at the PACE: Packaging and Converting Executive Forum meeting. Paris, February 8–11.
+Spence, C. (2008a). Sensing the future. In L. Miles (Ed.), AQR directory and handbook
+2008 (pp. 56–60). St. Neots, UK: AQR.
+Spence, C. (2008b). Auditory product design: New methods for evaluating the influence
+of changes in product sound on product evaluation. Proceedings of the Institute of
+Acoustics, 30, 31–38.
+Spence, C., & Gallace, A. (2008). Making sense of touch. In E. Chatterjee (Ed.), Touch in
+museums: Policy and practice in object handling (pp. 21–40). Oxford: Berg.
+Spence, C., & Zampini, M. (2006). Auditory contributions to multisensory product perception. Acta Acustica, united with Acustica, 92, 1009–1025.
+Spence, C., & Zampini, M. (2007). Affective design: Modulating the pleasantness and
+forcefulness of aerosol sprays by manipulating aerosol spraying sounds. CoDesign, 3
+(Supplement 1), 109–123.
+Springer, C. (2008). Multisensuale Markenfuehrung: Eine verhaltenswissenschaftliche
+Analyse unter besonderer Beruecksichtigung von Brands Lands in der Automobilwirtschaft [Multisensory marketing]. Wiesbaden: Gabler Verlag.
+Stadtlander, L. M., & Murdoch, L. D. (2000). Frequency of occurrence and rankings for
+touch-related adjectives. Behavior Research Methods, Instruments, & Computers, 32,
+579–587.
+Stephens, J. (2008). The finishing touch: The sense of touch is another powerful way to
+reinforce in the minds of your customers, employees and community residents exactly
+
+306
+
+SPENCE AND GALLACE
+Psychology & Marketing DOI: 10.1002/mar
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+what your bank’s brand stands for. ABA Bank Marketing, January–February 2008.
+http://findarticles.com/p/articles/mi_hb4838/is_/ai_n29456339.
+Stevens, J. C. (1992). Aging and spatial acuity of touch. Journal of Gerontology, 47, 35–40.
+Street, R., & Lewis, F. (2001). Touch graphics: The power of tactile design. Gloucester, MA:
+Rockport Publishers, Inc.
+Suzuki, M., & Gyoba, J. (2008). Visual and tactile cross-modal mere exposure effects.
+Cognition and Emotion, 22, 147–154.
+Szybillo, G. J., & Jacoby, J. (1974). Intrinsic versus extrinsic cues as determinants of perceived product quality. Journal of Applied Psychology, 59, 74–78.
+Tanaka, A., Koizumi, A., Imai, H., Hiramatsu, S., Hiramoto, E., & de Gelder, B. (2009).
+Perception of emotion in face and voice: Crosscultural comparison. Poster presented
+at the 10th Annual Meeting of the International Multisensory Research Forum (IMRF),
+July 16–19, New York.
+Touch Looms Large as a Sense That Drives Sales. (1999). BrandPackaging, 3, 39–41.
+Treasure, J. (2007). Sound business. Cirencester, UK: Management Books 2000 Ltd.
+Trivedi, B. (2006). Recruiting smell for the hard sell. New Scientist, 2582, 36–39.
+Underhill, P. (1999). Why we buy: The science of shopping. New York: Simon & Schuster.
+U.S. Senate Special Committee on Aging. (1985–1986). Aging America, trends and projections, 1985–1986 ed. (pp. 8–28). U.S. Senate Special Committee on Aging (in association with the American Association of Retired Persons, the Federal Council on the
+Aging, and the Administration on Aging).
+Verrillo, R. T., Bolanowski, S. J., & McGlone, F. P. (2003). Intra- and interactive touch on
+the face. Somatosensory & Motor Research, 20, 3–11.
+Vickers, G., & Spence, C. (2007). Get set for the sensory side of the century. Contact:
+Royal Mail’s Magazine for Marketers, November, 11–14.
+Volino, P., Davy, P., Bonanni, U., Luible, C., Magnenat-Thalmann, N., Mäkinen, M., &
+Meinander, H. (2007). From measured physical parameters to the haptic feeling of
+fabric. Visual Computer, 23, 133–142.
+von Békésy, G. (1963). Interaction of paired sensory stimuli and conduction in peripheral
+nerves. Journal of Applied Physiology, 18, 1276–1284.
+Wansink, B., & van Ittersum, K. (2003). Bottoms up! The influence of elongation on pouring and consumption. Journal of Consumer Research, 30, 455–463.
+Wansink, B., & van Ittersum, K. (2005). Shape of glass and amount of alcohol poured: Comparative study of the effect of practice and concentration. British Medical Journal,
+331, 1512–1514.
+Weinstein, S. (1968). Intensive and extensive aspects of tactile sensitivity as a function
+of body part, sex, and laterality. In D. R. Kenshalo (Ed.), The skin senses (pp. 195–222).
+Springfield, IL: Thomas.
+Whitaker, T. A., Simões-Franklin, C., & Newell, F. N. (2008). An fMRI investigation of
+the role of vision and touch in the perception of “naturalness.” Poster presented at the
+9th Annual Meeting of the International Multisensory Research Forum (IMRF), Hamburg, Germany, July 16–19.
+Williams, L. E., & Bargh, J. A. (2008). Experiencing physical warmth promotes interpersonal warmth. Science, 322, 606–607.
+Winkelmann, R. K. (1959). The erogenous zones: Their nerve supply and significance.
+Mayo Clinic Proceedings, 34, 39–47.
+Winnicott, D. W. (1964). The child, the family and the outside world. Middlesex, UK:
+Penguin.
+Wuillemin, D., & Richardson, B. (1982). On the failure to recognize the back of one’s own
+hand. Perception, 11, 53–55.
+Yang, S., & Raghubir, P. (2005). Can bottles speak volumes? The effect of package shape
+on how much to buy. Journal of Retailing, 81, 269–281.
+Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Journal of Personality and
+Social Psychology, 9, 1–28.
+
+Correspondence regarding this article should be sent to: Charles Spence, Crossmodal
+Research Laboratory, Department of Experimental Psychology, South Parks Road, Oxford,
+OX1 3UD, UK (charles.spence@psy.ox.ac.uk).
+
+TOUCH & MARKETING
+Psychology & Marketing DOI: 10.1002/mar
+
+307
+
+15206793, 2011, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/mar.20392 by Hochschule Wuerzburg-Schweinfu, Wiley Online Library on [28/07/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Zajonc, R. B. (1980). Feeling and thinking: Preferences need no inferences. American
+Psychologist, 35, 151–175.
+Zaltman, G. (2003). How customers think: Essential insights into the mind of the market. Boston, MA: Harvard Business School Press.
+Zampini, M., & Spence, C. (2004). The role of auditory cues in modulating the perceived
+crispness and staleness of potato chips. Journal of Sensory Science, 19, 347–363.
+Zampini, M., Guest, S., & Spence, C. (2003). The role of auditory cues in modulating the
+perception of electric toothbrushes. Journal of Dental Research, 82, 929–932.
+Zampini, M., Mawhinney, S., & Spence, C. (2006). Tactile perception of the roughness of
+the end of a tool: What role does tool handle roughness play? Neuroscience Letters, 400,
+235–239.
+Zuckerman, G. (2000, January 3). E-tailing stocks cast a shadow of doubt. Wall Street Journal, C1–C2.
+
+

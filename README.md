@@ -1,68 +1,147 @@
-# Masterarbeit - Crossmodale Emotionsverarbeitung
+# Masterarbeit: Crossmodale Emotionsübertragung
 
-## 📚 Überblick
-Diese Masterarbeit untersucht die crossmodale Übertragung emotionaler Inhalte zwischen visuellen und haptischen Stimuli mittels fNIRS-Messungen.
+## 📋 Projektübersicht
 
-## 🗂️ Projektstruktur
+Diese Masterarbeit untersucht die crossmodale Emotionsübertragung zwischen haptischer und visueller Stimulation mittels fNIRS (funktionelle Nahinfrarotspektroskopie).
+
+## 📁 Projektstruktur
+
 ```
 Masterarbeit Final/
 ├── chapters/           # LaTeX-Kapitel
+│   ├── Abstract.tex
 │   ├── introduction.tex
-│   ├── theorie.tex     # Theoretische Grundlagen
-│   ├── konzept.tex     # Methodik und Systemarchitektur
+│   ├── theorie.tex
+│   ├── konzept.tex
 │   ├── Auswertung.tex
+│   ├── discussion.tex
+│   ├── Limitation.tex
 │   └── Fazit.tex
-├── figures/            # Abbildungen und Diagramme
+├── figures/            # Abbildungen
 ├── bibliography/       # Literaturverzeichnis
-├── externalsources/    # Externe Quellen (PDFs)
 ├── style/             # LaTeX-Styles
-└── main.tex           # Hauptdokument
+├── externalsources/   # Externe Quellen
+└── main.tex          # Hauptdokument
 ```
 
-## 🔄 Automatisches Backup-System
+## 🎯 Aktuelle Status
 
-### ✅ Eingerichtet
-- **GitHub-Repository:** https://github.com/lenaschubart2/Masterarbeit.git
-- **Automatische Backups:** Alle 5 Minuten
-- **Manuelles Backup:** `./auto_backup.sh`
+### ✅ Abgeschlossen:
+- **Theoretische Grundlagen** (theorie.tex)
+- **Methodisches Konzept** (konzept.tex) - wissenschaftlich fundiert überarbeitet
+- **Limitationen** (Limitation.tex) - umfassend dokumentiert
+- **Deckblatt** - professionell gestaltet
+- **Verzeichnisse** - aktualisiert
 
-### 📋 Backup-Funktionen
-- ✅ Automatische Git-Commits mit Zeitstempel
-- ✅ Push zu GitHub
-- ✅ Logging aller Backup-Aktivitäten
-- ✅ Fehlerbehandlung bei Netzwerkproblemen
+### 🔄 In Bearbeitung:
+- **Auswertung** (Auswertung.tex)
+- **Diskussion** (discussion.tex)
+- **Fazit** (Fazit.tex)
 
-### 🛠️ Manuelle Befehle
-```bash
-# Manuelles Backup ausführen
-./auto_backup.sh
+## 📊 Verzeichnis-Aktualisierung
 
-# Status prüfen
-git status
+### Automatische Verzeichnisse:
+Die folgenden Verzeichnisse werden automatisch von LaTeX generiert:
 
-# Letzte Änderungen anzeigen
-git log --oneline -5
+1. **Inhaltsverzeichnis** (`\tableofcontents`)
+2. **Abbildungsverzeichnis** (`\listoffigures`)
+3. **Tabellenverzeichnis** (`\listoftables`)
+
+### Manuelle Aktualisierung:
+Das **Abkürzungsverzeichnis** muss manuell aktualisiert werden:
+
+```latex
+% In main.tex, Abschnitt "Abkürzungsverzeichnis"
+\textbf{NEUE_ABKÜRZUNG} -- Vollständige Bezeichnung\\
 ```
 
-## 📖 Kompilierung
+### Kompilierung für Verzeichnisse:
 ```bash
-# LaTeX-Dokument kompilieren
+# Vollständige Kompilierung (inkl. Verzeichnisse)
 pdflatex main.tex
-pdflatex main.tex  # Zweimal für Referenzen
+bibtex main
+pdflatex main.tex
+pdflatex main.tex
 ```
+
+## 🎨 Deckblatt
+
+Das Deckblatt wurde professionell gestaltet mit:
+
+- **Titel**: Crossmodale Emotionsübertragung
+- **Untertitel**: Eine fNIRS-Studie zur neuronalen Verarbeitung haptisch-visueller Emotionsstimulation
+- **Institution**: Technische Hochschule Würzburg-Schweinfurt
+- **Studiengang**: Angewandte Psychologie
+- **Eidesstattliche Erklärung**: Standardformular
+
+### Anpassungen erforderlich:
+- `[Ihr Name]` → Ihren Namen eintragen
+- `[Name des Betreuers]` → Namen des Betreuers eintragen
+- `[Titel und Institution]` → Titel und Institution des Betreuers eintragen
+- Logo der Hochschule (falls gewünscht) einkommentieren
+
+## 📚 Literaturverwaltung
+
+### Bibliographie-Datei:
+- `bibliography/literatur.bib` - Hauptbibliographie
+
+### Zitierweise:
+- **APA-Stil** für alle Zitate
+- **Harvard-System** für Literaturverzeichnis
+- **Direkte Links** statt DOIs (nach Ihren Präferenzen)
 
 ## 🔧 Technische Details
-- **LaTeX-Engine:** pdfLaTeX
-- **Bibliographie:** BibLaTeX mit APA-Style
-- **Versionierung:** Git mit automatischen Backups
-- **Backup-Intervall:** 5 Minuten
+
+### fNIRS-Parameter:
+- **Sampling-Rate**: 7.8 Hz
+- **Wellenlängen**: 690 nm, 830 nm
+- **Kanal-Anzahl**: 20 pro Hemisphäre
+- **Quellen-Detektor-Abstand**: 3 cm
+
+### Experimentelles Design:
+- **Block-Design**: 7 Blöcke pro Modalität
+- **Stimulus-Dauer**: 2 Sekunden
+- **Inter-Block-Intervall**: 15 Sekunden
+- **Gesamtdauer**: 25-30 Minuten
+
+### Statistische Power:
+- **Stichprobengröße**: N = 30
+- **Power**: 85% (f = 0.25, α = 0.05)
+- **Effektgröße**: Mittlere Effekte erwartet
+
+## 📝 Wichtige Hinweise
+
+### Verzeichnis-Aktualisierung:
+1. **Nach jeder Änderung** an Kapiteln kompilieren
+2. **Mehrfache Kompilierung** für korrekte Verzeichnisse
+3. **Abkürzungsverzeichnis** manuell prüfen und ergänzen
+
+### Qualitätskontrolle:
+- **Rechtschreibung** prüfen
+- **Zitate** auf Vollständigkeit prüfen
+- **Formatierung** konsistent halten
+- **Seitenzahlen** korrekt
+
+### Backup:
+- **Automatisches Backup** via `auto_backup.sh`
+- **Versionierung** empfohlen
+- **Externe Sicherung** regelmäßig
+
+## 🚀 Nächste Schritte
+
+1. **Deckblatt vervollständigen** (Namen eintragen)
+2. **Auswertung-Kapitel** bearbeiten
+3. **Diskussion** entwickeln
+4. **Fazit** formulieren
+5. **Finale Überprüfung** aller Verzeichnisse
 
 ## 📞 Support
-Bei Problemen mit dem Backup-System:
-1. Prüfen Sie die Log-Dateien: `backup.log` und `backup_error.log`
-2. Testen Sie die Internetverbindung
-3. Führen Sie ein manuelles Backup aus: `./auto_backup.sh`
+
+Bei Fragen zur LaTeX-Kompilierung oder Verzeichnis-Aktualisierung:
+1. Mehrfache Kompilierung versuchen
+2. LaTeX-Logs prüfen
+3. Verzeichnis-Dateien löschen und neu generieren
 
 ---
-**Letztes Update:** $(date)
-**Status:** ✅ Automatisches Backup-System aktiv
+**Letzte Aktualisierung**: $(date)
+**Status**: Verzeichnisse aktualisiert, Deckblatt erstellt

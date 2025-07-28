@@ -1,0 +1,432 @@
+jmkr.46.1.014
+
+1/6/09
+
+9:08 AM
+
+Page 14
+
+Commentaries and Rejoinder to “Trade-Off
+Aversion as an Explanation for the
+Attraction Effect: A Functional Magnetic
+Resonance Imaging Study”
+
+the idea that the attraction effect reflects a transition from a
+compensatory trade-off-based strategy to a more heuristic
+strategy that avoids emotional trade-offs (e.g., the lexicographic rule) leads to the strong prediction that there should
+be a concomitant attenuation of negative emotions, which
+in turn could be measured using the techniques of neuroscience. The primary goal of this article was to evaluate
+whether neuroscience data could support or invalidate one
+postulated explanation for the attraction effect.
+Thus far, most neuroeconomic research has taken a relatively brain-centric form. Researchers have used techniques
+from behavioral economics and the decision sciences to
+improve the understanding of brain function. Some recent
+successes include identification of brain systems associated
+with reward evaluation (Delgado et al. 2000; Knutson et al.
+2005; Schultz, Dayan, and Montague 1997), risk and uncertainty (Hsu et al. 2005; Huettel, Song, and McCarthy
+2005), and other-regarding preferences (Harbaugh, Mayr,
+and Burghart 2007; Tankersley, Stowe, and Huettel 2007).
+Hedgcock and Rao take the opposite approach. They use
+the techniques of neuroscience to improve the understanding of decision phenomena. As we discuss in this commentary, moving from brain to behavior poses a specific set of
+challenges, both scientific and sociological, that have limited progress in the past. We consider these challenges in
+the following sections, ending with some speculations
+about the future interactions between neuroscience and
+marketing research.
+
+Integrating Neural and Decision
+Sciences: Convergence and
+Constraints
+SCOTT A. HUETTEL and JOHN W. PAYNE*
+One of the most remarkable aspects of modern science is
+its diversity. A given phenomenon can be studied simultaneously within a range of different disciplines, each with its
+own methodologies and forms of explanation. Most of the
+time, these different disciplines proceed apace, without
+clear avenues of communication. However, in recent years,
+there has been growing interest in bridging the methods of
+neuroscience with behavioral studies of decision-making
+phenomena, leading to the burgeoning interdiscipline of
+neuroeconomics.
+In their target article, Hedgcock and Rao (2009) describe
+a novel and integrative neuroeconomic study of the “attraction effect” (i.e., preference for one option in a choice set
+increases following the introduction of a new option that it
+dominates). The attraction effect, also known as the “asymmetric dominance effect” (Huber, Payne, and Puto 1982), is
+one of several important context effects in decision making
+that can lead to violations of basic economic choice principles, such as regularity (Luce 1977). For example, a consequence of the attraction effect is an increase in the preference for an item in a choice set following the addition of
+another choice option. Hedgcock and Rao note several
+potential explanations for this context effect: The dominated option could change decision weights, alter the reference point for choice, or allow the use of a heuristic decision strategy. Each of these could be consistent with the
+existing behavioral data, at least in the types of simple
+choice scenarios typically studied, but they evoke different
+perspectives about the underlying mechanism. In particular,
+
+NEUROESSENTIALISM VERSUS BEHAVIORAL
+SUFFICIENCY
+What does neuroscience data reveal about cognition and
+behavior? One attitude, which is frequently observed in
+popular accounts of the latest neuroscience studies, is that
+measurements of brain function provide access to previously hidden mechanisms. In lay conceptions, measuring
+the brain is like opening the hood of a car, with previously
+inferred components now laid bare to the viewer. This attitude has been labeled “neuroessentialism” (Racine, BarIlan, and Illes 2005). The rise of neuroessentialism can be
+attributed to several factors. First, there has been a remarkable growth since the early 1990s in the prevalence and
+accessibility of neuroimaging techniques, notably functional magnetic resonance imaging (fMRI). Accompanying
+this growth has been an increased breadth of inquiry, as
+
+*Scott A. Huettel is Associate Professor of Psychology and Neuroscience, Center for Cognitive Neuroscience (e-mail: scott.huettel@duke.
+edu), and John W. Payne is Joseph J. Ruvane Jr. Professor of Management
+and Marketing, Fuqua School of Business (e-mail: jpayne@duke.edu),
+Duke University. The authors thank colleagues in the Duke Center for
+Neuroeconomic Studies for stimulating discussions about integrating the
+neural and decision sciences. The Duke Institute for Brain Sciences provided support for those discussions and for our joint research.
+
+© 2009, American Marketing Association
+ISSN: 0022-2437 (print), 1547-7193 (electronic)
+
+14
+
+Journal of Marketing Research
+Vol. XLVI (February 2009), 14–24
+
+jmkr.46.1.014
+
+1/6/09
+
+9:08 AM
+
+Page 15
+
+Commentaries and Rejoinder
+researchers explore increasingly abstract and subjective
+topics from optimism bias (Sharot et al. 2007) to mind
+wandering (Mason et al. 2007). Second, neuroscience techniques seem to be both technological and mysterious; in
+contrast, behavioral research methods can appear simplistic
+and dated. Furthermore, neuroscience data (again, particularly fMRI) can be easily misinterpreted. As Hedgcock and
+Rao note, people often interpret the color maps from an
+fMRI scan as if they were photographs rather than the output of a complex series of statistical tests.
+An alternative perspective, as adopted by commentators
+decrying the expansion of neuroscience methods into the
+social sciences, is that neuroscience data are unnecessary
+for understanding behavior. We refer to this as the “behavioral sufficiency” argument (Clithero, Tankersley, and
+Huettel 2008). According to this line of thinking, knowing
+the brain regions activated during performance of some task
+might be of interest to brain researchers, but such knowledge is of no consequence for behavioral research. Instead,
+to understand a behavioral phenomenon (e.g., the attraction
+effect), the context in which the phenomenon occurs should
+be manipulated, and then changes in the associated behavior should be measured. Proponents of behavioral sufficiency contend that neuroscience data, while interesting to
+those who study the brain, are irrelevant for studies of
+behavior.
+We believe that these two perspectives are equally misguided. Neuroscience data cannot simply replace behavioral research, despite the breathless descriptions in the
+popular press, nor should behavioral researchers dismiss
+neuroscience data as irrelevant to their goals. An encouraging aspect of Hedgcock and Rao’s work is how they tread a
+careful middle ground between these extremes. Particularly
+notable is how they motivate their neuroscience research.
+They do not attempt simply to identify the “neural correlates” of the attraction effect; those kinds of exploratory
+studies may (rightfully) be viewed as being of interest only
+to neuroscientists. Instead, they construct specific and wellformed hypotheses about brain function based on prior
+behavioral theories. In effect, neuroscience data become an
+operational proxy for the cognitive processes postulated in
+prior studies of trade-off decisions (e.g., Luce, Bettman,
+and Payne 2001). In summary, the value of the authors’
+approach is that they use neuroscience data to test predictions derived from behavior. This is a major strength of the
+article.
+Yet the authors themselves sound some notes of caution,
+especially about the relative crudeness of functional neuroimaging methods compared with the vast complexity and
+interactivity of the human brain. Although we appreciate
+their intentions, we believe that these points are overly
+negative. Within just the past few years, functional neuroimaging has become increasingly sophisticated, especially in experimental design and data analysis. There are
+now many elegant approaches for understanding interactions between brain regions that, together, support complex cognitive processes, such as when monetary rewards
+shape memories (Adcock et al. 2006) or when people repay
+another’s trust in an economic game (King-Casas et al.
+2005). New analysis methods have already enabled
+researchers to map out functional connectivity between sets
+of regions, even at the relatively poor temporal resolution
+
+15
+of most fMRI studies, and further technological and algorithmic improvements are likely. However, caution is justified in the kinds of inferences that can be drawn from fMRI
+research; we consider such inferences in greater detail in
+the following section.
+FORWARD VERSUS REVERSE INFERENCE
+As indicated previously, we are particularly enthusiastic
+about how Hedgcock and Rao construct their experiment to
+test hypotheses about brain function. Such hypotheses are
+all-too-frequently absent from the neuroscience literature,
+and thus the authors’ efforts to make specific predictions is
+laudable. However, this approach has its challenges, one of
+which reflects an area of active debate within neuroscience:
+the use of reverse inference.
+Most cognitive neuroscience studies, whether using
+fMRI or another technique, reason from behavior to brain:
+“Because my experimental conditions differ in their
+engagement of cognitive process X (e.g., emotional
+arousal), the observed activation in brain region Y (e.g., the
+amygdala) can be attributed to that cognitive process.” This
+style of reasoning, which is called “forward inference,”
+enables neuroscientists to create maps of cognitive functions within the brain. The hypotheses that Hedgcock and
+Rao test require reversing the normal direction of inference.
+Consider their H1, which could be paraphrased as follows:
+“We expect to observe reduced activation in brain region Y
+(i.e., the amygdala), which is associated with process X
+(i.e., negative emotion), if our manipulation (i.e., the introduction of a decoy) leads to reductions in that process.” In
+effect, changes in the brain are to be used as evidence about
+the cognitive processes associated with the task.
+As outlined in a compelling review by Poldrack (2006),
+reverse inference can be justifiable but only under specific
+conditions. Consider H1 from Hedgcock and Rao’s article.
+It assumes that activation in the amygdala can be used as an
+index of the processing of a negative emotion; represented
+another way, p(negative emotion|amygdala activation) is
+assumed to be high. We can evaluate the reasonableness of
+this assumption on the basis of prior knowledge: The amygdala is a small region, its activation is reliably evoked by
+negative emotional stimuli, and relatively similar stimuli
+(e.g., positive emotional stimuli) evoke much less activation. Although a comprehensive review is well outside the
+scope of this commentary, we believe that the prior specificity of amygdala activation makes their H1 reasonable.
+Reverse inference is less justifiable for the other
+hypotheses. Their H2 argues, in part, that activation in the
+dorsolateral prefrontal cortex (DLPFC), which comprises
+approximately 15% of the entire brain, can be used as an
+index of the use of a rule-based selection process. For this
+to be valid, p(rule-based selection|DLPFC activation) must
+be high. Although many studies show how rule-based selection evokes activation in this region—and thus, p(DLPFC
+activation|rule-based selection) is likely—there are also
+many other putative cognitive processes that lead to
+DLPFC activation: maintaining and manipulating information in working memory, shifting attention, and inhibiting
+irrelevant stimuli, among others. Thus, compared with the
+amygdala, DLPFC is much less selective in its function.
+(Many researchers are investigating functions associated
+with specific parts of DLPFC, which could improve the
+
+jmkr.46.1.014
+
+1/6/09
+
+9:08 AM
+
+Page 16
+
+16
+
+JOURNAL OF MARKETING RESEARCH, FEBRUARY 2009
+
+specificity of associated inferences.) Thus, changes in
+DLPFC activation provide much weaker evidence for or
+against particular theories about behavior. For comparison,
+their H3 is associated with an intermediate level of specificity: The anterior cingulate cortex (ACC) is indeed often
+associated with “response conflict,” but whether that label
+accurately describes the computations supported by ACC
+remains an area of intense research.
+Despite these limitations, which are hardly fatal flaws
+given the novelty of this research area, we remain enthusiastic about this overall approach. Decision scientists and
+neuroscientists should collaborate along the lines of Hedgcock and Rao’s study—that is, identifying neural markers
+of specific brain functions and using those markers to test
+hypotheses about the mechanisms underlying decision phenomena.
+CONVERGENCE OF NEURAL AND BEHAVIORAL
+RESEARCH
+We are particularly excited using converging neuroscience and behavioral data to understand variability in
+decision making. As any behavioral experimentalist knows,
+whether a marketing researcher or a behavioral economist,
+even the most robust decision phenomena are subject to
+variability. In Hedgcock and Rao’s target article, participants exhibited a robust bias toward the decoyed option but
+still chose the nondecoyed option approximately 40% of
+the time. Thus, two questions about variability are possible:
+What makes a given person choose one option or another,
+despite an overall strategic bias? and What causes people to
+differ in their strategic tendencies?
+Such questions about variability remain largely outside
+the purview of behavioral decision science, in part because
+of methodological factors (e.g., relatively few trials per participants, use of group testing). However, within any fMRI
+experiment, there is a welter of data specific to each person,
+as reflected in the magnitude of activation within and
+across regions of interest. Hedgcock and Rao show not only
+that the amygdala response is reduced when a decoy is
+present but also that participants who are more influenced
+by the presence of the decoy show less amygdala activation. This result provides compelling evidence that the
+observed neural differences are indeed related to the attraction effect and not to some other aspect of the experimental
+stimuli or task. To extend these findings, neural data (e.g.,
+activation in regions of interest), along with behavioral
+data, could be used to predict trial-to-trial choices within a
+logistic regression model, as has been done for other
+domains of decision making (Chiu, Lohrenz, and Montague
+2008; Kuhnen and Knutson 2005). Further research might
+want to collect more behavioral individual difference measures that would be related to the hypotheses. Again, one of
+the strengths (and, indeed, a requirement) of fMRI experiments is the wealth of data that must be collected from each
+participant.
+Consistent with the work of Hedgcock and Rao, we suggest three simple guidelines for integrating neuroscience
+and behavioral data. First, the neuroscience experiments
+should be designed so that they test specific hypotheses
+about brain function; those hypotheses must be made as
+precise as possible, given the concerns about reverse inference we advanced in the previous section. Second, and
+
+relatedly, the research program should attempt to use neuroscience data to identify constraints for behavioral models,
+so that models that are biologically implausible (and, thus,
+candidates for revision) can be identified. Third, the results
+of the neuroscience experiments should motivate new studies of behavior to confirm the revised models. This iterative
+approach—that is, moving from behavior to brain and back
+to behavior—recognizes the converging value of both
+forms of data without privileging either.
+CONCLUSIONS
+Given the increasing number of studies that bridge the
+methods of neuroscience with behavioral studies of
+decision-making phenomena, we conclude with one final
+point. Robust decision phenomena, such as contextdependent preferences, are likely to be robust precisely
+because they are multiply determined. Context may matter
+for a host of reasons—for example, a desire to minimize
+emotion-laden trade-offs (Luce 1998) and anticipation of
+justification of decisions (Simonson 1989), among many
+others. When using an exciting new method, such as fMRI,
+researchers must be careful not to overgeneralize from one
+set of brain imaging results to conclude that the one cause
+of a phenomenon has been found. As we indicate in this
+commentary, we are enthusiastic about Hedgcock and
+Rao’s research, which we agree supports the idea that a
+reduction in negative emotions is an important motivator
+for choice of a decoyed alternative. However, we suspect
+that Hedgcock and Rao share with us the view that changes
+in emotional response may be but one of several contributors to the attraction effect.
+REFERENCES
+Adcock, R.A., A. Thangavel, S. Whitfield-Gabrieli, B. Knutson,
+and J.D. Gabrieli (2006), “Reward-Motivated Learning:
+Mesolimbic Activation Precedes Memory Formation,” Neuron,
+50 (3), 507–557.
+Chiu, P.H., T.M. Lohrenz, and P.R. Montague (2008), “Smokers’
+Brains Compute, but Ignore, a Fictive Error Signal in a Sequential Investment Task,” Nature Neuroscience, 11 (4), 514–20.
+Clithero, J.A., D. Tankersley, and S.A. Huettel (2008), “Foundation of Neuroeconomics: From Philosophy to Practice,” Public
+Library of Science: Biology, 6, forthcoming.
+Delgado, M.R., L.E. Nystrom, C. Fissell, D.C. Noll, and J.A. Fiez
+(2000), “Tracking the Hemodynamic Responses to Reward and
+Punishment in the Striatum,” Journal of Neurophysiology, 84
+(6), 3072–3077.
+Harbaugh, W.T., U. Mayr, and D.R. Burghart (2007), “Neural
+Responses to Taxation and Voluntary Giving Reveal Motives
+for Charitable Donations,” Science, 316 (5831), 1622–25.
+Hedgcock, William and Akshay R. Rao (2009), “Trade-Off Aversion as an Explanation for the Attraction Effect: A Functional
+Magnetic Resonance Imaging Study,” Journal of Marketing
+Research, 46 (February), 1–13.
+Hsu, M., M. Bhatt, R. Adolphs, D. Tranel, and C.F. Camerer
+(2005), “Neural Systems Responding to Degrees of Uncertainty
+in Human Decision-Making,” Science, 310 (5754), 1680–83.
+Huber, Joel, J.W. Payne, and C. Puto (1982), “Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the
+Similarity Hypothesis,” Journal of Consumer Research, 9 (1),
+90–98.
+Huettel, S.A., A.W. Song, and G. McCarthy (2005), “Decisions
+Under Uncertainty: Probabilistic Context Influences Activity of
+Prefrontal and Parietal Cortices,” Journal of Neuroscience, 25
+(13), 3304–3311.
+
+jmkr.46.1.014
+
+1/6/09
+
+9:08 AM
+
+Page 17
+
+Commentaries and Rejoinder
+King-Casas, B., D. Tomlin, C. Anen, C.F. Camerer, S.R. Quartz,
+and P.R. Montague (2005), “Getting to Know You: Reputation
+and Trust in a Two-Person Economic Exchange,” Science, 308
+(5718), 78–83.
+Knutson, B., J. Taylor, M. Kaufman, R. Peterson, and G. Glover
+(2005), “Distributed Neural Representation of Expected Value,”
+Journal of Neuroscience, 25 (19), 4806–4812.
+Kuhnen, C.M. and B. Knutson (2005), “The Neural Basis of
+Financial Risk Taking,” Neuron, 47 (5), 763–70.
+Luce, M.F. (1998), “Choosing to Avoid: Coping with Negatively
+Emotion-Laden Consumer Decisions,” Journal of Consumer
+Research, 24 (4), 409–433.
+———, James R. Bettman, and John W. Payne (2001), “Emotional Decisions: Tradeoff Difficulty and Coping in Consumer
+Choice,” Monographs of the Journal of Consumer Research,
+Vol. 1. Chicago: University of Chicago Press, 1–209.
+Luce, R.D. (1977), “The Choice Axiom After Twenty Years,”
+Journal of Mathematical Psychology, 15 (3), 215–33.
+Mason, M.F., M.I. Norton, J.D. Van Horn, D.M. Wegner, S.T.
+Grafton, and C.N. Macrae (2007), “Wandering Minds: The
+Default Network and Stimulus-Independent Thought,” Science,
+315 (5810), 393–95.
+Poldrack, R.A. (2006), “Can Cognitive Processes Be Inferred
+from Neuroimaging Data?” Trends in Cognitive Science, 10 (2),
+59–63.
+Racine, E., O. Bar-Ilan, and J. Illes (2005), “fMRI in the Public
+Eye,” Nature Reviews Neuroscience, 6 (2), 159–64.
+Schultz, W., P. Dayan, and P.R. Montague (1997), “A Neural Substrate of Prediction and Reward,” Science, 275 (5306),
+1593–99.
+Sharot, T., A.M. Riccardi, C.M. Raio, and E.A. Phelps (2007),
+“Neural Mechanisms Mediating Optimism Bias,” Nature, 450
+(7166), 102–105.
+Simonson, I. (1989), “Choice Based on Reasons: The Case of
+Attraction and Compromise Effects,” Journal of Consumer
+Research, 16 (2), 158–74.
+Tankersley, D., C.J. Stowe, and S.A. Huettel (2007), “Altruism Is
+Associated with an Increased Neural Response to Agency,”
+Nature Neuroscience, 10 (2), 150–51.
+
+Using fMRI to Inform Marketing
+Research: Challenges and
+Opportunities
+CAROLYN YOON, RICHARD GONZALEZ, and
+JAMES R. BETTMAN*
+Hedgcock and Rao (2009; hereinafter, HR) make several
+distinct contributions. First and foremost, they raise and
+attempt to resolve several issues surrounding the interrelationships of (negative) emotions, task complexity, and consumers’ tendency to avoid cognitively demanding decisions. They also illustrate the power and insight afforded by
+recent innovations in neuroimaging as well as some of the
+practical pitfalls in using the methodology to constrain dif-
+
+*Carolyn Yoon is Associate Professor of Marketing, Stephen M. Ross
+School of Business (e-mail: yoonc@umich.edu), and Richard Gonzalez
+is Professor of Psychology, Department of Psychology (e-mail: gonzo@
+umich.edu), University of Michigan. James R. Bettman is Burlington
+Industries Professor, Fuqua School of Business, Duke University (e-mail:
+jrb12@duke.edu). The authors thank Fred Feinberg for his helpful comments and suggestions on a previous draft of this commentary.
+
+17
+ferent process-based explanations for empirical phenomena. In this commentary, we focus on several aspects of
+HR’s findings and methods. In particular, we discuss issues
+related to the conceptualization of research questions, study
+design, and interpretation of neural data. However, our primary goal is to use their research as a springboard to
+inform future studies and “best practices” for research in
+marketing employing neuroimaging technologies.
+RESEARCH CONCEPTUALIZATION
+Behavioral research demands tight functional definitions
+of core constructs, even more so for neuroimaging studies,
+in which such constructs determine which brain regions
+will be examined for activations or deactivations in either
+whole-brain or region-of-interest analyses. Therefore, it is
+somewhat troubling that several key definitions in HR must
+be gleaned, if at all, from context. Chief among these are
+“trade-off choice set” and “decoy.” For example, a key idea
+running throughout HR is that the presence of a (specially
+defined) decoy in a trade-off choice set reduces experienced
+trade-off difficulty. This suggests that a three-item choice
+set without a decoy would show increased difficulty.
+Because HR do not examine such sets (i.e., more general
+three-item choice sets that vary the critical property of the
+decoy), this idea is not examined directly. An especially
+useful feature for further research would be the use of
+explicit protocols, behavioral measures, self-reports, or
+neuroimaging data to determine the conditions under which
+three-item choice sets influence task complexity and negative emotion; doing so would shed light on the otherwise
+perplexing finding that HR’s observed pattern of neural
+activity was seemingly identical for two types of decoy:
+“inferior” and “dominated” decoys. Similarly, trade-offtype sets are defined implicitly, and then only toward the
+end of the article, when not involving a trade-off is taken to
+mean that the structure of the choice set enables a dominant
+option to be identified. Yet it remains unclear whether the
+target is any more psychologically dominant in the threeitem choice set than in the two-item one. Resolving such
+definitional issues seems central to supporting HR’s main
+claims and determining their range of applicability.
+Related to this point, existing behavioral research could
+be used to postulate specific effects. For example, in a careful set of studies, Wedell and Pettibone (1996) show that a
+dominating option appears to receive “added value” from
+being better than the decoy. Do HR find any evidence consistent with such an effect? If not, why?
+Task-based neuroimaging research also benefits from an
+explicit objective function. For example, HR rely on the
+Stroop task to identify certain region-of-interest targets and
+related hypotheses. In Stroop tasks, participants know what
+constitutes a correct answer, which would presumably
+eliminate post hoc uncertainty, dissonance, or conflict. In
+contrast, participants in HR’s choice task were asked to
+select an option on the basis of unstated criteria. Was their
+objective to choose the “best” such option (i.e., maximization), or was it merely “to satisfice”? (Further research
+could study this issue by using the maximizer scale to
+examine individual differences in maximizing versus satisficing [Schwartz et al. 2002].) How were participants to
+determine whether they had “succeeded”? The potential for
+greater uncertainty would suggest that because HR’s choice
+
+
